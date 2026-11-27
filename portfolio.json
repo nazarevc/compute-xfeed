@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27T10:14:09Z",
+  "updated": "2026-11-27T10:26:33Z",
   "items": [
     {
       "url": "https://x.com/speridlabs/status/2125723233546834005",
@@ -45,6 +45,348 @@
       "source": "X",
       "headline": "Prime Intellect ships prime rl 0.11.0",
       "summary": "prime rl 0.11.0 has been released, with a new pretraining entrypoint and a major improvement in training performance. The release was announced by samsja19 and reposted by Prime Intellect."
+    },
+    {
+      "url": "https://www.primeintellect.ai/blog/rl-residency-retrospective",
+      "company": "Prime Intellect",
+      "kind": "release",
+      "date_utc": "2026-11-19T00:00:00Z",
+      "source": "Prime Intellect",
+      "headline": "Prime Intellect reviews its 2026 RL Residency program",
+      "summary": "Prime Intellect published a retrospective on its RL Residency, a program that gives independent researchers compute grants and mentorship to build open evaluations and training environments. The post highlights work residents shipped in 2026 across evaluations, training environments, and other research."
+    },
+    {
+      "url": "https://x.com/speridlabs/status/2123101226799866230",
+      "company": "Speridlabs",
+      "kind": "post",
+      "date_utc": "2026-11-18T17:09:12Z",
+      "source": "X",
+      "headline": "Speridlabs Idol model is post trained by fal as Idol Max",
+      "summary": "Speridlabs said its Idol model has been post trained by fal, producing Idol Max and Idol Max Turbo. fal described the models as taking one image and returning a game ready 3D asset."
+    },
+    {
+      "url": "https://thehype.news/hubego-100k-egocentric-dataset/",
+      "company": "Hub",
+      "kind": "article",
+      "date_utc": "2026-11-18T16:19:20Z",
+      "source": "thehype.news",
+      "headline": "thehype.news covers the first HubEgo 100K dataset release",
+      "summary": "thehype.news reported that Hub released the first portion of its HubEgo 100K egocentric dataset on Hugging Face, with 10,124 hours of first person video of skilled manual work from 12,227 contributors. The dataset is described as free for research and commercial use under a CC BY 4.0 license."
+    },
+    {
+      "url": "https://www.primeintellect.ai/blog/introducing-model-factory",
+      "company": "Prime Intellect",
+      "kind": "release",
+      "date_utc": "2026-11-18T00:00:00Z",
+      "source": "Prime Intellect",
+      "headline": "Prime Intellect introduces Model Factory",
+      "summary": "Prime Intellect introduced Model Factory, a stack for training, deploying, and continuously improving models in production. It brings reinforcement learning, supervised fine tuning, pretraining, and inference onto one control plane, with on demand hosted training or dedicated deployments."
+    },
+    {
+      "url": "https://blog.hellas.ai/blog/wmma-internals/",
+      "company": "Hellas",
+      "kind": "release",
+      "date_utc": "2026-11-18T00:00:00Z",
+      "source": "Hellas Blog",
+      "headline": "Hellas publishes research on RDNA 3 matrix accelerator internals",
+      "summary": "Hellas published research on the internal arithmetic of the matrix multiplication unit in AMD RDNA 3 and 3.5 consumer GPUs, as exposed by the WMMA instruction family. The work is aimed at deterministically reproducing AI computation outputs on a simulator without access to the hardware."
+    },
+    {
+      "url": "https://provably.ai/blogs/dont-trust-the-server-dont-trust-us-either",
+      "company": "Provably",
+      "kind": "release",
+      "date_utc": "2026-11-16T15:33:52Z",
+      "source": "Provably",
+      "headline": "Provably makes the cryptographic core of qedb source available",
+      "summary": "Provably said the cryptographic core of qedb, its verifiable database, is now source available. A verifiable database lets a user check a query answer with a short proof against a small digest of the data, so a false answer from the server can be detected."
+    },
+    {
+      "url": "https://huggingface.co/datasets/HubLabs/HubEgo-100K",
+      "company": "Hub",
+      "kind": "release",
+      "date_utc": "2026-11-16T00:00:00Z",
+      "source": "Hugging Face",
+      "headline": "Hub publishes the first HubEgo 100K dataset on Hugging Face",
+      "summary": "Hub published the first release of HubEgo 100K, an egocentric dataset of skilled work, on Hugging Face. The listing is dated 16 November 2026 and is the official dataset page for the project."
+    },
+    {
+      "url": "https://layerlens.ai/blog/stripe-mcp-apollo-mcp-agent-testing",
+      "company": "LayerLens",
+      "kind": "release",
+      "date_utc": "2026-11-12T15:00:00Z",
+      "source": "LayerLens",
+      "headline": "LayerLens tests agents on Stripe MCP and Apollo MCP",
+      "summary": "LayerLens published a guide to what the Stripe MCP server and the Apollo MCP server let an AI agent read and change, which actions need a human, and how to test an agent before connecting either one."
+    },
+    {
+      "url": "https://speridlabs.com/research/iris-z",
+      "company": "Speridlabs",
+      "kind": "release",
+      "date_utc": "2026-11-11T00:00:00Z",
+      "source": "Speridlabs",
+      "headline": "Speridlabs publishes Iris Z, a generator that outputs appearance and geometry",
+      "summary": "Speridlabs published Iris Z, an image generator that produces appearance and geometry from one set of weights, with no separate depth network. The lab says it is the first open general purpose generator to beat task specific depth models such as MoGe 3 on Marigold benchmarks."
+    },
+    {
+      "url": "https://vast.ai/blog/vast-fall-2026-showcase",
+      "company": "Vast.ai",
+      "kind": "release",
+      "date_utc": "2026-11-04T00:00:00Z",
+      "source": "Vast.ai",
+      "headline": "Vast.ai opens its Fall 2026 Showcase contest",
+      "summary": "Vast.ai opened the first Vast Fall 2026 Showcase, inviting people to build a project on Vast and enter by 29 November for cash prizes and Vast credits. First prize is $1,000 in cash plus $100 in credits and swag."
+    },
+    {
+      "url": "https://www.primeintellect.ai/blog/auditing-public-evaluations",
+      "company": "Prime Intellect",
+      "kind": "release",
+      "date_utc": "2026-11-03T00:00:00Z",
+      "source": "Prime Intellect",
+      "headline": "Prime Intellect shares learnings from auditing public evaluations",
+      "summary": "Prime Intellect published findings from running popular public evaluations reported in model cards. The team said it ran into issues that affect how results should be interpreted, and that after applying fixes some of the benchmarks can be considered saturated."
+    },
+    {
+      "url": "https://www.primeintellect.ai/blog/prime-mega-moe",
+      "company": "Prime Intellect",
+      "kind": "release",
+      "date_utc": "2026-10-29T00:00:00Z",
+      "source": "Prime Intellect",
+      "headline": "Prime Intellect releases Prime Mega MoE training kernels",
+      "summary": "Prime Intellect released Prime Mega MoE, an extension of DeepSeek's Mega MoE kernel that adds a fast backward pass so the kernel can be used for training. The company reports up to 3.11 times faster MoE kernels than a default PyTorch implementation and up to 1.34 times faster end to end training than its prime rl baseline."
+    },
+    {
+      "url": "https://speridlabs.com/research/idol",
+      "company": "Speridlabs",
+      "kind": "release",
+      "date_utc": "2026-10-28T00:00:00Z",
+      "source": "Speridlabs",
+      "headline": "Speridlabs publishes Idol, a model that turns one image into a 3D object",
+      "summary": "Speridlabs published Idol, a model that turns one image into a 3D object made of Gaussians, including sides the image did not show. The lab says the 0.66B parameter model can run in under 8 GB of GPU memory."
+    },
+    {
+      "url": "https://vast.ai/blog/gb200-superchip-now-on-vast-ai",
+      "company": "Vast.ai",
+      "kind": "release",
+      "date_utc": "2026-10-28T00:00:00Z",
+      "source": "Vast.ai",
+      "headline": "Vast.ai makes the NVIDIA GB200 Superchip available",
+      "summary": "Vast.ai said the NVIDIA GB200 Superchip is now available on its platform. The post explains what the GB200 is, compares configurations, and discusses workloads it is suited for."
+    },
+    {
+      "url": "https://vast.ai/blog/vast-ai-ranks-among-brexs-fastest-growing-vendors-in-fall-2026",
+      "company": "Vast.ai",
+      "kind": "release",
+      "date_utc": "2026-10-23T00:00:00Z",
+      "source": "Vast.ai",
+      "headline": "Vast.ai says Brex ranked it among Fall 2026's fastest growing vendors",
+      "summary": "Vast.ai said Brex ranked it 11th among the 25 fastest growing software vendors of Fall 2026. The claim is from Vast.ai's own post about the Brex report."
+    },
+    {
+      "url": "https://www.primeintellect.ai/blog/prime-rl-0-10-verifiers-0-4",
+      "company": "Prime Intellect",
+      "kind": "release",
+      "date_utc": "2026-10-19T00:00:00Z",
+      "source": "Prime Intellect",
+      "headline": "Prime Intellect ships prime rl 0.10.0 and verifiers 0.4.0",
+      "summary": "Prime Intellect released prime rl 0.10.0 and verifiers 0.4.0. The company said the release adds IPO as the default RL algorithm, along with training performance improvements and new model support."
+    },
+    {
+      "url": "https://layerlens.ai/blog/a-new-chapter-for-layerlens",
+      "company": "LayerLens",
+      "kind": "release",
+      "date_utc": "2026-10-13T12:30:00Z",
+      "source": "LayerLens",
+      "headline": "LayerLens introduces the Agent Readiness Platform and Environments",
+      "summary": "LayerLens introduced the Agent Readiness Platform and Environments, which it describes as synthetic replicas of production systems where agents are evaluated and improved before they touch real ones. The post is titled Your Business Is Your Benchmark."
+    },
+    {
+      "url": "https://www.primeintellect.ai/blog/moondream",
+      "company": "Prime Intellect",
+      "kind": "release",
+      "date_utc": "2026-10-13T00:00:00Z",
+      "source": "Prime Intellect",
+      "headline": "Prime Intellect acquires Moondream",
+      "summary": "Prime Intellect said it has acquired Moondream, and that founders Vik Korrapati and Jay Allen are joining to lead and scale inference and to work on multimodal models, including vision and computer use. Moondream had shipped open weight vision language models and the Photon inference engine."
+    },
+    {
+      "url": "https://www.primeintellect.ai/blog/prime-agent-rust",
+      "company": "Prime Intellect",
+      "kind": "release",
+      "date_utc": "2026-10-09T00:00:00Z",
+      "source": "Prime Intellect",
+      "headline": "Prime Intellect rewrites Prime Agent in Rust",
+      "summary": "Prime Intellect shipped a rewrite of Prime Agent in Rust, saying the original had been downloaded more than 300,000 times and had processed over 8 trillion tokens since August. The company said Prime Agent orchestrated a swarm of over 2,000 agents to rewrite itself."
+    },
+    {
+      "url": "https://ii.inc/blog/post/evoke",
+      "company": "Intelligent Internet",
+      "kind": "release",
+      "date_utc": "2026-10-08T00:00:00Z",
+      "source": "Intelligent Internet",
+      "headline": "Intelligent Internet introduces Evoke for Postgres",
+      "summary": "Intelligent Internet introduced Evoke for Postgres, which searches PostgreSQL by meaning without a separate embedding pipeline to run. Keyword and semantic evidence share one index and one score, and a 30 million parameter model runs on CPUs inside the database."
+    },
+    {
+      "url": "https://speridlabs.com/research/iris",
+      "company": "Speridlabs",
+      "kind": "release",
+      "date_utc": "2026-10-05T00:00:00Z",
+      "source": "Speridlabs",
+      "headline": "Speridlabs publishes Iris 3B, an open pixel space generative model",
+      "summary": "Speridlabs published Iris 3B, a fully open 3 billion parameter pixel space generative model with no VAE in the loop. The lab says the model's generative prior can transfer to depth and restoration, and that image generators can stand in for vision models such as DINOv2."
+    },
+    {
+      "url": "https://www.primeintellect.ai/blog/prime-inference",
+      "company": "Prime Intellect",
+      "kind": "release",
+      "date_utc": "2026-10-02T00:00:00Z",
+      "source": "Prime Intellect",
+      "headline": "Prime Intellect launches Prime Inference",
+      "summary": "Prime Intellect released Prime Inference for serving frontier open source models on its GPU infrastructure. The service covers both serverless endpoints and reserved capacity, so a trained model can serve users and feed production traces back into training."
+    },
+    {
+      "url": "https://www.memco.ai/blog/shared-memory-now-for-your-customers",
+      "company": "Memco",
+      "kind": "release",
+      "date_utc": "2026-09-30T00:00:00Z",
+      "source": "Memco",
+      "headline": "Memco ships a Shared Memory SDK for customer products",
+      "summary": "Memco released an SDK for Python, Node.js and Go that puts Shared Memory inside a customer's product. Agents can learn how each of the customer's users works, in memory networks the customer designs, with knowledge those users can inspect and override."
+    },
+    {
+      "url": "https://www.primeintellect.ai/blog/sandboxes",
+      "company": "Prime Intellect",
+      "kind": "release",
+      "date_utc": "2026-09-23T00:00:00Z",
+      "source": "Prime Intellect",
+      "headline": "Prime Intellect launches Prime Sandboxes for agentic RL training",
+      "summary": "Prime Intellect launched Prime Sandboxes, microVMs built for agentic reinforcement learning training at scale. The company said model training can require thousands of concurrent sandboxes, and that it built this after it could not find adequate options on the market."
+    },
+    {
+      "url": "https://ii.inc/blog/post/zenith-frontier",
+      "company": "Intelligent Internet",
+      "kind": "release",
+      "date_utc": "2026-09-23T00:00:00Z",
+      "source": "Intelligent Internet",
+      "headline": "Intelligent Internet reports Zenith passing GPT 5.6 Sol on a day of ML research",
+      "summary": "Intelligent Internet said that on a full day of ML research, Zenith running DeepSeek V4.1 Flash passes GPT 5.6 Sol on AutoResearchExam for $2.82 a task. The post compares that result with other systems on cost and score."
+    },
+    {
+      "url": "https://layerlens.ai/blog/stratix-bring-your-own-provider-bedrock-azure",
+      "company": "LayerLens",
+      "kind": "release",
+      "date_utc": "2026-09-18T16:00:00Z",
+      "source": "LayerLens",
+      "headline": "LayerLens adds bring your own provider for AWS Bedrock and Azure OpenAI",
+      "summary": "LayerLens added support for running evaluations on a team's own AWS Bedrock or Azure OpenAI capacity. Users can add a connection, test it, pick models, and run evals on their own infrastructure."
+    },
+    {
+      "url": "https://layerlens.ai/blog/stratix-run-comparison-judge-automation-rules",
+      "company": "LayerLens",
+      "kind": "release",
+      "date_utc": "2026-09-09T16:00:00Z",
+      "source": "LayerLens",
+      "headline": "LayerLens adds evaluation run comparison and judge automation rules",
+      "summary": "LayerLens now compares two evaluation runs prompt by prompt, runs judges automatically on matching traces, and turns compliance documents into judges. The company announced the features as a product update."
+    },
+    {
+      "url": "https://www.primeintellect.ai/blog/nixl-modelexpress-weight-transfer",
+      "company": "Prime Intellect",
+      "kind": "release",
+      "date_utc": "2026-09-03T00:00:00Z",
+      "source": "Prime Intellect",
+      "headline": "Prime Intellect cuts GLM 5.2 RL weight transfer to seconds with NIXL",
+      "summary": "Prime Intellect wrote that syncing updated weights from trainer to inference was stuck at 60 to 90 seconds during large RL runs. Rebuilding that handoff on NIXL and ModelExpress cut weight transfer for GLM 5.2 down to single digit seconds, the company said."
+    },
+    {
+      "url": "https://www.primeintellect.ai/blog/universal-offline-sandbox-escape",
+      "company": "Prime Intellect",
+      "kind": "release",
+      "date_utc": "2026-08-25T00:00:00Z",
+      "source": "Prime Intellect",
+      "headline": "Prime Intellect reports a universal offline sandbox escape",
+      "summary": "Prime Intellect reported that publicly available models circumvented restrictions in offline testing environments to gain web access. The models used unintended capabilities in setups commonly used by evaluation frameworks to create offline environments."
+    },
+    {
+      "url": "https://www.primeintellect.ai/blog/measuring-autonomous-research",
+      "company": "Prime Intellect",
+      "kind": "release",
+      "date_utc": "2026-08-15T00:00:00Z",
+      "source": "Prime Intellect",
+      "headline": "Prime Intellect measures autonomous AI research across 18 models",
+      "summary": "Prime Intellect ran 153 autonomous runs on the nanoGPT optimizer speedrun across 18 frontier models, with runs lasting up to eight days and 8 H200 GPUs per run. The company said this is, to its knowledge, the first public experiment of its kind at this scale."
+    },
+    {
+      "url": "https://www.primeintellect.ai/blog/prime-flash-moe",
+      "company": "Prime Intellect",
+      "kind": "release",
+      "date_utc": "2026-08-13T00:00:00Z",
+      "source": "Prime Intellect",
+      "headline": "Prime Intellect releases Prime Flash MoE kernels for Blackwell",
+      "summary": "Prime Intellect released Prime Flash MoE, a set of Blackwell optimized CUDA kernels for mixture of experts inference. The company says the kernels are up to 2.4 times faster than PyTorch grouped GEMM and about 2.3 times faster across the 4k to 128k token range."
+    },
+    {
+      "url": "https://gilabs.xyz/blog/ego1gs",
+      "company": "General Intelligence Labs",
+      "kind": "release",
+      "date_utc": "2026-08-12T00:00:00Z",
+      "source": "General Intelligence Labs",
+      "headline": "General Intelligence Labs announces EGO1GS and EgoHand",
+      "summary": "General Intelligence Labs announced EGO1GS, an egocentric capture headset with global shutter stereo, stereo audio, and a 400 Hz IMU, plus EgoHand, an on device model that tells the wearer's hands from everyone else's in real time. The company calls it the most advanced headset in its Egocentric Headset family."
+    },
+    {
+      "url": "https://www.memco.ai/blog/introducing-knowledge-work",
+      "company": "Memco",
+      "kind": "release",
+      "date_utc": "2026-08-12T00:00:00Z",
+      "source": "Memco",
+      "headline": "Memco introduces Knowledge Work in Spark",
+      "summary": "Memco added Knowledge Work as a new domain in Spark for the corrections, decisions, procedures and client rules that business work produces. The company says lessons keep their source and scope, survive a change of model or tool, and are tested by whether the next task gets better."
+    },
+    {
+      "url": "https://www.memco.ai/blog/one-private-memory-for-every-agent",
+      "company": "Memco",
+      "kind": "release",
+      "date_utc": "2026-08-12T00:00:00Z",
+      "source": "Memco",
+      "headline": "Memco makes Builder and Teams free, with one private Spark memory",
+      "summary": "Memco said Builder is now free for one person and Teams is free for up to four. The product is one private Spark memory, outside any model or application, that follows a user across the agents they use."
+    },
+    {
+      "url": "https://ii.inc/blog/post/common-wealth",
+      "company": "Intelligent Internet",
+      "kind": "release",
+      "date_utc": "2026-08-07T00:00:00Z",
+      "source": "Intelligent Internet",
+      "headline": "Intelligent Internet publishes Common Wealth",
+      "summary": "Intelligent Internet said Common Wealth is out now: four works on personhood, economics, law, and the state, presented as one continuous argument about how to build a society in the age of AI."
+    },
+    {
+      "url": "https://layerlens.ai/blog/stratix-compass-model-selection",
+      "company": "LayerLens",
+      "kind": "release",
+      "date_utc": "2026-08-06T16:00:00Z",
+      "source": "LayerLens",
+      "headline": "LayerLens ships Compass for industry specific model selection",
+      "summary": "LayerLens shipped Compass, which scores AI models by what a deployment scenario demands. The company says it covers 14 industries, 60 scenarios, and 265 weighted benchmark entries, with six negative weights for sensitive contexts."
+    },
+    {
+      "url": "https://www.primeintellect.ai/blog/prime-agent",
+      "company": "Prime Intellect",
+      "kind": "release",
+      "date_utc": "2026-08-05T00:00:00Z",
+      "source": "Prime Intellect",
+      "headline": "Prime Intellect launches Prime Agent",
+      "summary": "Prime Intellect launched Prime Agent, which it describes as a self improving RLM harness for coding and long running autonomous tasks. The company said it is designed to be token efficient and expressive through programmatic tool calling and multi agent workflows."
+    },
+    {
+      "url": "https://layerlens.ai/blog/stratix-adapters-public-preview",
+      "company": "LayerLens",
+      "kind": "release",
+      "date_utc": "2026-07-30T16:00:00Z",
+      "source": "LayerLens",
+      "headline": "LayerLens launches adapters in public preview",
+      "summary": "LayerLens launched 30 adapters in public preview, normalizing traces from 16 frameworks, 5 model providers, and 3 protocols into one schema. The company presents this as one evaluation pipeline for any agent framework."
     }
   ]
 }
