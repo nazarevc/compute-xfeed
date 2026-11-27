@@ -1,0 +1,50 @@
+{
+  "updated": "2026-11-27T10:14:09Z",
+  "items": [
+    {
+      "url": "https://x.com/speridlabs/status/2125723233546834005",
+      "company": "Speridlabs",
+      "kind": "post",
+      "date_utc": "2026-11-25T22:48:07Z",
+      "source": "X",
+      "headline": "Speridlabs Idol 3D model now runs locally on a Mac",
+      "summary": "Speridlabs Idol model, which turns images of an object into a 3D Gaussian splat, can now run locally on a Mac. Speridlabs credited the Hugging Face team for the work."
+    },
+    {
+      "url": "https://layerlens.ai/blog/elumai-tutorbench",
+      "company": "LayerLens",
+      "kind": "release",
+      "date_utc": "2026-11-25T16:00:00Z",
+      "source": "LayerLens",
+      "headline": "LayerLens publishes TutorBench evaluation of the Elumai tutoring system",
+      "summary": "Evaluated on the LayerLens platform, the AI tutoring system Elumai scored 90.0% across all 1,473 examples of Scale AI's TutorBench benchmark. No general purpose model that LayerLens has evaluated on TutorBench scored above 63.0%."
+    },
+    {
+      "url": "https://layerlens.ai/blog/composite-environments",
+      "company": "LayerLens",
+      "kind": "release",
+      "date_utc": "2026-11-24T15:00:00Z",
+      "source": "LayerLens",
+      "headline": "LayerLens expands Composite Environments with in house tools and version history",
+      "summary": "LayerLens updated Composite Environments, which test an AI agent across every app it uses in a single run, so teams can now include their own in house tools and edit a test without losing earlier results. Each run is graded against known answers, and every tool call is saved for review."
+    },
+    {
+      "url": "https://x.com/hublabs/status/2125016996383502691",
+      "company": "Hub",
+      "kind": "post",
+      "date_utc": "2026-11-24T00:01:47Z",
+      "source": "X",
+      "headline": "Hub releases second batch of HubEgo 100K robotics dataset",
+      "summary": "Hub released the second batch of its HubEgo 100K egocentric dataset on Hugging Face, adding more than 20,000 hours of skilled work recorded by over 20,000 contributors in more than 28,000 environments. The dataset is free to use under a CC BY 4.0 license."
+    },
+    {
+      "url": "https://x.com/PrimeIntellect/status/2124366835676229905",
+      "company": "Prime Intellect",
+      "kind": "post",
+      "date_utc": "2026-11-22T04:58:17Z",
+      "source": "X",
+      "headline": "Prime Intellect ships prime rl 0.11.0",
+      "summary": "prime rl 0.11.0 has been released, with a new pretraining entrypoint and a major improvement in training performance. The release was announced by samsja19 and reposted by Prime Intellect."
+    }
+  ]
+}
