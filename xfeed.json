@@ -1,1 +1,59 @@
-{"updated":"","posts":[]}
+{
+  "updated": "2026-11-27T09:50:00Z",
+  "posts": [
+    {
+      "url": "https://x.com/NautilusTrader/status/2126220269530533995",
+      "author": "NautilusTrader",
+      "handle": "NautilusTrader",
+      "posted_utc": "2026-11-27T07:43:10Z",
+      "section": "markets",
+      "summary": "GPU compute futures trade on Architect Fi AX: contracts on NVIDIA H100, H200, B200, and B300 rental prices, quoted in USD per GPU hour. The NautilusTrader adapter trades them alongside perpetuals on equities, FX, metals, and rates.",
+      "views": 337
+    },
+    {
+      "url": "https://x.com/carmenli/status/2126103046648201452",
+      "author": "Carmen Li",
+      "handle": "carmenli",
+      "posted_utc": "2026-11-26T23:57:22Z",
+      "section": "markets",
+      "summary": "Who got food coma? Try to read the world’s first standardized GPU auction rulebook. Side effects include sudden alertness and the urge to optimize your GPU procurement next week.",
+      "views": 1061
+    },
+    {
+      "url": "https://x.com/shayne_coplan/status/2126021729495478460",
+      "author": "Shayne Coplan",
+      "handle": "shayne_coplan",
+      "posted_utc": "2026-11-26T18:34:14Z",
+      "section": "markets",
+      "summary": "NVIDIA H100 perps with up to 3x leverage are live on Polymarket and already sub penny wide. Compute finance lives on Polymarket.",
+      "views": 524029
+    },
+    {
+      "url": "https://x.com/silicondata/status/2125946263984345450",
+      "author": "Silicon Data",
+      "handle": "silicondata",
+      "posted_utc": "2026-11-26T13:34:22Z",
+      "section": "prices",
+      "summary": "The data center buildout especially of neoclouds has experienced a credit squeeze which some argue led to the recent surge in GPU rental rates. Silicon Data says their data agrees with broader implications.",
+      "views": 125775
+    },
+    {
+      "url": "https://x.com/KentonPrescott/status/2125730508676239646",
+      "author": "kenton",
+      "handle": "KentonPrescott",
+      "posted_utc": "2026-11-25T23:17:02Z",
+      "section": "markets",
+      "summary": "Polymarket now lists monthly markets on B300 GPU rental prices. A genuine step toward compute markets, but as a hedge it is still short of the ideal which looks much more like an interest rate swap.",
+      "views": 3098
+    },
+    {
+      "url": "https://x.com/OrnnExchange/status/2125661359878676580",
+      "author": "Ornn",
+      "handle": "OrnnExchange",
+      "posted_utc": "2026-11-25T18:42:15Z",
+      "section": "prices",
+      "summary": "Today we are launching the Ornn Contract Index, pricing H100, B200 and B300 capacity per GPU hour using signed long term GPU contracts. Buyers and providers can calculate what a month of GPU capacity costs at prices paid rather than prices listed.",
+      "views": 26367
+    }
+  ]
+}
