@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27T11:08:15Z",
+  "updated": "2026-11-28T08:41:58Z",
   "items": [
     {
       "url": "https://layerlens.ai/blog/ai-model-update-payment-hold",
@@ -54,6 +54,15 @@
       "source": "LayerLens",
       "headline": "LayerLens expands Composite Environments with in house tools and version history",
       "summary": "LayerLens updated Composite Environments, which test an AI agent across every app it uses in a single run, so teams can now include their own in house tools and edit a test without losing earlier results. Each run is graded against known answers, and every tool call is saved for review."
+    },
+    {
+      "url": "https://x.com/stash_pomichter/status/2125050871432220969",
+      "company": "Dimensional",
+      "kind": "post",
+      "date_utc": "2026-11-24T02:16:23Z",
+      "source": "Stash Pomichter",
+      "headline": "Dimensional agents are running in production on drones, with an open source SDK",
+      "summary": "Stash Pomichter of Dimensional said Dimensional agents are now running in production on drones, including a one shot scan and inspect job for a DHL building in Dogpatch. He posted an open source dimOS SDK, with OS and harness releases still to come."
     },
     {
       "url": "https://x.com/hublabs/status/2125016996383502691",
@@ -135,6 +144,15 @@
       "source": "Provably",
       "headline": "Provably makes the cryptographic core of qedb source available",
       "summary": "Provably said the cryptographic core of qedb, its verifiable database, is now source available. A verifiable database lets a user check a query answer with a short proof against a small digest of the data, so a false answer from the server can be detected."
+    },
+    {
+      "url": "https://x.com/shumochu/status/2122249915799879711",
+      "company": "General Intelligence Labs",
+      "kind": "post",
+      "date_utc": "2026-11-16T08:46:24Z",
+      "source": "Shumo Chu",
+      "headline": "General Intelligence Labs is making its first sales hire",
+      "summary": "Shumo Chu said General Intelligence Labs is making its first sales hire, because demand for its robotics data devices has outgrown the founders' inbox. The role is in person in San Francisco, and applications are on the company's sales and partnerships page."
     },
     {
       "url": "https://huggingface.co/datasets/HubLabs/HubEgo-100K",
@@ -272,6 +290,15 @@
       "summary": "Vast.ai said Brex ranked it 11th among the 25 fastest growing software vendors of Fall 2026. The claim is from Vast.ai's own post about the Brex report."
     },
     {
+      "url": "https://x.com/stash_pomichter/status/2113380806039359803",
+      "company": "Dimensional",
+      "kind": "post",
+      "date_utc": "2026-10-22T21:23:43Z",
+      "source": "Stash Pomichter",
+      "headline": "Dimensional benchmarks agents on manipulation tasks with and without dimOS",
+      "summary": "Stash Pomichter said Dimensional benchmarked agents including Argon and Astra on complex manipulation tasks on real hardware and 1,000 simulation runs, asking whether a physical harness and tools via dimOS are still needed. Results and data are on Dimensional's agentic manipulation research page."
+    },
+    {
       "url": "https://layerlens.ai/blog/test-case-hubspot-open-deal-count",
       "company": "LayerLens",
       "kind": "release",
@@ -389,6 +416,15 @@
       "summary": "Prime Intellect released Prime Inference for serving frontier open source models on its GPU infrastructure. The service covers both serverless endpoints and reserved capacity, so a trained model can serve users and feed production traces back into training."
     },
     {
+      "url": "https://x.com/stash_pomichter/status/2105398633067868263",
+      "company": "Dimensional",
+      "kind": "post",
+      "date_utc": "2026-09-30T20:45:25Z",
+      "source": "Stash Pomichter",
+      "headline": "Dimensional introduces Nav Arena to benchmark agents on robots",
+      "summary": "Stash Pomichter introduced Nav Arena, with more than 150 real and simulated environments for benchmarking agents on robots. Dimensional tested Jev, Astra, Fable, Dimcode, and other models and harnesses on more than 2,000 navigation tasks, and posted the code, data, and results on its System One navigation research page."
+    },
+    {
       "url": "https://www.memco.ai/blog/shared-memory-now-for-your-customers",
       "company": "Memco",
       "kind": "release",
@@ -396,6 +432,15 @@
       "source": "Memco",
       "headline": "Memco ships a Shared Memory SDK for customer products",
       "summary": "Memco released an SDK for Python, Node.js and Go that puts Shared Memory inside a customer's product. Agents can learn how each of the customer's users works, in memory networks the customer designs, with knowledge those users can inspect and override."
+    },
+    {
+      "url": "https://x.com/stash_pomichter/status/2103619219141349424",
+      "company": "Dimensional",
+      "kind": "post",
+      "date_utc": "2026-09-25T22:54:39Z",
+      "source": "Stash Pomichter",
+      "headline": "Dimensional announces a residency for robot deployment founders",
+      "summary": "Stash Pomichter announced the Dimensional Residency, a 3 month program for 10 teams building robot deployments. He said it offers free hardware, access to customers, test environments, and engineering support, with no equity taken."
     },
     {
       "url": "https://www.primeintellect.ai/blog/sandboxes",
