@@ -1,6 +1,78 @@
 {
-  "updated": "2026-11-27T09:50:00Z",
+  "updated": "2026-11-28T07:16:00Z",
   "posts": [
+    {
+      "url": "https://x.com/EconomicTimes/status/2126574359351366031",
+      "author": "Economic Times",
+      "handle": "EconomicTimes",
+      "posted_utc": "2026-11-28T07:10:11Z",
+      "section": "financing",
+      "summary": "Economic Times reports that billions in data centre deals grind to a halt after chip curbs as data center financing faces crisis from US chip curbs halting billions in loans for Asian tech giants.",
+      "views": 4041
+    },
+    {
+      "url": "https://x.com/elonmusk/status/2126572259896623544",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "posted_utc": "2026-11-28T07:01:51Z",
+      "section": "prices",
+      "summary": "Elon Musk claims the rental price for large coherent blocks of compute configured for high bandwidth training is increasing sometimes very significantly but the price for small amounts of compute below about 5 thousand GPUs is decreasing. Overall the average rental price per GPU for SpaceX compute is rising.",
+      "views": 56185
+    },
+    {
+      "url": "https://x.com/jacobeverly/status/2126468427200053624",
+      "author": "Jacob",
+      "handle": "jacobeverly",
+      "posted_utc": "2026-11-28T00:09:15Z",
+      "section": "markets",
+      "summary": "Jacob argues that most of the money in GPU rentals will not trade against these indices for years. A deal for 64 GPUs at 3.50 dollars per GPU hour for a year totals 1.96 million dollars and competing offers matter more than index prints.",
+      "views": 1092
+    },
+    {
+      "url": "https://x.com/carmenli/status/2126442281397817793",
+      "author": "Carmen Li",
+      "handle": "carmenli",
+      "posted_utc": "2026-11-27T22:25:21Z",
+      "section": "markets",
+      "summary": "Carmen Li shares the Compute Exchange live auction for B200 and B300 nodes at GTC DC and the registration link. She will be at GTC DC next week.",
+      "views": 879
+    },
+    {
+      "url": "https://x.com/computeexchange/status/2126441175267913737",
+      "author": "Compute Exchange",
+      "handle": "computeexchange",
+      "posted_utc": "2026-11-27T22:20:58Z",
+      "section": "markets",
+      "summary": "Compute Exchange says the live auction for B200 and B300 nodes at GTC DC begins in 4 days 15 hours and registration closes November 30.",
+      "views": 5270
+    },
+    {
+      "url": "https://x.com/chigrl/status/2126400199446716617",
+      "author": "Tracy Shuchart",
+      "handle": "chigrl",
+      "posted_utc": "2026-11-27T19:38:08Z",
+      "section": "financing",
+      "summary": "Tracy Shuchart reports major banks cutting risk exposure to AI data center financing including ING offering 500 million dollars in loans for sale and HSBC offloading 300 million dollars in Stargate related debt.",
+      "views": 51181
+    },
+    {
+      "url": "https://x.com/0xinternetchild/status/2126391722506924385",
+      "author": "Internet Child",
+      "handle": "0xinternetchild",
+      "posted_utc": "2026-11-27T19:04:27Z",
+      "section": "markets",
+      "summary": "Internet Child claims compute futures will never attract serious money because Ornn OCPI is an unaudited black box with a secret formula that can be changed and no published transaction data. It excludes reserved contracts which are most of the volume.",
+      "views": 4378
+    },
+    {
+      "url": "https://x.com/OrnnExchange/status/2126346309066215703",
+      "author": "Ornn",
+      "handle": "OrnnExchange",
+      "posted_utc": "2026-11-27T16:04:00Z",
+      "section": "markets",
+      "summary": "Ornn states that compute has a market before it has standards. Capital and futures came first while clearing and standards are not yet in place. Research with Sphere labs and FourPillars analyzes implications for investors lenders and the broader market.",
+      "views": 2792
+    },
     {
       "url": "https://x.com/NautilusTrader/status/2126220269530533995",
       "author": "NautilusTrader",
