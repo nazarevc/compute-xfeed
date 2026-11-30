@@ -1,6 +1,42 @@
 {
-  "updated": "2026-11-29T07:18:12Z",
+  "updated": "2026-11-30T07:19:23Z",
   "posts": [
+    {
+      "url": "https://x.com/evanjconrad/status/2127278852951232660",
+      "author": "evan conrad",
+      "handle": "evanjconrad",
+      "posted_utc": "2026-11-30T05:49:36Z",
+      "section": "markets",
+      "summary": "Evan Conrad responds to Carmen Li on compute financialization, expressing skepticism about sufficient reserved contract data for benchmarks and arguing that financializing compute requires someone to handle physical transfer and clearing of clusters.",
+      "views": 2509
+    },
+    {
+      "url": "https://x.com/carmenli/status/2127252321272770745",
+      "author": "Carmen Li",
+      "handle": "carmenli",
+      "posted_utc": "2026-11-30T04:04:10Z",
+      "section": "markets",
+      "summary": "Carmen Li addresses common misconceptions about compute financialization, stating Silicon Data H100 index covers over 100 providers with no single provider over 3.5 percent weight and Compute Exchange organizes a two sided B200 B300 capacity auction at NVIDIA GTC DC on December 2.",
+      "views": 3371
+    },
+    {
+      "url": "https://x.com/carmenli/status/2127190668808172019",
+      "author": "Carmen Li",
+      "handle": "carmenli",
+      "posted_utc": "2026-11-29T23:59:11Z",
+      "section": "markets",
+      "summary": "Carmen Li thanks NVIDIA for supporting the GPU capacity auction, noting a full year of B200 or B300 compute can be secured with a 20 percent down payment for more capital efficiency and pricing certainty, with auction on December 2 and registration by November 30.",
+      "views": 3572
+    },
+    {
+      "url": "https://x.com/OrnnExchange/status/2127090685778038922",
+      "author": "Ornn",
+      "handle": "OrnnExchange",
+      "posted_utc": "2026-11-29T17:21:53Z",
+      "section": "prices",
+      "summary": "Ornn reports in its weekly compute debrief that H100 and B200 rents rebounded, with Ornn H100 index rising 8.3 percent to 3.13 dollars per GPU hour and B200 rising 4.8 percent to 9.53 dollars through November 28, mostly from a November 25 jump.",
+      "views": 3607
+    },
     {
       "url": "https://x.com/thinkentangled/status/2126905551942795375",
       "author": "Entanglement Thinking",
