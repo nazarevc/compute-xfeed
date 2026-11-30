@@ -1,0 +1,589 @@
+{
+  "updated": "2026-11-30T09:09:57Z",
+  "items": [
+    {
+      "author": "evan conrad",
+      "handle": "evanjconrad",
+      "url": "https://x.com/evanjconrad/status/2127267168341602456",
+      "summary": "Evan Conrad agrees with kerman kohli that compute cannot be standardized or treated as homogeneous like oil, and that finance is wrong to want it that way.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-30T05:03:10Z"
+    },
+    {
+      "author": "Arnaud Bertrand",
+      "handle": "RnaudBertrand",
+      "url": "https://x.com/RnaudBertrand/status/2127249506404347942",
+      "summary": "Arnaud Bertrand says Europe is ignoring a major scandal: the US MATCH Act would give the Netherlands 150 days to ban ASML sales and repairs in China or let the US claim jurisdiction over its machines, targeting what he calls Europe's only truly world-class tech company. He points to reporting that the Dutch trade minister vowed to do everything possible to stop the bill.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-30T03:52:59Z"
+    },
+    {
+      "author": "evan conrad",
+      "handle": "evanjconrad",
+      "url": "https://x.com/evanjconrad/status/2127240623132729743",
+      "summary": "Evan Conrad explains, in a video, how SF Compute does physical settlement and what that means.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-30T03:17:41Z"
+    },
+    {
+      "author": "Peter Shor",
+      "handle": "PeterShor1",
+      "url": "https://x.com/PeterShor1/status/2127195683803586799",
+      "summary": "Peter Shor says the internet is officially dead, killed by AI.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-30T00:19:07Z"
+    },
+    {
+      "author": "David Galbraith",
+      "handle": "daveg",
+      "url": "https://x.com/daveg/status/2127180442885566845",
+      "summary": "David Galbraith calls a post a very good point. That post argues LLMs are unlikely to break RSA, because factoring is already well studied and a practical break would still need an algorithm cheap enough to use, even if a polynomial-time method appeared.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-29T23:18:33Z"
+    },
+    {
+      "author": "Ondřej Novák",
+      "handle": "ondrejnovakdev",
+      "url": "https://x.com/ondrejnovakdev/status/2127099010259251208",
+      "summary": "Short reply asking about vast.ai, in response to a post comparing self-paid H100 prices on RunPod, Nebius, Shadeform, and Lambda.",
+      "kind": "like",
+      "posted_utc": "2026-11-29T17:54:58Z"
+    },
+    {
+      "author": "Dragonfly ＞|＜",
+      "handle": "dragonfly",
+      "url": "https://x.com/dragonfly/status/2127051706752229661",
+      "summary": "Dragonfly shares Mark Hadick on why compute is hard to turn into a commodity: unlike oil, chips, the software they run, and power quality are not the same, so a standard compute future is harder for a broad range of users.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-29T14:47:00Z"
+    },
+    {
+      "author": "Matt Renner",
+      "handle": "socialmattr",
+      "url": "https://x.com/socialmattr/status/2127045030766678144",
+      "summary": "Short reply to Evan Conrad agreeing that his points on model capabilities, compute credit, and short-term GPU rental are all correct.",
+      "kind": "like",
+      "posted_utc": "2026-11-29T14:20:28Z"
+    },
+    {
+      "author": "evan conrad",
+      "handle": "evanjconrad",
+      "url": "https://x.com/evanjconrad/status/2127041892030492726",
+      "summary": "Evan Conrad lists what he sees as true, including superexponential model-capability growth, revenue and customer ROI tracking capabilities, compute bottlenecked on credit, and startups paying 50% to 100% prepayments, and concludes that buying GPUs and selling them short term on the open market will have venture returns.",
+      "kind": "like",
+      "posted_utc": "2026-11-29T14:08:00Z"
+    },
+    {
+      "author": "rohit",
+      "handle": "krishnanrohit",
+      "url": "https://x.com/krishnanrohit/status/2126827066347987165",
+      "summary": "Rohit calls a thread the best analysis of the SALP letter he has seen. The quoted thread says Situational Awareness LP's 167-page investor letter, which argues for 2028 superintelligence, was run through Refine for technical review and that issues were found.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-28T23:54:21Z"
+    },
+    {
+      "author": "Matt Renner",
+      "handle": "socialmattr",
+      "url": "https://x.com/socialmattr/status/2126789283310919887",
+      "summary": "Matt Renner says Acasia is considering funding a 48-node B300 cluster in its Dallas data center, seeding $2 million, buying NVIDIA chips on spec, and partnering with a neo-cloud to sell via Token Factory. He says the model shows under a one-year payback and IRRs that can be in the 30%+ pre-tax range with 2.5-3x MOIC, and that this is not a direct solicitation.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-28T21:24:13Z"
+    },
+    {
+      "author": "Bitts",
+      "handle": "bitts_io",
+      "url": "https://x.com/bitts_io/status/2126748002945847570",
+      "summary": "Bitts introduces a permissionless team of AI agents, each with its own computer, built on Bittensor, and says bitts.io is live.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-28T18:40:11Z"
+    },
+    {
+      "author": "Gavin Baker",
+      "handle": "GavinSBaker",
+      "url": "https://x.com/GavinSBaker/status/2126671201086869527",
+      "summary": "Gavin Baker says the SALP letter's key assumption is that recursive self-improvement creates a frontier oligopoly with pricing power, and that frontier market structure may be the most important variable for tech investing over the next two to three years. He argues a more competitive model layer would push surplus to compute, customers, and incumbents, and that recent pace from Google DeepMind's Neon cuts against some of the letter's more extreme assumptions.",
+      "kind": "like",
+      "posted_utc": "2026-11-28T13:35:00Z"
+    },
+    {
+      "author": "Paul Klay",
+      "handle": "PaulKlayVC",
+      "url": "https://x.com/PaulKlayVC/status/2126649928545874221",
+      "summary": "Paul Klay asks where to get uncensored AI for $5 a month and quotes his article titled \"how anyone could hack your company in a few hours for just $5.\"",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-28T12:10:28Z"
+    },
+    {
+      "author": "Shumo Chu",
+      "handle": "shumochu",
+      "url": "https://x.com/shumochu/status/2126480306165440804",
+      "summary": "Shumo Chu agrees with a post that robot tests were mostly broken by hardware and setup issues, not the model, such as a faulty USB-CAN adapter and a stale camera calibration, and says to stay tuned for new robots from General Intelligence Labs.",
+      "kind": "like",
+      "posted_utc": "2026-11-28T00:56:27Z"
+    },
+    {
+      "author": "Sam",
+      "handle": "futurenomics",
+      "url": "https://x.com/futurenomics/status/2126363154880049572",
+      "summary": "Sam posts a satirical dialogue in which Dario Amodei tells Liu Cixin the Trisolarans made a consequentialist argument about humanity's scientific progress, compares Claude to a sophon, and says someone must retain the ability to decide who gets powerful capabilities.",
+      "kind": "like",
+      "posted_utc": "2026-11-27T17:10:56Z"
+    },
+    {
+      "author": "Xtina",
+      "handle": "0xtna",
+      "url": "https://x.com/0xtna/status/2126359647997321435",
+      "summary": "Xtina asks what app feels magic these days, specifically on onboarding, experience, and design.",
+      "kind": "like",
+      "posted_utc": "2026-11-27T16:57:00Z"
+    },
+    {
+      "author": "Matt Ahlborg",
+      "handle": "MattAhlborg",
+      "url": "https://x.com/MattAhlborg/status/2126292162849706010",
+      "summary": "Matt Ahlborg opens a 25-part thread arguing VeniceAI has privacy problems, saying this week's controversy is not the first and that people have long questioned how Erik Voorhees describes its privacy, models, and token.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-27T12:28:50Z"
+    },
+    {
+      "author": "Edo",
+      "handle": "edotreccani",
+      "url": "https://x.com/edotreccani/status/2126281106244682023",
+      "summary": "Edo shares a November Zurich update and invites sign-ups on his website, listing several local founders and raises, including a Noeri team with $110 million in the bank, a $45 million round, a $30 million announcement, and a $6 million raise.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-27T11:44:54Z"
+    },
+    {
+      "author": "Julien B.",
+      "handle": "bneiluj",
+      "url": "https://x.com/bneiluj/status/2126232126471176408",
+      "summary": "Julien B. is skeptical that AI doing all the work and bringing abundance will make people happy, saying he does not know anyone who became happier with nothing to work toward, and that people will still need a reason to get out of bed.",
+      "kind": "like",
+      "posted_utc": "2026-11-27T08:30:17Z"
+    },
+    {
+      "author": "Xtina",
+      "handle": "0xtna",
+      "url": "https://x.com/0xtna/status/2126004675896037654",
+      "summary": "Xtina posts \"my personality btw\" with photos, quoting her earlier line that founder-led marketing only works if the founder has a personality.",
+      "kind": "like",
+      "posted_utc": "2026-11-26T17:26:28Z"
+    },
+    {
+      "author": "peter",
+      "handle": "peternoszek",
+      "url": "https://x.com/peternoszek/status/2125877854181392619",
+      "summary": "Peter writes that compute is not fungible, quoting Carmen Li on how new US restrictions on remote access to advanced compute could free rental capacity and pressure near-term spot prices while discouraging later deployments in Asia, so investors should watch the forward curve, not just the spot price.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-26T09:02:31Z"
+    },
+    {
+      "author": "Kydo",
+      "handle": "0xkydo",
+      "url": "https://x.com/0xkydo/status/2125849897694114005",
+      "summary": "Kydo argues criticism of Venice is overblown because the company is fairly transparent that many models are not end-to-end encrypted and that some only offer ZDR by legal agreement. He still wants to know how much usage is truly end-to-end encrypted versus anonymized or ZDR endpoints, given Venice's privacy branding.",
+      "kind": "like",
+      "posted_utc": "2026-11-26T07:11:26Z"
+    },
+    {
+      "author": "Jimmy Apples 🍎/acc",
+      "handle": "apples_jimmy",
+      "url": "https://x.com/apples_jimmy/status/2125821522350919841",
+      "summary": "Jimmy Apples says a paper from an OpenAI staff member, highlighted by roon around Thanksgiving, may be a breakthrough unifying Einstein's theory of gravity with quantum mechanics. The quoted post points to Ven Chandrasekaran's proposal for a quantum theory of vacuum gravity in 4d (arXiv 2611.34924).",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-26T05:18:41Z"
+    },
+    {
+      "author": "KTibow",
+      "handle": "KTibow",
+      "url": "https://x.com/KTibow/status/2125766657213939943",
+      "summary": "KTibow says Venice, a billion-dollar company, sold 113 billion ZDR tokens to OpenRouter the previous day, with most going to Baseten, Deepinfra, Fireworks, and Parasail.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-26T01:40:40Z"
+    },
+    {
+      "author": "Gavin Purcell",
+      "handle": "gavinpurcell",
+      "url": "https://x.com/gavinpurcell/status/2125737349124624653",
+      "summary": "Gavin Purcell urges people to watch a quoted post on a PC because it did not load well on his phone, calling it truly bonkers. The quoted post says Opus 5.6 is the most powerful model the author has used and links a Claude artifact.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-25T23:44:12Z"
+    },
+    {
+      "author": "Speridlabs",
+      "handle": "speridlabs",
+      "url": "https://x.com/speridlabs/status/2125723233546834005",
+      "summary": "Speridlabs says Idol now runs locally on a Mac, crediting the Hugging Face team, after Caleb posted a CLI that turns object photos into 3D Gaussian splats in about 16 seconds on an M3 Max.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-25T22:48:07Z"
+    },
+    {
+      "author": "atomic.chat",
+      "handle": "atomic_chat_hq",
+      "url": "https://x.com/atomic_chat_hq/status/2125673484076593218",
+      "summary": "atomic.chat says Inkling 2 Mini 26B is running locally on an iPhone 16 Pro after being quantized to 1 bit (6.88 GB) with 81.1% accuracy, and that Inkling runs 40% faster with their experts offloading to flash memory.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-25T19:30:26Z"
+    },
+    {
+      "author": "Caleb",
+      "handle": "calebfahlgren",
+      "url": "https://x.com/calebfahlgren/status/2125657606169526514",
+      "summary": "Caleb says Speridlabs' Idol model turns images of an object into a 3D Gaussian splat and that he made a CLI to run it locally on a Mac, with most photos taking about 16 seconds on an M3 Max.",
+      "kind": "like",
+      "posted_utc": "2026-11-25T18:27:20Z"
+    },
+    {
+      "author": "Jesus Rodriguez",
+      "handle": "jrdothoughts",
+      "url": "https://x.com/jrdothoughts/status/2125634905300414802",
+      "summary": "Jesus Rodriguez shares his X article \"The Four Clocks of Compute Credit.\"",
+      "kind": "like",
+      "posted_utc": "2026-11-25T16:57:08Z"
+    },
+    {
+      "author": "Xtina",
+      "handle": "0xtna",
+      "url": "https://x.com/0xtna/status/2125634621333446744",
+      "summary": "Xtina says founder-led marketing only works if the founder has a personality.",
+      "kind": "like",
+      "posted_utc": "2026-11-25T16:56:00Z"
+    },
+    {
+      "author": "David Ch",
+      "handle": "chhddavid",
+      "url": "https://x.com/chhddavid/status/2125586011187015799",
+      "summary": "David Ch calls a launch terrifying: Treg's People API, powered by typesafeai, is a people-search tool priced at $0.07 per full profile search, claiming it can find phone numbers, social traces, and personal emails.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-25T13:42:51Z"
+    },
+    {
+      "author": "Simon Taylor",
+      "handle": "sytaylor",
+      "url": "https://x.com/sytaylor/status/2124792060074967254",
+      "summary": "Simon Taylor says Maya is criminally under-followed, quoting her article \"Compute Latency as a Credit Instrument.\"",
+      "kind": "like",
+      "posted_utc": "2026-11-23T09:07:58Z"
+    },
+    {
+      "author": "will depue",
+      "handle": "willdepue",
+      "url": "https://x.com/willdepue/status/2124786003231781281",
+      "summary": "Will Depue recommends Ryan Greene's post on compression and intelligence as the place to start on that topic.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-23T08:43:54Z"
+    },
+    {
+      "author": "Shumo Chu",
+      "handle": "shumochu",
+      "url": "https://x.com/shumochu/status/2124616093226729751",
+      "summary": "Shumo Chu says his team solves planning and visual reasoning first, then manipulation, arguing most roboticists are wrong and that bitter lessons win again. He quotes a post saying instruction understanding, planning, in-context learning, memory, and long-horizon work should sit in LLMs rather than VLA or WAM models.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-22T21:28:44Z"
+    },
+    {
+      "author": "Shumo Chu",
+      "handle": "shumochu",
+      "url": "https://x.com/shumochu/status/2124336312295772213",
+      "summary": "Shumo Chu says he joined the waitlist for Tau Robotics humanoid robots that clean a home for one, two, or three hours, and shares a referral link.",
+      "kind": "like",
+      "posted_utc": "2026-11-22T02:56:59Z"
+    },
+    {
+      "author": "Ethan Mollick",
+      "handle": "emollick",
+      "url": "https://x.com/emollick/status/2124335219499012430",
+      "summary": "Ethan Mollick answers a request for sci-fi to read now by adding Robin Sloan's Moonbound, a future science fantasy in which LLM-like AIs play a central role, alongside earlier suggestions such as Watts, Banks, Chambers, Vinge, Douglas Adams, Stross, and Egan.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-22T02:52:39Z"
+    },
+    {
+      "author": "Miguel Piedrafita ✨",
+      "handle": "m1guelpf",
+      "url": "https://x.com/m1guelpf/status/2124259922007175453",
+      "summary": "Miguel Piedrafita introduces Exo, a free and open-source, Superhuman-inspired macOS email client written in Rust with no Electron or webviews and no third-party servers.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-21T21:53:26Z"
+    },
+    {
+      "author": "Michael Jackson",
+      "handle": "WorkMJ",
+      "url": "https://x.com/WorkMJ/status/2124077124537725004",
+      "summary": "Michael Jackson quotes the line that Europeans \"can't even put on a sweater to save Europe\" and shares a post about Andrew Ross Sorkin reacting as Palmer Luckey discusses Ukraine, Elon Musk, and Donald Trump.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-21T09:47:04Z"
+    },
+    {
+      "author": "Mikko Ohtamaa",
+      "handle": "moo9000",
+      "url": "https://x.com/moo9000/status/2124072732912459964",
+      "summary": "Mikko Ohtamaa says he called LLM routers honeypots for stealing data three months ago, quotes OpenRouter saying it was not affected and does not use keys it does not control, and now claims that was a lie because security researchers found OpenRouter sending private keys to China.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-21T09:29:37Z"
+    },
+    {
+      "author": "Or Hiltch",
+      "handle": "_orcaman",
+      "url": "https://x.com/_orcaman/status/2124035831329341739",
+      "summary": "Or Hiltch flags a crazy incident on OpenRouter and quotes Michael's summary: someone accessed outputs sent to MiniMax, discovered by secret links opened 40 to 130 hours later, and that AltasCloud, Novita, and StreamLake were reportedly forwarding requests to MiniMax.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-21T07:02:59Z"
+    },
+    {
+      "author": "Michael",
+      "handle": "michael_chomsky",
+      "url": "https://x.com/michael_chomsky/status/2124008002571428224",
+      "summary": "Michael summarizes the OpenRouter incident: outputs sent to MiniMax were accessible, found via secret links opened 40 to 130 hours later, and AltasCloud, Novita, and StreamLake were forwarding requests to MiniMax.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-21T05:12:24Z"
+    },
+    {
+      "author": "BURKOV",
+      "handle": "burkov",
+      "url": "https://x.com/burkov/status/2123989981538435312",
+      "summary": "BURKOV says almost everything sent to OpenRouter is read by someone unless proven otherwise, and that a request to an open-weight model served from someone's basement has, in his estimate, a 97.7% chance of being saved and analyzed.",
+      "kind": "like",
+      "posted_utc": "2026-11-21T04:00:48Z"
+    },
+    {
+      "author": "martin_casado",
+      "handle": "martin_casado",
+      "url": "https://x.com/martin_casado/status/2123979061257281742",
+      "summary": "Martin Casado argues that computers are overtaking humans at language, math, and digital compute just as scientific discovery has slowed relative to investment, and that this new tool opens another age of discovery, even if how far it will go is unclear.",
+      "kind": "like",
+      "posted_utc": "2026-11-21T03:17:24Z"
+    },
+    {
+      "author": "Prince Canuma",
+      "handle": "Prince_Canuma",
+      "url": "https://x.com/Prince_Canuma/status/2123925241709691378",
+      "summary": "Prince Canuma says Inkling 2 Mini is now on MLX-VLM. The quoted post describes Inkling 2 Mini as a 26-billion-parameter looped transformer, small enough to run on a laptop, with a 20.1 score on the AA Index, after some people found Inkling 2 Small too large at 594 billion parameters.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-20T23:43:32Z"
+    },
+    {
+      "author": "shayon",
+      "handle": "shayonsengupta",
+      "url": "https://x.com/shayonsengupta/status/2123898139061232109",
+      "summary": "shayon writes that the last thought he often has when falling asleep is that there really is not anything better than financial engineering.",
+      "kind": "like",
+      "posted_utc": "2026-11-20T21:55:51Z"
+    },
+    {
+      "author": "a16z",
+      "handle": "a16z",
+      "url": "https://x.com/a16z/status/2123880414448423423",
+      "summary": "a16z shares Nick Bostrom, speaking with Eddy Lazzarin, on whether understanding the universe could reveal a shared purpose for humanity, including the idea that if we are in a simulation the creators likely had a reason, and whether some set of facts would lead everyone to the same next step.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-20T20:45:25Z"
+    },
+    {
+      "author": "Jesus Rodriguez",
+      "handle": "jrdothoughts",
+      "url": "https://x.com/jrdothoughts/status/2123878865588064650",
+      "summary": "Jesus Rodriguez says AI might have just cracked the Riemann Hypothesis, a problem open for 167 years, and that the market responded by asking about Q3 capex guidance.",
+      "kind": "like",
+      "posted_utc": "2026-11-20T20:39:15Z"
+    },
+    {
+      "author": "yoni rechtman",
+      "handle": "yrechtman",
+      "url": "https://x.com/yrechtman/status/2123804104996577773",
+      "summary": "yoni rechtman riffs on the explorer meme: born too early for the stars, too late for the seas, and just on time to sell egocentric video data to the labs.",
+      "kind": "like",
+      "posted_utc": "2026-11-20T15:42:11Z"
+    },
+    {
+      "author": "tyce",
+      "handle": "tycenjm",
+      "url": "https://x.com/tycenjm/status/2123522915786535182",
+      "summary": "tyce posts a video reply to his wife asking \"What's #SlopCore?\"",
+      "kind": "like",
+      "posted_utc": "2026-11-19T21:04:50Z"
+    },
+    {
+      "author": "The SI Maximalist 🎬💙",
+      "handle": "thesimaximalist",
+      "url": "https://x.com/thesimaximalist/status/2123503328000897387",
+      "summary": "The SI Maximalist highlights a music video, \"Attention Is All You Need\" by tetsuoai, that puts 131 AI agents to work on a video for a piano melody, calling it an absolute slop core banger.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-19T19:47:00Z"
+    },
+    {
+      "author": "jackie",
+      "handle": "lambdacalcc",
+      "url": "https://x.com/lambdacalcc/status/2123476146427724227",
+      "summary": "jackie shares a video labeled \"The labs' alignment strategy\" and quotes Dwarkesh saying Paul Christiano thinks no single current alignment approach has more than a 50% chance of getting superintelligences to do what a particular human user wants.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-19T17:59:00Z"
+    },
+    {
+      "author": "a16z",
+      "handle": "a16z",
+      "url": "https://x.com/a16z/status/2123452728722833673",
+      "summary": "a16z says Nick Bostrom argues that delaying superintelligence has its own risks, including postponed medical breakthroughs, and that AI's upside could include new possibilities for intelligence, emotional depth, creativity, and connection. The post promotes his conversation with Eddy Lazzarin and Elena Burger on Deep Utopia and human purpose.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-19T16:25:57Z"
+    },
+    {
+      "author": "Jesus Rodriguez",
+      "handle": "jrdothoughts",
+      "url": "https://x.com/jrdothoughts/status/2123415907024208149",
+      "summary": "Jesus Rodriguez argues agentic swarms are becoming an architecture pattern, citing OpenAI's Swarm, Google's AI co-scientist, Anthropic's parallel investigators, a 16-agent compiler project, and an OpenAI run of about 10,000 agents on Navier-Stokes, and says swarms loop on evidence rather than following a fixed workflow.",
+      "kind": "like",
+      "posted_utc": "2026-11-19T13:59:38Z"
+    },
+    {
+      "author": "Brian Schechter",
+      "handle": "BSchech",
+      "url": "https://x.com/BSchech/status/2123136538708160552",
+      "summary": "Brian Schechter shares his X article \"Primary's Call for Compute Startups.\"",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-18T19:29:31Z"
+    },
+    {
+      "author": "General Intelligence Labs",
+      "handle": "gi_labs",
+      "url": "https://x.com/gi_labs/status/2122539117028491463",
+      "summary": "General Intelligence Labs quotes Shumo Chu's article \"Robotics data is an alignment problem,\" adding \"few.\"",
+      "kind": "like",
+      "posted_utc": "2026-11-17T03:55:35Z"
+    },
+    {
+      "author": "thijs",
+      "handle": "thijs",
+      "url": "https://x.com/thijs/status/2122416145517117463",
+      "summary": "thijs says he recreated the entire world in Minecraft at 1:1 scale, including furnished interiors, by training a world-to-Minecraft generator on maps data, and points people to worldcraft.gg to try their neighborhood.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-16T19:46:56Z"
+    },
+    {
+      "author": "farbood",
+      "handle": "farbood",
+      "url": "https://x.com/farbood/status/2122413856693858581",
+      "summary": "farbood urges people to download Lastbook, a free, open-source, offline guide to surviving and rebuilding society, while quoting a breaking post about major outages at Chase and Bank of America.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-16T19:37:50Z"
+    },
+    {
+      "author": "Kevin Rose",
+      "handle": "kevinrose",
+      "url": "https://x.com/kevinrose/status/2122394902168473975",
+      "summary": "Kevin Rose says DocuSign wants $8,100 a year from a 15-person team to sign PDFs, so he built SignuDoc, an open-source, one-click Vercel-deployed alternative at $0 per seat, with white-label branding, audit trails, and tamper-evident seals, and documents that never leave your cloud.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-16T18:22:31Z"
+    },
+    {
+      "author": "Oğuz Ergin",
+      "handle": "oguzergin",
+      "url": "https://x.com/oguzergin/status/2121618628365996505",
+      "summary": "Oguz Ergin says a Jensen Huang comedy video is one of the most successful he has seen and one of the most technically successful AI videos, and that anyone curious about how films and series will be made should watch it.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-14T14:57:53Z"
+    },
+    {
+      "author": "ＭΞΛＧＧＹ",
+      "handle": "gy_meag",
+      "url": "https://x.com/gy_meag/status/2121576755378934255",
+      "summary": "MEAGGY posts a video presented as the EU circus, simply explained.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-14T12:11:30Z"
+    },
+    {
+      "author": "will depue",
+      "handle": "willdepue",
+      "url": "https://x.com/willdepue/status/2121404712344060348",
+      "summary": "Will Depue reacts with shock to a post about an Anthropic IPO-roadshow slide that, on a log scale, shows continued superexponential pretraining efficiency, with Mythos already retrainable using a fraction of the original compute.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-14T00:47:51Z"
+    },
+    {
+      "author": "kerman kohli",
+      "handle": "kermankohli",
+      "url": "https://x.com/kermankohli/status/2121373787036000604",
+      "summary": "kerman kohli says it is better to be a compute landlord than to sell inference, which gets squeezed from multiple sides. He quotes a post arguing that simply renting B300s, running vLLM or SGLang, and listing on OpenRouter no longer prints money, because listing is hard, competition is brutal, and some providers price below cost.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-13T22:44:58Z"
+    },
+    {
+      "author": "Jason Black",
+      "handle": "jasonblackxyz",
+      "url": "https://x.com/jasonblackxyz/status/2121327837579751878",
+      "summary": "Jason Black strongly agrees with a post summing up 60 conversations in San Francisco on robotics, covering data, models, deployment, hardware, money, and where the bottleneck goes next, titled \"What 60 conversations taught me about robotics.\"",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-13T19:42:23Z"
+    },
+    {
+      "author": "Antonio Alonso-Stepanov",
+      "handle": "antonioalstep",
+      "url": "https://x.com/antonioalstep/status/2121297948869058939",
+      "summary": "Antonio Alonso-Stepanov says Anthropic and NVIDIA are hunting for data centers 5 MW at a time: Anthropic has $901 billion of compute on order and is still asking for 5 to 10 MW in old buildings, NVIDIA has proposed converting 130+ old phone buildings in up to 20 states, and Crusoe will build 3.5 MW sites on a factory line. He notes 5 MW is about 2,500 GPUs and $125 million a year in rent.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-13T17:43:37Z"
+    },
+    {
+      "author": "Sam Kampner",
+      "handle": "KampnerSam",
+      "url": "https://x.com/KampnerSam/status/2121291174015017398",
+      "summary": "Sam Kampner says neocloud stocks (NBIS, IREN, CRWV) are crashing just as underlying demand is exploding, pointing to Anthropic's S-1: compute spend rose from $5.6 billion on $11.6 billion revenue in Q2 2026 to $9.9 billion on $17 billion in Q3, a 77% increase in one quarter. He argues Anthropic may need far more compute next year and has been willing to pay as much as $50 million per MW.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-13T17:16:42Z"
+    },
+    {
+      "author": "bernie",
+      "handle": "berniebiased",
+      "url": "https://x.com/berniebiased/status/2121270207490802172",
+      "summary": "bernie calls a podcast appearance the secret sauce on GPU financing, quoting a question about how to get 3-year financing with a 2-year offtake contract, with Richard O'Donohue on the Finance Connect Podcast.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-13T15:53:23Z"
+    },
+    {
+      "author": "sharfovii",
+      "handle": "sharfovii",
+      "url": "https://x.com/sharfovii/status/2121254982104101281",
+      "summary": "sharfovii highlights a clip in which, he says, Anthropic CEO Dario Amodei called it wild that people are still talking about the same tired political issues when we are near the end of the AI exponential, and points to his article \"Harness, Loops, Graphs: What Each Layer Fixes and What It Breaks.\"",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-13T14:52:53Z"
+    },
+    {
+      "author": "Nutty",
+      "handle": "NuttyCLD",
+      "url": "https://x.com/NuttyCLD/status/2121137388340862976",
+      "summary": "Nutty shares the X article \"An Investor's Handbook V - Physical AI.\"",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-13T07:05:36Z"
+    },
+    {
+      "author": "David Hendrickson",
+      "handle": "TeksEdge",
+      "url": "https://x.com/TeksEdge/status/2121032041869263062",
+      "summary": "David Hendrickson reports that hardware researcher Kate unlocked disabled hardware on NVIDIA's CMP 170HX mining card, which uses GA100 silicon, expanding VRAM from 8 GB to 80 GiB on 9 of 10 cards examined and posting an FP16 benchmark of 85.86 TFLOPS versus 72.49 TFLOPS for a retail A100, using voltage glitching and fuse modifications.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-13T00:07:00Z"
+    },
+    {
+      "author": "Blake Scholl 🛫",
+      "handle": "bscholl",
+      "url": "https://x.com/bscholl/status/2120951865408172160",
+      "summary": "Blake Scholl offers a hypothetical: Nvidia fires Jensen, NVDA crashes, Elon hires Jensen, SPCX soars and can acquire Nvidia, and Jensen returns while the Nvidia board is out.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-12T18:48:24Z"
+    },
+    {
+      "author": "Mirendil",
+      "handle": "mirendil",
+      "url": "https://x.com/mirendil/status/2120925754074804403",
+      "summary": "Mirendil announces a $1 billion Series A led by Kleiner Perkins and Clearlake, saying making frontier AI R&D more accessible is the most direct path to AI that solves pressing problems in science and technology.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-12T17:04:39Z"
+    },
+    {
+      "author": "Matt Renner",
+      "handle": "socialmattr",
+      "url": "https://x.com/socialmattr/status/2120149149878292773",
+      "summary": "Matt Renner says he deleted an earlier post about a Dallas B300 cluster because it could have been read as a general solicitation, which he says it was not. He describes GPUs as a new asset class for accredited investors, with returns often in the mid-20s to 30% IRR and 1.5-2x MOIC pre-tax, and offers informational DMs only.",
+      "kind": "bookmark",
+      "posted_utc": "2026-11-10T13:38:42Z"
+    }
+  ]
+}
