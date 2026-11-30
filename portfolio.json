@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-28T08:41:58Z",
+  "updated": "2026-11-30T09:25:45Z",
   "items": [
+    {
+      "url": "https://x.com/layerlens_ai/status/2127108030063882438",
+      "company": "LayerLens",
+      "kind": "post",
+      "date_utc": "2026-11-29T18:30:48Z",
+      "source": "X",
+      "headline": "LayerLens: a disputes agent on GPT-6 Astra missed a customer's $4,850 credit",
+      "summary": "LayerLens tested a bank disputes agent in its test bank built on Postgres, Zendesk and Gmail. On OpenAI GPT 6 Astra, the agent used the wrong date and left a customer without her $4,850 provisional credit in 3 of 3 runs. On five other models it credited her in all 12 finished runs."
+    },
     {
       "url": "https://layerlens.ai/blog/ai-model-update-payment-hold",
       "company": "LayerLens",
