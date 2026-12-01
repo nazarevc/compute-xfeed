@@ -1,6 +1,38 @@
 {
-  "updated": "2026-11-30T09:32:34Z",
+  "updated": "2026-12-01T08:13:52Z",
   "items": [
+    {
+      "url": "https://x.com/ComputeDesk/status/2127513591515640148",
+      "author": "Compute Desk",
+      "handle": "ComputeDesk",
+      "posted_utc": "2026-11-30T21:22:22Z",
+      "kind": "bookmark",
+      "summary": "Compute Desk thanks Internet Child for an analysis of compute indices that goes beyond headlines. It calls the work true diligence."
+    },
+    {
+      "url": "https://x.com/Scobleizer/status/2127451799057535122",
+      "author": "Robert Scoble",
+      "handle": "Scobleizer",
+      "posted_utc": "2026-11-30T17:16:49Z",
+      "kind": "like",
+      "summary": "Robert Scoble says AgentCloak replaces a customer's real name with a fake one before the AI model sees it. It restores the name afterward."
+    },
+    {
+      "url": "https://x.com/kaepora/status/2127377768606232665",
+      "author": "Nadim Kobeissi",
+      "handle": "kaepora",
+      "posted_utc": "2026-11-30T12:22:39Z",
+      "kind": "like",
+      "summary": "Nadim Kobeissi says he does not believe the rumored Anthropic cryptanalytic result affects Bitcoin or Ethereum as deployed today."
+    },
+    {
+      "url": "https://x.com/kaepora/status/2127356379153211694",
+      "author": "Nadim Kobeissi",
+      "handle": "kaepora",
+      "posted_utc": "2026-11-30T10:57:39Z",
+      "kind": "like",
+      "summary": "Nadim Kobeissi says he obtained a significant cryptanalytic result Anthropic plans to publish this week. He says it does not concern RSA and appears to come from prompting Claude."
+    },
     {
       "url": "https://x.com/evanjconrad/status/2127267168341602456",
       "author": "evan conrad",
@@ -8,6 +40,14 @@
       "posted_utc": "2026-11-30T05:03:10Z",
       "kind": "bookmark",
       "summary": "evan conrad writes \"Correct\" on a post arguing compute will never be standardized. The quoted post says finance wants to treat compute as homogeneous, like oil, but cannot."
+    },
+    {
+      "url": "https://x.com/carmenli/status/2127252321272770745",
+      "author": "Carmen Li",
+      "handle": "carmenli",
+      "posted_utc": "2026-11-30T04:04:10Z",
+      "kind": "bookmark",
+      "summary": "Carmen Li rebuts six common misconceptions about compute financialization. She argues vertical integration is a business model, and financializing compute does not require controlling compute."
     },
     {
       "url": "https://x.com/RnaudBertrand/status/2127249506404347942",
@@ -760,46 +800,6 @@
       "posted_utc": "2026-11-07T16:14:26Z",
       "kind": "bookmark",
       "summary": "Audn AI introduces what it calls the most downloaded unrestricted Kimi K3.1 Pro for offensive cyber on Hugging Face. The company lists paid access options and says the model still scores about 33 percent on its delivery measure."
-    },
-    {
-      "url": "https://x.com/leothecurious/status/2118814091498156062",
-      "author": "davinci",
-      "handle": "leothecurious",
-      "posted_utc": "2026-11-06T21:13:39Z",
-      "kind": "bookmark",
-      "summary": "davinci calls a result neurosymbolic. The quoted thread says agents re-architected a model in training and lifted reasoning accuracy from 55% to 84%."
-    },
-    {
-      "url": "https://x.com/b3labs/status/2118795656471212431",
-      "author": "B3",
-      "handle": "b3labs",
-      "posted_utc": "2026-11-06T20:00:24Z",
-      "kind": "bookmark",
-      "summary": "B3 says financing a GPU cluster can cost 7 to 15% a year, depending on who rents the GPUs. It argues lenders price the contract more than the machine, and now want live tokens-per-second data."
-    },
-    {
-      "url": "https://x.com/humancapitol/status/2118751017802023181",
-      "author": "Kevin Miao",
-      "handle": "humancapitol",
-      "posted_utc": "2026-11-06T17:03:01Z",
-      "kind": "bookmark",
-      "summary": "Kevin Miao calls a piece the most realistic take on compute markets he has read as a credit investor. He says it is a must read, quoting the article Does Not Compute."
-    },
-    {
-      "url": "https://x.com/alexsongis/status/2118743206519070769",
-      "author": "Alex Song",
-      "handle": "alexsongis",
-      "posted_utc": "2026-11-06T16:31:59Z",
-      "kind": "bookmark",
-      "summary": "Alex Song calls an Ornn Exchange article a fun read. Its title is Introduction to Compute Markets #1: The Primary Market."
-    },
-    {
-      "url": "https://x.com/EmperoAI/status/2118741676852396043",
-      "author": "Empero",
-      "handle": "EmperoAI",
-      "posted_utc": "2026-11-06T16:25:54Z",
-      "kind": "bookmark",
-      "summary": "Empero introduces Manta, its long-context model. The company says Manta reads a hundred million tokens in one prompt, with early access opening soon."
     }
   ]
 }
