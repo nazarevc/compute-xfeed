@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-01T08:13:52Z",
+  "updated": "2026-12-02T08:16:42Z",
   "items": [
+    {
+      "url": "https://x.com/Abbasshaikh/status/2127721762809057332",
+      "author": "Abbas",
+      "handle": "Abbasshaikh",
+      "posted_utc": "2026-12-01T11:09:34Z",
+      "kind": "like",
+      "summary": "Abbas asks whether anyone is based in Portugal."
+    },
+    {
+      "url": "https://x.com/geohotarchive/status/2127692247562961201",
+      "author": "george hotz archive",
+      "handle": "geohotarchive",
+      "posted_utc": "2026-12-01T09:12:17Z",
+      "kind": "like",
+      "summary": "George Hotz Archive shares a blog post titled \"Get in losers, we're building AI\"."
+    },
+    {
+      "url": "https://x.com/kermankohli/status/2127690928567791987",
+      "author": "kerman kohli",
+      "handle": "kermankohli",
+      "posted_utc": "2026-12-01T09:07:02Z",
+      "kind": "bookmark",
+      "summary": "Kerman Kohli says his goal is to create a compute venture capital fund that invests GPU hours for equity."
+    },
+    {
+      "url": "https://x.com/allTheYud/status/2127531067737555392",
+      "author": "Eliezer Yudkowsky",
+      "handle": "allTheYud",
+      "posted_utc": "2026-11-30T22:31:48Z",
+      "kind": "bookmark",
+      "summary": "Eliezer Yudkowsky argues AI executives cannot articulate a positive vision for a future with AGI. He says none were selected for original intellectual vision."
+    },
     {
       "url": "https://x.com/ComputeDesk/status/2127513591515640148",
       "author": "Compute Desk",
@@ -768,38 +800,6 @@
       "posted_utc": "2026-11-08T19:22:00Z",
       "kind": "bookmark",
       "summary": "Karim Beguir says unreleased Anthropic models sit halfway between AI2027's Agents-1 and 2. He argues this path, if continued, means a world-changing intelligence explosion in 2027."
-    },
-    {
-      "url": "https://x.com/Midnight_Captl/status/2119225135777632300",
-      "author": "Nick Dorsey",
-      "handle": "Midnight_Captl",
-      "posted_utc": "2026-11-08T00:27:00Z",
-      "kind": "bookmark",
-      "summary": "Nick Dorsey shares @computeexchange's message on the secondary market for compute. He suspects compute sourcing will get more urgent as future supply looks less certain."
-    },
-    {
-      "url": "https://x.com/ai/status/2119195613141385308",
-      "author": "anand iyer",
-      "handle": "ai",
-      "posted_utc": "2026-11-07T22:29:41Z",
-      "kind": "bookmark",
-      "summary": "anand iyer argues a proof of the Aaronson-Ambainis conjecture does not mean quantum computing is dead. He says it only limits unstructured speedups, while structured uses like Shor's algorithm remain."
-    },
-    {
-      "url": "https://x.com/kirbywinfield/status/2119184781783257297",
-      "author": "Trill Gurley",
-      "handle": "kirbywinfield",
-      "posted_utc": "2026-11-07T21:46:39Z",
-      "kind": "like",
-      "summary": "Trill Gurley says hundreds of pre-seed funds already write 250k to 500k dollar checks. He argues that failing to raise from them is probably a founder issue, not a lack of reliable funding."
-    },
-    {
-      "url": "https://x.com/audn_ai/status/2119101177115652589",
-      "author": "Audn AI",
-      "handle": "audn_ai",
-      "posted_utc": "2026-11-07T16:14:26Z",
-      "kind": "bookmark",
-      "summary": "Audn AI introduces what it calls the most downloaded unrestricted Kimi K3.1 Pro for offensive cyber on Hugging Face. The company lists paid access options and says the model still scores about 33 percent on its delivery measure."
     }
   ]
 }
