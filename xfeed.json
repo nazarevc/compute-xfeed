@@ -1,1 +1,95 @@
-PLACEHOLDER_FOR_FULL_JSON_FROM_/tmp/xfeed.json
+{
+  "updated": "2026-12-02T07:19:55Z",
+  "posts": [
+    {
+      "url": "https://x.com/gaze_observer/status/2128018136393978147",
+      "author": "The Cloaked Gaze",
+      "handle": "gaze_observer",
+      "posted_utc": "2026-12-02T06:47:15Z",
+      "section": "prices",
+      "summary": "GPU rental rates have jumped 20 to 70 percent over the past year. An eight chip Nvidia H100 server costs 2.5 to 4 crore rupees in India. Renting one on demand costs 379 to 596 rupees an hour.",
+      "views": 1124
+    },
+    {
+      "url": "https://x.com/howellnatoyi/status/2128006127887774168",
+      "author": "Jake Howell",
+      "handle": "howellnatoyi",
+      "posted_utc": "2026-12-02T05:59:31Z",
+      "section": "financing",
+      "summary": "IREN secured 3.6 billion dollars in GPU financing at approximately 6 percent for its Microsoft deployment and 2.4 billion dollars at a fixed 9 percent rate for Mackenzie expansion. Roughly 6 billion dollars still needs to be secured.",
+      "views": 1011
+    },
+    {
+      "url": "https://x.com/Polymarket/status/2127995676638278044",
+      "author": "Polymarket",
+      "handle": "Polymarket",
+      "posted_utc": "2026-12-02T05:18:00Z",
+      "section": "markets",
+      "summary": "Polymarket launched a new prediction market on which AI companies default before 2028.",
+      "views": 20037
+    },
+    {
+      "url": "https://x.com/MRRydon/status/2127968503395201047",
+      "author": "Mark",
+      "handle": "MRRydon",
+      "posted_utc": "2026-12-02T03:30:01Z",
+      "section": "prices",
+      "summary": "Silicon Data H100 index was 3.04 dollars per GPU hour on 30 November. Ornn printed 3.20 dollars on 29 November. The term curve is almost flat. CME has filed H100 and B200 rental futures.",
+      "views": 1560
+    },
+    {
+      "url": "https://x.com/carmenli/status/2127888374337777921",
+      "author": "Carmen Li",
+      "handle": "carmenli",
+      "posted_utc": "2026-12-01T22:11:37Z",
+      "section": "prices",
+      "summary": "Silicon Data spent nearly a year strengthening governance and received a clean AT-C 205 opinion for its compute benchmark. Independent assurance is needed when billions may settle against compute benchmarks.",
+      "views": 687
+    },
+    {
+      "url": "https://x.com/CMEGroup/status/2127871214378979608",
+      "author": "CME Group",
+      "handle": "CMEGroup",
+      "posted_utc": "2026-12-01T21:03:26Z",
+      "section": "markets",
+      "summary": "CME Group is launching standard 100x and Micro 10x Anthropic futures on 21 December for capital efficient exposure to one of AI's biggest names.",
+      "views": 4314
+    },
+    {
+      "url": "https://x.com/carmenli/status/2127847598832660886",
+      "author": "Carmen Li",
+      "handle": "carmenli",
+      "posted_utc": "2026-12-01T19:29:35Z",
+      "section": "markets",
+      "summary": "Compute Exchange is holding a live remote auction for B200 and B300 nodes on 2 December from 9am to 3pm ET. Follow live compute prices throughout the day.",
+      "views": 842
+    },
+    {
+      "url": "https://x.com/carmenli/status/2127827695811678330",
+      "author": "Carmen Li",
+      "handle": "carmenli",
+      "posted_utc": "2026-12-01T18:10:30Z",
+      "section": "prices",
+      "summary": "Quoted GPU prices are not necessarily executable. Even executed transaction prices are not necessarily representative market prices. Benchmarks require normalization and independent governance.",
+      "views": 2358
+    },
+    {
+      "url": "https://x.com/silicondata/status/2127765115080499338",
+      "author": "Silicon Data",
+      "handle": "silicondata",
+      "posted_utc": "2026-12-01T14:01:50Z",
+      "section": "prices",
+      "summary": "Silicon Data worked with a leading accounting firm to conduct an AT-C 205 examination of adherence to IOSCO Principles and received a clean opinion for its GPU index.",
+      "views": 2919
+    },
+    {
+      "url": "https://x.com/silicondata/status/2127748533193249033",
+      "author": "Silicon Data",
+      "handle": "silicondata",
+      "posted_utc": "2026-12-01T12:55:56Z",
+      "section": "prices",
+      "summary": "Silicon Data published a blog evaluating Leopold Aschenbrenner's predictions about GPU compute costs and frontier AI labs against its data.",
+      "views": 12646
+    }
+  ]
+}
