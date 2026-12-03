@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-02T08:16:42Z",
+  "updated": "2026-12-03T08:10:30Z",
   "items": [
+    {
+      "url": "https://x.com/samhogan/status/2128179673616330858",
+      "author": "Sam Hogan",
+      "handle": "samhogan",
+      "posted_utc": "2026-12-02T17:29:08Z",
+      "kind": "bookmark",
+      "summary": "Sam Hogan says this is one of his best posts ever. He quotes an earlier post of his."
+    },
+    {
+      "url": "https://x.com/quxiaoyin/status/2128098099583442966",
+      "author": "Xiaoyin Qu",
+      "handle": "quxiaoyin",
+      "posted_utc": "2026-12-02T12:04:59Z",
+      "kind": "like",
+      "summary": "Xiaoyin Qu replies that next-generation leaders do not need to join dinosaur organizations to learn how to lead well."
+    },
+    {
+      "url": "https://x.com/quxiaoyin/status/2127999707112943990",
+      "author": "Xiaoyin Qu",
+      "handle": "quxiaoyin",
+      "posted_utc": "2026-12-02T05:34:01Z",
+      "kind": "bookmark",
+      "summary": "Xiaoyin Qu predicts 2027 brings massive layoffs and the start of agent-first organizations. She argues legacy org charts and processes block AI agents."
+    },
+    {
+      "url": "https://x.com/horizon_compute/status/2127862365802959256",
+      "author": "Horizon Compute",
+      "handle": "horizon_compute",
+      "posted_utc": "2026-12-01T20:28:16Z",
+      "kind": "bookmark",
+      "summary": "Horizon Compute says it has supplied compute on Hyperbolic since October 2025. It is now building in the US with powered land and modular data centers."
+    },
+    {
+      "url": "https://x.com/hyperbolic_labs/status/2127810929513423129",
+      "author": "Hyperbolic",
+      "handle": "hyperbolic_labs",
+      "posted_utc": "2026-12-01T17:03:53Z",
+      "kind": "bookmark",
+      "summary": "Hyperbolic announces a partnership with Horizon Compute. It says Horizon's H100 and H200 clusters run on Hyperbolic as a rev-share supplier."
+    },
     {
       "url": "https://x.com/Abbasshaikh/status/2127721762809057332",
       "author": "Abbas",
@@ -730,6 +770,14 @@
       "summary": "Ethan Mollick asked Fable 5.2 and Gemini Carbon to solve the Fermi Paradox with data and pressure-tested hypotheses. He says they did not solve it, but they did interesting work."
     },
     {
+      "url": "https://x.com/_AlexMenn/status/2120330188256850334",
+      "author": "Alex Menn",
+      "handle": "_AlexMenn",
+      "posted_utc": "2026-11-11T01:38:05Z",
+      "kind": "bookmark",
+      "summary": "Alex Menn shares a link on what actually works when raising a fund in 2026."
+    },
+    {
       "url": "https://x.com/MarceloLima/status/2120295110093254832",
       "author": "Marcelo P. Lima",
       "handle": "MarceloLima",
@@ -752,54 +800,6 @@
       "posted_utc": "2026-11-10T18:19:45Z",
       "kind": "bookmark",
       "summary": "Andrew Curran says Anthropic now predicts 95% of its R&D will be fully automated by November 2027. He describes that level as AL5, or fully autonomous recursive self-improvement."
-    },
-    {
-      "url": "https://x.com/socialmattr/status/2120149149878292773",
-      "author": "Matt Renner",
-      "handle": "socialmattr",
-      "posted_utc": "2026-11-10T13:38:42Z",
-      "kind": "bookmark",
-      "summary": "Matt Renner says he deleted an earlier Dallas B300 post because it could look like a solicitation. He says it was not, and describes GPUs as an asset class that often targets mid-20s to 30% IRR."
-    },
-    {
-      "url": "https://x.com/AISafetyMemes/status/2120062363076612182",
-      "author": "AI Notkilleveryoneism Memes ⏸️",
-      "handle": "AISafetyMemes",
-      "posted_utc": "2026-11-10T07:53:50Z",
-      "kind": "bookmark",
-      "summary": "@AISafetyMemes says Sentinel issued its first orange alert after a METR report. It describes Sentinel as a weekly global-risk report written by top forecasters."
-    },
-    {
-      "url": "https://x.com/jukan05/status/2119605417739518142",
-      "author": "Jukan @ SEMICON JAPAN",
-      "handle": "jukan05",
-      "posted_utc": "2026-11-09T01:38:06Z",
-      "kind": "bookmark",
-      "summary": "Jukan summarizes analyst Andrew Lu's view of the Jensen Huang scandal. Lu argues the US aims to end Huang's sanction lobbying, reverse H200 approvals, and add congressional oversight."
-    },
-    {
-      "url": "https://x.com/GuliMoreno/status/2119573284761092174",
-      "author": "Guli Moreno",
-      "handle": "GuliMoreno",
-      "posted_utc": "2026-11-08T23:30:25Z",
-      "kind": "like",
-      "summary": "Guli Moreno says Spaniards are at the top and seem to be moving beyond sports. He quotes Chema Garabito's update that they are now first."
-    },
-    {
-      "url": "https://x.com/chema_garabito/status/2119543748673896456",
-      "author": "Chema Garabito",
-      "handle": "chema_garabito",
-      "posted_utc": "2026-11-08T21:33:03Z",
-      "kind": "like",
-      "summary": "Chema Garabito says they are now first. He had earlier noted that Speridlabs' Idol was second in Hugging Face trending."
-    },
-    {
-      "url": "https://x.com/kbeguir/status/2119510769259720963",
-      "author": "Karim Beguir",
-      "handle": "kbeguir",
-      "posted_utc": "2026-11-08T19:22:00Z",
-      "kind": "bookmark",
-      "summary": "Karim Beguir says unreleased Anthropic models sit halfway between AI2027's Agents-1 and 2. He argues this path, if continued, means a world-changing intelligence explosion in 2027."
     }
   ]
 }
