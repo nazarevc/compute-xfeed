@@ -1,6 +1,96 @@
 {
-  "updated": "2026-12-02T07:19:55Z",
+  "updated": "2026-12-03T07:20:00Z",
   "posts": [
+    {
+      "url": "https://x.com/myz1627404/status/2128342210403828079",
+      "author": "Charles_My",
+      "handle": "myz1627404",
+      "posted_utc": "2026-12-03T04:15:00Z",
+      "section": "prices",
+      "summary": "The H100 rental index rose for a fourth straight month up 23.7 percent over twelve months with the median now at 3.49 dollars.",
+      "views": 104
+    },
+    {
+      "url": "https://x.com/StanleyHe17/status/2128338267187929511",
+      "author": "Stanley He",
+      "handle": "StanleyHe17",
+      "posted_utc": "2026-12-03T03:59:20Z",
+      "section": "financing",
+      "summary": "Neoclouds are essentially leveraged SPVs for GPUs financed by offtake contract backed debts so labs can walk away after three years leaving neoclouds with obsolete GPUs on their balance sheet.",
+      "views": 322
+    },
+    {
+      "url": "https://x.com/OptionKing666/status/2128302267032031473",
+      "author": "456X",
+      "handle": "OptionKing666",
+      "posted_utc": "2026-12-03T01:36:17Z",
+      "section": "markets",
+      "summary": "J.P. Morgan analysts estimate CME futures on NVIDIA H100 and B200 rental indices based on Silicon Data's neocloud indices could launch in January pending CFTC approval which would strengthen GPU price transparency.",
+      "views": 527
+    },
+    {
+      "url": "https://x.com/firesidealpha/status/2128252320395981003",
+      "author": "Fireside Alpha",
+      "handle": "firesidealpha",
+      "posted_utc": "2026-12-02T22:17:48Z",
+      "section": "prices",
+      "summary": "Silicon Data's Steve Hou pushes back on reports of falling Blackwell prices saying not only did we not see a drop we are seeing a crash up with the compute cost seeing a massive upward move going vertical.",
+      "views": 13512
+    },
+    {
+      "url": "https://x.com/firesidealpha/status/2128210619220586536",
+      "author": "Fireside Alpha",
+      "handle": "firesidealpha",
+      "posted_utc": "2026-12-02T19:32:06Z",
+      "section": "prices",
+      "summary": "Silicon Data CEO Carmen Li says GPU rental prices have not seen huge change over the last three weeks despite the turmoil at Nvidia with Asia prices 10 to 15 percent cheaper than North America.",
+      "views": 18822
+    },
+    {
+      "url": "https://x.com/computeexchange/status/2128206157592367125",
+      "author": "Compute Exchange",
+      "handle": "computeexchange",
+      "posted_utc": "2026-12-02T19:14:22Z",
+      "section": "markets",
+      "summary": "Compute Exchange has 45 minutes left in its live auction.",
+      "views": 981
+    },
+    {
+      "url": "https://x.com/OptionKing666/status/2128182101539434610",
+      "author": "456X",
+      "handle": "OptionKing666",
+      "posted_utc": "2026-12-02T17:38:47Z",
+      "section": "prices",
+      "summary": "B200 spot rental rates rose 28 percent in November versus May according to Silicon Data which says this could reflect tighter credit for smaller AI startups shifting to on demand rentals.",
+      "views": 570
+    },
+    {
+      "url": "https://x.com/computeexchange/status/2128176780229935200",
+      "author": "Compute Exchange",
+      "handle": "computeexchange",
+      "posted_utc": "2026-12-02T17:17:38Z",
+      "section": "markets",
+      "summary": "Compute Exchange's first ever auction for B200 and B300 nodes is currently live.",
+      "views": 4568
+    },
+    {
+      "url": "https://x.com/carmenli/status/2128168551622361237",
+      "author": "Carmen Li",
+      "handle": "carmenli",
+      "posted_utc": "2026-12-02T16:44:56Z",
+      "section": "markets",
+      "summary": "B300 auction is happening now at GTC DC at Compute Exchange.",
+      "views": 22121
+    },
+    {
+      "url": "https://x.com/0xinternetchild/status/2128143213089161487",
+      "author": "Internet Child",
+      "handle": "0xinternetchild",
+      "posted_utc": "2026-12-02T15:04:15Z",
+      "section": "markets",
+      "summary": "Kalshi drops Ornn for its compute futures and adopts Compute Desk as their new index joining CME Group in using broad coverage transparent benchmarks.",
+      "views": 25542
+    },
     {
       "url": "https://x.com/gaze_observer/status/2128018136393978147",
       "author": "The Cloaked Gaze",
