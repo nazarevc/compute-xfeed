@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-03T08:10:30Z",
+  "updated": "2026-12-04T08:15:10Z",
   "items": [
+    {
+      "url": "https://x.com/log4j/status/2128493943587250283",
+      "author": "log4j",
+      "handle": "log4j",
+      "posted_utc": "2026-12-03T14:17:56Z",
+      "kind": "bookmark",
+      "summary": "log4j predicts a novel index calculus attack explains the anonymous lab's RSA and ECC discovery. He points to past exTNFS progress on pairings."
+    },
+    {
+      "url": "https://x.com/franzbruckhoff/status/2128452499006751053",
+      "author": "Franz Bruckhoff",
+      "handle": "franzbruckhoff",
+      "posted_utc": "2026-12-03T11:33:15Z",
+      "kind": "bookmark",
+      "summary": "Franz Bruckhoff claims new information makes the rumors of broken 2048-bit RSA more likely true. He says classical cryptography needs replacing as soon as possible."
+    },
+    {
+      "url": "https://x.com/armenberjikly/status/2128261577275306035",
+      "author": "Armen Berjikly",
+      "handle": "armenberjikly",
+      "posted_utc": "2026-12-02T22:54:35Z",
+      "kind": "bookmark",
+      "summary": "Armen Berjikly argues Instinct has deep substance, despite critics who want it to fail. He reports that its cost to serve is falling 10x every 3 months."
+    },
     {
       "url": "https://x.com/samhogan/status/2128179673616330858",
       "author": "Sam Hogan",
@@ -776,30 +800,6 @@
       "posted_utc": "2026-11-11T01:38:05Z",
       "kind": "bookmark",
       "summary": "Alex Menn shares a link on what actually works when raising a fund in 2026."
-    },
-    {
-      "url": "https://x.com/MarceloLima/status/2120295110093254832",
-      "author": "Marcelo P. Lima",
-      "handle": "MarceloLima",
-      "posted_utc": "2026-11-10T23:18:42Z",
-      "kind": "bookmark",
-      "summary": "Marcelo P. Lima claims the Nvidia CUDA moat is gone. He says Anthropic treats compute as fungible, and that Mythos learned to run on AMD in 3 days."
-    },
-    {
-      "url": "https://x.com/PanteraCapital/status/2120270682999116041",
-      "author": "Pantera Capital",
-      "handle": "PanteraCapital",
-      "posted_utc": "2026-11-10T21:41:38Z",
-      "kind": "bookmark",
-      "summary": "Pantera Capital says its team visited Shenzhen to study China's robotics ecosystem. It reports China leads in hardware, data is the bottleneck, and software lags overseas by 1 to 2 years."
-    },
-    {
-      "url": "https://x.com/AndrewCurran_/status/2120219880360431712",
-      "author": "Andrew Curran",
-      "handle": "AndrewCurran_",
-      "posted_utc": "2026-11-10T18:19:45Z",
-      "kind": "bookmark",
-      "summary": "Andrew Curran says Anthropic now predicts 95% of its R&D will be fully automated by November 2027. He describes that level as AL5, or fully autonomous recursive self-improvement."
     }
   ]
 }
