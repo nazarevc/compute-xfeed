@@ -1,6 +1,105 @@
 {
-  "updated": "2026-12-03T07:20:00Z",
+  "updated": "2026-12-04T07:16:00Z",
   "posts": [
+    {
+      "url": "https://x.com/silicondata/status/2128746415144702015",
+      "author": "Silicon Data",
+      "handle": "silicondata",
+      "posted_utc": "2026-12-04T07:01:10Z",
+      "section": "prices",
+      "summary": "Over the past year H100 rental prices climbed from about 2.10 to 2.70 dollars per GPU hour while B200 swung between 4.30 and more than 6.00. CME Group used the indices for a series on hedging compute volatility like fuel.",
+      "views": 591
+    },
+    {
+      "url": "https://x.com/OceanticAI/status/2128718993078792530",
+      "author": "Oceantic AI",
+      "handle": "OceanticAI",
+      "posted_utc": "2026-12-04T05:12:12Z",
+      "section": "prices",
+      "summary": "CoreWeave on demand list price for an 8 GPU NVIDIA HGX B200 instance rose 67 percent from 68.80 to 115.04 dollars per hour between 29 November and 3 December. H100 rose 31 percent and H200 rose 29 percent.",
+      "views": 76
+    },
+    {
+      "url": "https://x.com/rishlogs/status/2128708176342303150",
+      "author": "Rishabh",
+      "handle": "rishlogs",
+      "posted_utc": "2026-12-04T04:29:13Z",
+      "section": "financing",
+      "summary": "A 4.3 billion dollar GPU backed loan got 2x oversubscribed. In AI infra debt lenders underwrite the buyer not the hardware as GPUs lose value every year while offtake contracts do not.",
+      "views": 136
+    },
+    {
+      "url": "https://x.com/fourweekmba/status/2128691553925238988",
+      "author": "Gennaro",
+      "handle": "fourweekmba",
+      "posted_utc": "2026-12-04T03:23:10Z",
+      "section": "prices",
+      "summary": "S&P Platts now publishes 16 daily US price assessments for renting Nvidia H100 H200 B200 and B300 GPUs per GPU hour and per million tokens.",
+      "views": 84
+    },
+    {
+      "url": "https://x.com/intelfabs/status/2128670635446485135",
+      "author": "John Intel",
+      "handle": "intelfabs",
+      "posted_utc": "2026-12-04T02:00:02Z",
+      "section": "prices",
+      "summary": "JPM Asia Tech expert call says GPU demand looks healthy with older GPUs holding up. Rising rental prices may reflect tighter financing. A100 rental pricing recovered since October. Token prices falling while GPU costs rising.",
+      "views": 726
+    },
+    {
+      "url": "https://x.com/J2Wick/status/2128662981370429939",
+      "author": "J2Wick | Seoul Desk",
+      "handle": "J2Wick",
+      "posted_utc": "2026-12-04T01:29:38Z",
+      "section": "markets",
+      "summary": "CME Group and Silicon Data are developing H100 and B200 rental index futures. JPMorgan notes NVIDIA working with partners to guarantee GPU residual values improving their use as collateral.",
+      "views": 352
+    },
+    {
+      "url": "https://x.com/Perpetuals_com/status/2128627947296977031",
+      "author": "Perpetuals Group",
+      "handle": "Perpetuals_com",
+      "posted_utc": "2026-12-03T23:10:25Z",
+      "section": "markets",
+      "summary": "US compute futures are still waiting on the CFTC while Europe first MiFID II regulated compute futures market is open powered by Perpetuals technology.",
+      "views": 184
+    },
+    {
+      "url": "https://x.com/Abbyxvx87/status/2128605193663291563",
+      "author": "Abby",
+      "handle": "Abbyxvx87",
+      "posted_utc": "2026-12-03T21:40:00Z",
+      "section": "financing",
+      "summary": "A 4.3 billion dollar GPU backed loan drew over 8 billion dollars in orders. IREN secured 3.65 billion dollars at about 6 percent and 2.4 billion at fixed 9 percent. Median H100 rental price rose about 52 percent from January to November.",
+      "views": 879
+    },
+    {
+      "url": "https://x.com/OrnnExchange/status/2128574449179906323",
+      "author": "Ornn",
+      "handle": "OrnnExchange",
+      "posted_utc": "2026-12-03T19:37:50Z",
+      "section": "prices",
+      "summary": "NVDA shares are down 16 percent this year yet B200 rental prices on the Ornn Compute Price Index have nearly tripled. Bloomberg pairs the data with falling prices for AI model output.",
+      "views": 1485
+    },
+    {
+      "url": "https://x.com/carmenli/status/2128493086070210777",
+      "author": "Carmen Li",
+      "handle": "carmenli",
+      "posted_utc": "2026-12-03T14:14:31Z",
+      "section": "markets",
+      "summary": "Carmen Li says she wishes for a public GPU auction in response to reports of rising compute costs rather than drops in Blackwell prices.",
+      "views": 1650
+    },
+    {
+      "url": "https://x.com/carmenli/status/2128490961814560982",
+      "author": "Carmen Li",
+      "handle": "carmenli",
+      "posted_utc": "2026-12-03T14:06:05Z",
+      "section": "prices",
+      "summary": "GPU rental rates remain elevated even for older generation GPUs reflecting sustained compute demand. The focus is shifting to efficiently pricing financing trading and monetizing compute.",
+      "views": 2214
+    },
     {
       "url": "https://x.com/myz1627404/status/2128342210403828079",
       "author": "Charles_My",
