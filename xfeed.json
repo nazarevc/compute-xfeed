@@ -1,6 +1,60 @@
 {
-  "updated": "2026-12-04T07:16:00Z",
+  "updated": "2026-12-05T07:15:03Z",
   "posts": [
+    {
+      "url": "https://x.com/OrnnExchange/status/2128952840110370979",
+      "author": "Ornn",
+      "handle": "OrnnExchange",
+      "posted_utc": "2026-12-04T20:41:25Z",
+      "section": "prices",
+      "summary": "Ornn notes one team reserves 256 GPUs for a year leaving 54 percent idle while another cannot find 256 GPUs for two months highlighting scarcity and idle capacity at once.",
+      "views": 3227
+    },
+    {
+      "url": "https://x.com/carmenli/status/2128925307532906821",
+      "author": "Carmen Li",
+      "handle": "carmenli",
+      "posted_utc": "2026-12-04T18:52:01Z",
+      "section": "markets",
+      "summary": "Compute Exchange ran its first two sided GPU capacity auction at NVIDIA GTC with B200 at 5.00 dollars per GPU hour and B300 at 6.50 dollars per GPU hour. Next auction is January 13 2027.",
+      "views": 3519
+    },
+    {
+      "url": "https://x.com/silicondata/status/2128902834913456260",
+      "author": "Silicon Data",
+      "handle": "silicondata",
+      "posted_utc": "2026-12-04T17:22:43Z",
+      "section": "prices",
+      "summary": "Silicon Data is now live in the ChatGPT app directory so users can ask for GPU forward rates spot prices specs and residual values from its live indices.",
+      "views": 2038
+    },
+    {
+      "url": "https://x.com/SemiAnalysis_/status/2128883383258239007",
+      "author": "SemiAnalysis",
+      "handle": "SemiAnalysis_",
+      "posted_utc": "2026-12-04T16:05:25Z",
+      "section": "prices",
+      "summary": "SemiAnalysis reports GPU rental contract prices for B300s and GB300s eased 10 percent month over month in November the first such easing for many contracts.",
+      "views": 187582
+    },
+    {
+      "url": "https://x.com/OrnnExchange/status/2128867673669075267",
+      "author": "Ornn",
+      "handle": "OrnnExchange",
+      "posted_utc": "2026-12-04T15:03:00Z",
+      "section": "prices",
+      "summary": "Ornn mapped GPU lifecycle showing H100 mature and readily available B300 ramping with longer RFS for larger clusters and GB300 early with long RFS mostly for large clusters.",
+      "views": 3928
+    },
+    {
+      "url": "https://x.com/carmenli/status/2128857750306254981",
+      "author": "Carmen Li",
+      "handle": "carmenli",
+      "posted_utc": "2026-12-04T14:23:34Z",
+      "section": "markets",
+      "summary": "Carmen Li notes CME Group featured Silicon Data GPU rental benchmarks in research on AI energy and the economics of compute as compute becomes an emerging asset class.",
+      "views": 4668
+    },
     {
       "url": "https://x.com/silicondata/status/2128746415144702015",
       "author": "Silicon Data",
