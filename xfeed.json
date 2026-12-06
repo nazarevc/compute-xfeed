@@ -1,6 +1,60 @@
 {
-  "updated": "2026-12-05T07:15:03Z",
+  "updated": "2026-12-06T07:16:00Z",
   "posts": [
+    {
+      "url": "https://x.com/carmenli/status/2129438893355237593",
+      "author": "Carmen Li",
+      "handle": "carmenli",
+      "posted_utc": "2026-12-06T04:52:49Z",
+      "section": "prices",
+      "summary": "Carmen Li states rising rental prices for aging GPUs are abnormal and falling prices are normal and the market must distinguish the normal technology adoption cycle from the current extraordinary AI supply demand imbalance.",
+      "views": 4705
+    },
+    {
+      "url": "https://x.com/carmenli/status/2129320151824691485",
+      "author": "Carmen Li",
+      "handle": "carmenli",
+      "posted_utc": "2026-12-05T21:00:59Z",
+      "section": "markets",
+      "summary": "Carmen Li reflects on the Compute Exchange inaugural auction noting many takeaways and very encouraging signals from both buyers and sellers and expresses excitement for the January auction.",
+      "views": 1021
+    },
+    {
+      "url": "https://x.com/silicondata/status/2129278708439519505",
+      "author": "Silicon Data",
+      "handle": "silicondata",
+      "posted_utc": "2026-12-05T18:16:18Z",
+      "section": "prices",
+      "summary": "Silicon Data notes on demand GPU rental rates are going up while SpaceX is cutting prices on its own GPUs and that indices capture marginal demand and supply including from reserved contracts.",
+      "views": 2492
+    },
+    {
+      "url": "https://x.com/OrnnExchange/status/2129249699161153681",
+      "author": "Ornn",
+      "handle": "OrnnExchange",
+      "posted_utc": "2026-12-05T16:21:02Z",
+      "section": "markets",
+      "summary": "Ornn says one of the most interesting things about compute futures is that it will make more GPUs available on demand.",
+      "views": 2440
+    },
+    {
+      "url": "https://x.com/elonmusk/status/2129238004443009475",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "posted_utc": "2026-12-05T15:34:34Z",
+      "section": "prices",
+      "summary": "Elon Musk says SpaceX is seeing GPU rental prices increase significantly for large blocks of GPUs with high quality networking while prices are decreasing for small blocks below about 5000 GPUs.",
+      "views": 2117266
+    },
+    {
+      "url": "https://x.com/josenajarro/status/2129411880972124557",
+      "author": "Jose Najarro",
+      "handle": "josenajarro",
+      "posted_utc": "2026-12-06T03:05:29Z",
+      "section": "financing",
+      "summary": "Jose Najarro reports CoreWeave closed a financing win with its 4.3 billion dollar GPU backed loan drawing strong investor demand and priced at SOFR plus 3 percent.",
+      "views": 1731
+    },
     {
       "url": "https://x.com/OrnnExchange/status/2128952840110370979",
       "author": "Ornn",
