@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-05T08:18:58Z",
+ "updated": "2026-12-06T08:13:26Z",
  "items": [
+  {
+   "url": "https://x.com/JFinnyc/status/2129427527634665598",
+   "author": "JF 👾",
+   "handle": "JFinnyc",
+   "posted_utc": "2026-12-06T04:07:40Z",
+   "kind": "bookmark",
+   "summary": "JF shares an article on living in Shenzhen beyond the tech hype. JF argues that neighborhood, community and cultural nuance matter more the longer you stay."
+  },
+  {
+   "url": "https://x.com/artemg3141/status/2129336160522510576",
+   "author": "Artem Gazizov",
+   "handle": "artemg3141",
+   "posted_utc": "2026-12-05T22:04:36Z",
+   "kind": "like",
+   "summary": "Artem Gazizov asks whether a compute hedge fund has a place. He says a B200 earned 71% more per hour on spot than on a 1-year contract during spikes."
+  },
+  {
+   "url": "https://x.com/infra_marginal/status/2129214209254629583",
+   "author": "InfraMarginal",
+   "handle": "infra_marginal",
+   "posted_utc": "2026-12-05T14:00:01Z",
+   "kind": "bookmark",
+   "summary": "InfraMarginal reports that Jane Street filed to trade physical power in Texas. The filing registers it as a wholesale power marketer and trader in ERCOT, citing Bloomberg."
+  },
+  {
+   "url": "https://x.com/VinnyLingham/status/2129204441387520104",
+   "author": "Vinny Lingham",
+   "handle": "VinnyLingham",
+   "posted_utc": "2026-12-05T13:21:12Z",
+   "kind": "like",
+   "summary": "Vinny Lingham replies that one big blow up could retest $20k for Bitcoin. He responds to a post on Bitcoin falling below prior cycle highs."
+  },
+  {
+   "url": "https://x.com/Axel_bitblaze69/status/2129128731835093155",
+   "author": "Axel Bitblaze 🪓",
+   "handle": "Axel_bitblaze69",
+   "posted_utc": "2026-12-05T08:20:21Z",
+   "kind": "bookmark",
+   "summary": "Axel Bitblaze lays out a Bitcoin risk reward case. He cites 18% risk against 3:1 upside to the 200-week average and says he is laddering in."
+  },
+  {
+   "url": "https://x.com/seedphrase/status/2129126313248034892",
+   "author": "seedphrase",
+   "handle": "seedphrase",
+   "posted_utc": "2026-12-05T08:10:44Z",
+   "kind": "bookmark",
+   "summary": "seedphrase argues that Bitcoin's principles are falling apart as people discuss freezing Satoshi's coins. He says he sold his last BTC this year and favors other protocols."
+  },
   {
    "url": "https://x.com/koolkrypto223/status/2129072357935370596",
    "author": "KoolKrypto",
@@ -8,6 +56,30 @@
    "posted_utc": "2026-12-05T04:36:21Z",
    "kind": "bookmark",
    "summary": "KoolKrypto argues Bitcoin is now an asymmetric trade to the downside. He says rumors and open questions hurt its store of value case."
+  },
+  {
+   "url": "https://x.com/gi_labs/status/2128993154947064023",
+   "author": "General Intelligence Labs",
+   "handle": "gi_labs",
+   "posted_utc": "2026-12-04T23:21:37Z",
+   "kind": "bookmark",
+   "summary": "General Intelligence Labs launches the EGO2 Series. It includes three egocentric headsets and three add-ons for collecting robot-learning data."
+  },
+  {
+   "url": "https://x.com/semil/status/2128988916682563803",
+   "author": "Semil",
+   "handle": "semil",
+   "posted_utc": "2026-12-04T23:04:47Z",
+   "kind": "bookmark",
+   "summary": "Semil recommends a blog post by Brad Feld, written after recent news on AI models and cryptography. Semil says it contains some amazing lines."
+  },
+  {
+   "url": "https://x.com/zjasper/status/2128948715868365162",
+   "author": "Jasper",
+   "handle": "zjasper",
+   "posted_utc": "2026-12-04T20:25:02Z",
+   "kind": "bookmark",
+   "summary": "Jasper promotes a piece by engineer Bikram Nehra. It explains what renters still share on a single H100 across four setups."
   },
   {
    "url": "https://x.com/traviscannell/status/2128897932627689493",
@@ -26,12 +98,28 @@
    "summary": "Mark reports Hyperbolic bought a one-year put option on B200 rental prices, covering about $5M of revenue. He argues hedging tools show the compute market is maturing."
   },
   {
+   "url": "https://x.com/cnnportugal/status/2128570696070520857",
+   "author": "CNN Portugal",
+   "handle": "cnnportugal",
+   "posted_utc": "2026-12-03T19:22:55Z",
+   "kind": "like",
+   "summary": "CNN Portugal links to a panel moderated by Tiago Braga, CEO of ITGest Group."
+  },
+  {
    "url": "https://x.com/francescoswiss/status/2128535882013786535",
    "author": "Francesco Andreoli ᵍᵐ",
    "handle": "francescoswiss",
    "posted_utc": "2026-12-03T17:04:35Z",
    "kind": "like",
    "summary": "Francesco Andreoli argues quantum fears are overblown because cryptography can upgrade in time. He says Ethereum is already working on post-quantum security."
+  },
+  {
+   "url": "https://x.com/0xtna/status/2128532652307488816",
+   "author": "Xtina",
+   "handle": "0xtna",
+   "posted_utc": "2026-12-03T16:51:45Z",
+   "kind": "like",
+   "summary": "Xtina posts a joke about being on CNN."
   },
   {
    "url": "https://x.com/log4j/status/2128493943587250283",
@@ -712,94 +800,6 @@
    "posted_utc": "2026-11-13T21:05:40Z",
    "kind": "like",
    "summary": "The Kobeissi Letter reports that Elon Musk announced a petition to reinstate Jensen Huang as Nvidia CEO. The outlet says Musk will sign it and supports Huang's return."
-  },
-  {
-   "url": "https://x.com/stash_pomichter/status/2121342088898085008",
-   "author": "stash",
-   "handle": "stash_pomichter",
-   "posted_utc": "2026-11-13T20:39:01Z",
-   "kind": "like",
-   "summary": "stash says he is impressed with taerim and tiantian's work on real-world robot policies. He is glad to have them as Dimensional residents, after they launched ninesrobotics for data-center robots."
-  },
-  {
-   "url": "https://x.com/jasonblackxyz/status/2121327837579751878",
-   "author": "Jason Black",
-   "handle": "jasonblackxyz",
-   "posted_utc": "2026-11-13T19:42:23Z",
-   "kind": "bookmark",
-   "summary": "Jason Black writes that he hard agrees with almost everything in a post on 60 San Francisco conversations. The post covers data, models, deployment, hardware, money, and the next bottleneck."
-  },
-  {
-   "url": "https://x.com/antonioalstep/status/2121297948869058939",
-   "author": "Antonio Alonso-Stepanov",
-   "handle": "antonioalstep",
-   "posted_utc": "2026-11-13T17:43:37Z",
-   "kind": "bookmark",
-   "summary": "Antonio Alonso-Stepanov says Anthropic and NVIDIA are hunting for 5 MW data centers at a time. He says Anthropic has 901 billion dollars of compute on order, yet still wants small sites in old buildings."
-  },
-  {
-   "url": "https://x.com/KampnerSam/status/2121291174015017398",
-   "author": "Sam Kampner",
-   "handle": "KampnerSam",
-   "posted_utc": "2026-11-13T17:16:42Z",
-   "kind": "bookmark",
-   "summary": "Sam Kampner says neocloud stocks are crashing even as demand explodes. He points to Anthropic compute spend rising 77% in one quarter, from 5.6 billion dollars to 9.9 billion."
-  },
-  {
-   "url": "https://x.com/berniebiased/status/2121270207490802172",
-   "author": "bernie",
-   "handle": "berniebiased",
-   "posted_utc": "2026-11-13T15:53:23Z",
-   "kind": "bookmark",
-   "summary": "bernie calls a podcast the secret sauce on GPU financing. The quoted post asks how to get 3-year financing with a 2-year offtake contract."
-  },
-  {
-   "url": "https://x.com/sharfovii/status/2121254982104101281",
-   "author": "sharfovii",
-   "handle": "sharfovii",
-   "posted_utc": "2026-11-13T14:52:53Z",
-   "kind": "bookmark",
-   "summary": "sharfovii shares a Dario Amodei clip and attributes a warning about tired political issues near the AI exponential's end. He also points to his article on harnesses, loops, and graphs."
-  },
-  {
-   "url": "https://x.com/dhh/status/2121183120477073821",
-   "author": "DHH",
-   "handle": "dhh",
-   "posted_utc": "2026-11-13T10:07:20Z",
-   "kind": "like",
-   "summary": "DHH lists local AI, local compute, open weights, open source, and global collaboration."
-  },
-  {
-   "url": "https://x.com/NuttyCLD/status/2121137388340862976",
-   "author": "Nutty",
-   "handle": "NuttyCLD",
-   "posted_utc": "2026-11-13T07:05:36Z",
-   "kind": "bookmark",
-   "summary": "Nutty shares the X article An Investor's Handbook V on Physical AI."
-  },
-  {
-   "url": "https://x.com/TeksEdge/status/2121032041869263062",
-   "author": "David Hendrickson",
-   "handle": "TeksEdge",
-   "posted_utc": "2026-11-13T00:07:00Z",
-   "kind": "bookmark",
-   "summary": "David Hendrickson says Kate unlocked CMP 170HX cards, raising VRAM from 8 GB to 80 GiB on most tested. He says an unlocked card posted 85.86 TFLOPS FP16, above a retail A100 at 72.49 TFLOPS."
-  },
-  {
-   "url": "https://x.com/bscholl/status/2120951865408172160",
-   "author": "Blake Scholl 🛫",
-   "handle": "bscholl",
-   "posted_utc": "2026-11-12T18:48:24Z",
-   "kind": "bookmark",
-   "summary": "Blake Scholl offers a hypothetical in which Nvidia fires Jensen, NVDA crashes, and Elon hires him. He imagines SPCX then buying Nvidia and Jensen returning as the board exits."
-  },
-  {
-   "url": "https://x.com/mirendil/status/2120925754074804403",
-   "author": "Mirendil",
-   "handle": "mirendil",
-   "posted_utc": "2026-11-12T17:04:39Z",
-   "kind": "bookmark",
-   "summary": "Mirendil announces a 1 billion dollar Series A led by Kleiner Perkins and Clearlake. The company says wider access to frontier AI research is the most direct path to solving major science problems."
   }
  ]
 }
