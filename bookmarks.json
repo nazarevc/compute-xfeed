@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-06T08:13:26Z",
+ "updated": "2026-12-07T08:12:26Z",
  "items": [
+  {
+   "url": "https://x.com/TokenGremlin/status/2129638239967596693",
+   "author": "Token Gremlin",
+   "handle": "TokenGremlin",
+   "posted_utc": "2026-12-06T18:04:57Z",
+   "kind": "bookmark",
+   "summary": "Token Gremlin cites Axios reporting that AI labs warned the NSA about fast progress on encryption-breaking math. He argues governments must choose between speeding up the labs and cracking down on open source."
+  },
   {
    "url": "https://x.com/JFinnyc/status/2129427527634665598",
    "author": "JF 👾",
@@ -792,14 +800,6 @@
    "posted_utc": "2026-11-13T22:44:58Z",
    "kind": "bookmark",
    "summary": "kerman kohli says it is better to be a compute landlord than to sell inference. He quotes a post arguing that simply renting B300s and listing on OpenRouter no longer prints money."
-  },
-  {
-   "url": "https://x.com/KobeissiLetter/status/2121348797276320087",
-   "author": "The Kobeissi Letter",
-   "handle": "KobeissiLetter",
-   "posted_utc": "2026-11-13T21:05:40Z",
-   "kind": "like",
-   "summary": "The Kobeissi Letter reports that Elon Musk announced a petition to reinstate Jensen Huang as Nvidia CEO. The outlet says Musk will sign it and supports Huang's return."
   }
  ]
 }
