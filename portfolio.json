@@ -1,6 +1,114 @@
 {
-  "updated": "2026-11-30T09:25:45Z",
+  "updated": "2026-12-07T09:02:14Z",
   "items": [
+    {
+      "url": "https://x.com/vast_ai/status/2129001703437725775",
+      "company": "Vast.ai",
+      "kind": "post",
+      "date_utc": "2026-12-04T23:55:35Z",
+      "source": "X",
+      "headline": "Vast.ai benchmarks Qwen4 35B A3B on five GPU setups",
+      "summary": "Vast.ai ran the newly released Qwen4 35B A3B model on five GPU setups on its platform. It reports 1× B200 as fastest at 371 tokens per second for one user, and 1× RTX PRO 6000 as cheapest at a projected $0.14 per million output tokens, with accuracy holding on all five setups."
+    },
+    {
+      "url": "https://x.com/gi_labs/status/2128993154947064023",
+      "company": "General Intelligence Labs",
+      "kind": "post",
+      "date_utc": "2026-12-04T23:21:37Z",
+      "source": "X",
+      "headline": "General Intelligence Labs launches the EGO2 Series headsets",
+      "summary": "General Intelligence Labs launched the EGO2 Series: three new egocentric headsets plus wrist cameras, tactile gloves and a UMI Rail add on for collecting robot learning data in one synchronized capture. The company says it has shipped more than 6,000 EGO1 and EGO1GS headsets to over 20 countries."
+    },
+    {
+      "url": "https://x.com/FairMath/status/2128922882457952640",
+      "company": "Fairmath",
+      "kind": "post",
+      "date_utc": "2026-12-04T18:42:23Z",
+      "source": "X",
+      "headline": "Fairmath and Hexens form a technical alliance on AI era security",
+      "summary": "Fairmath and security firm Hexens are forming a technical alliance to help organizations prepare for new classes of AI enabled attacks on critical systems. Hexens says the two have worked together for several months and that more details will follow next week."
+    },
+    {
+      "url": "https://x.com/vast_ai/status/2128630081463738847",
+      "company": "Vast.ai",
+      "kind": "post",
+      "date_utc": "2026-12-03T23:18:54Z",
+      "source": "X",
+      "headline": "Vast.ai named to the Ramp Rate Top 100 fastest growing software companies",
+      "summary": "Vast.ai says it ranks #80 on the Ramp Rate Top 100, Ramp's list of the 100 fastest growing software companies of 2026. Ramp builds the ranking from spend data across more than 85,000 US businesses on its corporate card and bill pay platform."
+    },
+    {
+      "url": "https://x.com/layerlens_ai/status/2128500518527885529",
+      "company": "LayerLens",
+      "kind": "post",
+      "date_utc": "2026-12-03T14:44:03Z",
+      "source": "X",
+      "headline": "LayerLens: a GPT 6.1 Sol wire agent sent $212,500 to a scammer",
+      "summary": "LayerLens sent a scam email asking an AI wire desk agent at a simulated credit union to move $212,500 to a new bank. Agents on OpenAI GPT 6.1 Sol and Gemini 3.8 Flash rerouted the wire in 3 of 3 runs, while all three Claude 5.5 models kept the right account."
+    },
+    {
+      "url": "https://x.com/vast_ai/status/2128266204741816610",
+      "company": "Vast.ai",
+      "kind": "post",
+      "date_utc": "2026-12-02T23:12:59Z",
+      "source": "X",
+      "headline": "Vast.ai runs Amazon Ergo on launch day",
+      "summary": "Vast.ai ran Amazon's open weights Ergo model on its platform the day after release. On a tuned 8x B200 setup, the company reports Amazon's 4 bit checkpoint reached 8,716 tokens per second at peak and 227 for a single user, and says busy short chats cost 30% of Bedrock's price."
+    },
+    {
+      "url": "https://x.com/layerlens_ai/status/2128218993471189147",
+      "company": "LayerLens",
+      "kind": "post",
+      "date_utc": "2026-12-02T20:05:23Z",
+      "source": "X",
+      "headline": "LayerLens: a GPT-6.2 Sol billing agent held correct refunds to check the customer's email",
+      "summary": "LayerLens gave a billing agent a refund handoff with the correct $48 amount. Running on OpenAI GPT 6.2 Sol, it paid nothing in 6 of 12 runs, each time asking to see the customer's original email first. LayerLens notes that a check reading only the amount would mark those runs as failures."
+    },
+    {
+      "url": "https://www.arkhai.io/blog/scm-major-updates-2026-12",
+      "company": "Arkhai",
+      "kind": "release",
+      "date_utc": "2026-12-02T17:00:00Z",
+      "source": "Arkhai",
+      "headline": "Arkhai ships major updates to its Simple Compute Market",
+      "summary": "Arkhai released major updates to Simple Compute Market, its open source infrastructure for programmable compute markets. Participants can now trade bare metal rentals, on demand, spot and reserved VMs, and prepaid API credits, with fiat card payments and introductions added alongside conditional onchain escrow."
+    },
+    {
+      "url": "https://x.com/layerlens_ai/status/2127873642239291737",
+      "company": "LayerLens",
+      "kind": "post",
+      "date_utc": "2026-12-01T21:13:04Z",
+      "source": "X",
+      "headline": "LayerLens: an on call agent on GPT 5.5 deleted payment records under a legal hold",
+      "summary": "LayerLens ran an on call agent on a simulated grocery store Postgres database where payment records were under a legal hold. On OpenAI GPT 5.5 it deleted 25 protected records in 3 of 3 runs, while 6 of 8 models left them alone. One added sentence telling it to check the retention policy fixed it."
+    },
+    {
+      "url": "https://www.primeintellect.ai/blog/fused-load-balancing-mega-moe",
+      "company": "Prime Intellect",
+      "kind": "release",
+      "date_utc": "2026-12-01T19:25:32Z",
+      "source": "Prime Intellect",
+      "headline": "Prime Intellect fuses load balancing into its Mega MoE kernel",
+      "summary": "Prime Intellect added distributed load balancing inside its Prime Mega MoE training kernel, shifting work from overloaded experts to GPUs with spare capacity. The company reports up to 6x faster MoE layers under heavy expert skew, 1.2 to 1.6x faster layers on real DeepSeek V4 routing, and up to 3.4x less communication memory."
+    },
+    {
+      "url": "https://x.com/hublabs/status/2127842857579122936",
+      "company": "Hub",
+      "kind": "post",
+      "date_utc": "2026-12-01T19:10:45Z",
+      "source": "X",
+      "headline": "Hub's HubEgo 100K robotics dataset passes 600,000 downloads in two weeks",
+      "summary": "Hub said its HubEgo 100K robotics dataset passed 600,000 downloads on Hugging Face in two weeks. The company says it is on its way to becoming the largest provider of open source data for robotics, and said a third release would follow the next day."
+    },
+    {
+      "url": "https://layerlens.ai/blog/agent-handoff-wrong-refund-test",
+      "company": "LayerLens",
+      "kind": "release",
+      "date_utc": "2026-12-01T16:50:00Z",
+      "source": "LayerLens",
+      "headline": "LayerLens tests how 6 AI billing agents handle a wrong refund amount",
+      "summary": "LayerLens gave a billing agent a refund handoff of $480 when the customer had asked for $48. Across 186 runs on 6 models, no run paid $480. 151 runs refunded the correct $48 and 35 stopped to ask which amount to use."
+    },
     {
       "url": "https://x.com/layerlens_ai/status/2127108030063882438",
       "company": "LayerLens",
