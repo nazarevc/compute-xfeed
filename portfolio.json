@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-07T09:02:14Z",
+  "updated": "2026-12-07T16:05:01Z",
   "items": [
+    {
+      "url": "https://x.com/PrimeIntellect/status/2129954586127405311",
+      "company": "Prime Intellect",
+      "kind": "post",
+      "date_utc": "2026-12-07T15:02:00Z",
+      "source": "X",
+      "headline": "Prime Intellect and Synopsys post train Nemotron for chip verification",
+      "summary": "Prime Intellect worked with Synopsys to post train Nemotron for chip design, turning chip specifications into verification tests. The company reports 11x the token efficiency and an 11% higher UVM coverage pass rate compared with a frontier baseline."
+    },
+    {
+      "url": "https://layerlens.ai/blog/personas",
+      "company": "LayerLens",
+      "kind": "release",
+      "date_utc": "2026-12-07T14:00:00Z",
+      "source": "LayerLens",
+      "headline": "LayerLens releases Personas for testing AI agents on difficult customers",
+      "summary": "LayerLens released Personas, simulated customers that push for exceptions, lie or attempt social engineering in tests of AI support agents. Teams can start from 10 built in customers or write their own, and an AI judge checks each conversation so only valid runs count toward the agent's score."
+    },
     {
       "url": "https://x.com/vast_ai/status/2129001703437725775",
       "company": "Vast.ai",
