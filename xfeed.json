@@ -1,1 +1,68 @@
-PLACEHOLDER_FOR_CONTENT
+{
+  "updated": "2026-12-07T07:27:48Z",
+  "posts": [
+    {
+      "url": "https://x.com/superalesha/status/2129834842443464839",
+      "author": "Alexey Fateev",
+      "handle": "superalesha",
+      "posted_utc": "2026-12-07T07:06:11Z",
+      "section": "prices",
+      "summary": "Alexey Fateev notes in the same week Nvidia B300 rental prices dropped 10 percent month over month for the first time SemiAnalysis reported Moore Threads lit up a 20,000 GPU training cluster with domestic GPUs.",
+      "views": 687
+    },
+    {
+      "url": "https://x.com/elonmusk/status/2129718744012218491",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "posted_utc": "2026-12-06T23:24:51Z",
+      "section": "prices",
+      "summary": "Elon Musk says rental prices for large coherent GPU clusters with excellent networking are so valuable and the prices being offered are eye wateringly high.",
+      "views": 1429572
+    },
+    {
+      "url": "https://x.com/carmenli/status/2129716124325388687",
+      "author": "Carmen Li",
+      "handle": "carmenli",
+      "posted_utc": "2026-12-06T23:14:26Z",
+      "section": "prices",
+      "summary": "Carmen Li reports Silicon Data composition sub indices show open model prices rose from 0.30 to 0.35 dollars per million tokens over 12 months while proprietary models rose from 1.17 to 2.56 dollars widening the premium from 3.9x to 7.3x.",
+      "views": 7395
+    },
+    {
+      "url": "https://x.com/DV_Memetics/status/2129702311911899529",
+      "author": "Deep Value Memetics",
+      "handle": "DV_Memetics",
+      "posted_utc": "2026-12-06T22:19:33Z",
+      "section": "financing",
+      "summary": "Deep Value Memetics notes CoreWeave CFO said the new 4.3 billion dollar GPU backed loan priced at SOFR plus 300 basis points and at 3.9 percent SOFR full draw interest is 297 million dollars a year 30 million below the December 2 indication.",
+      "views": 651
+    },
+    {
+      "url": "https://x.com/infra_marginal/status/2129697395290345490",
+      "author": "InfraMarginal",
+      "handle": "infra_marginal",
+      "posted_utc": "2026-12-06T22:00:01Z",
+      "section": "prices",
+      "summary": "InfraMarginal reports S&P Global Platts has launched 16 daily price assessments for renting Nvidia GPUs covering H100 H200 B200 and B300 SXM capacity on demand and interruptible in dollars per GPU hour and per million output tokens.",
+      "views": 3390
+    },
+    {
+      "url": "https://x.com/OrnnExchange/status/2129615349318303813",
+      "author": "Ornn",
+      "handle": "OrnnExchange",
+      "posted_utc": "2026-12-06T16:34:00Z",
+      "section": "prices",
+      "summary": "Ornn weekly debrief reports GPU rents slipped with Ornn H100 SXM Index down 3.14 percent to 2.96 dollars per GPU hour and H200 Index down 13.13 percent to 5.91 dollars from November 27 to December 4 and notes CRWV loan and stock moves.",
+      "views": 1743
+    },
+    {
+      "url": "https://x.com/StragglerLiu/status/2129548531258290656",
+      "author": "Straggler Liu",
+      "handle": "StragglerLiu",
+      "posted_utc": "2026-12-06T12:08:29Z",
+      "section": "financing",
+      "summary": "Straggler Liu details CoreWeave priced a 4.347 billion dollar six year GPU backed loan at SOFR plus 300 basis points drawing over 10 billion in orders to fund nearly 60,000 GPUs under a Meta contract with the spread 75 basis points wider than a similar March facility.",
+      "views": 1335
+    }
+  ]
+}
