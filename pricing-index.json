@@ -1,0 +1,56 @@
+{
+  "updated": "2026-12-08T07:34:00Z",
+  "as_of": "2026-11-10",
+  "title": "H100 SXM Pricing Index",
+  "subtitle": "Itô Quote Harvester • 2,111 public quotes",
+  "sources": ["Azure Retail Prices API", "Vast.ai", "RunPod", "SemiAnalysis H100 index"],
+  "spread": {
+    "low": 0.67,
+    "high": 23.33,
+    "multiple": 35,
+    "unit": "USD per GPU-hour"
+  },
+  "categories": [
+    {
+      "name": "Lowest public quote",
+      "price": 0.67,
+      "notes": "Floor across 2,111 quotes"
+    },
+    {
+      "name": "Social Graph Ventures marketplace",
+      "price": 1.95,
+      "notes": "Primer estimate"
+    },
+    {
+      "name": "Marketplaces & neoclouds median",
+      "price": 2.13,
+      "notes": "Clustered around this level (Vast.ai, RunPod, etc.)"
+    },
+    {
+      "name": "Social Graph Ventures hyperscalers",
+      "price_range": "8–9",
+      "notes": "Vs ~$1.95 on marketplaces"
+    },
+    {
+      "name": "Azure on-demand list median",
+      "price": 15.98,
+      "notes": "From Azure Retail Prices API"
+    },
+    {
+      "name": "Highest public quote",
+      "price": 23.33,
+      "notes": "Ceiling — 35× the floor"
+    }
+  ],
+  "comparisons": [
+    {
+      "label": "Itô July harvest",
+      "detail": "Tighter 2.9× range on a narrower set of H100 quotes"
+    },
+    {
+      "label": "Social Graph Ventures primer",
+      "detail": "Marketplace H100s near $1.95 against $8 to $9 at hyperscalers"
+    }
+  ],
+  "narrative": "A quick investigation of pricing data shows how far apart these products can be. The same H100 SXM ranged from $0.67 to $23.33 an hour, a 35x spread. Marketplaces and neoclouds clustered around a $2.13 median, while Azure’s on-demand list median was $15.98."
+}
