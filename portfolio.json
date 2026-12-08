@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-08T09:06:33Z",
+  "updated": "2026-12-08T16:05:50Z",
   "items": [
+    {
+      "url": "https://x.com/layerlens_ai/status/2130331611615138258",
+      "company": "LayerLens",
+      "kind": "post",
+      "date_utc": "2026-12-08T16:00:10Z",
+      "source": "LayerLens",
+      "headline": "LayerLens publishes a guide to testing AI agents on financial back office work",
+      "summary": "LayerLens shared results from simulated lender and bank tests across 8 models. The company reports that 21 of 23 finished collections runs mailed a notice to a borrower in bankruptcy, and that one added instruction cut this to 0 of 21. The guide outlines six steps for testing agents before launch."
+    },
     {
       "url": "https://www.primeintellect.ai/blog/prime-edge",
       "company": "Prime Intellect",
