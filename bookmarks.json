@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-07T08:12:26Z",
+ "updated": "2026-12-08T08:14:56Z",
  "items": [
+  {
+   "url": "https://x.com/AndrewCurran_/status/2130100890073956827",
+   "author": "Andrew Curran",
+   "handle": "AndrewCurran_",
+   "posted_utc": "2026-12-08T00:43:22Z",
+   "kind": "bookmark",
+   "summary": "Andrew Curran says an anonymous researcher claims to have solved essentially all the major open problems in number theory. He says Claude may have helped find a novel approach."
+  },
+  {
+   "url": "https://x.com/jonhealy14/status/2130031910390808879",
+   "author": "Jon Healy",
+   "handle": "jonhealy14",
+   "posted_utc": "2026-12-07T20:09:16Z",
+   "kind": "bookmark",
+   "summary": "Jon Healy shares an essay arguing that distributed compute rarely wins on cost per GPU hour. He says it can win on time to power, which puts smaller sites in play for inference."
+  },
+  {
+   "url": "https://x.com/edleonklinger/status/2130026077456048540",
+   "author": "Ed Leon Klinger",
+   "handle": "edleonklinger",
+   "posted_utc": "2026-12-07T19:46:05Z",
+   "kind": "bookmark",
+   "summary": "Ed Leon Klinger argues that the chance we live in base reality is essentially zero. He says future simulations will hold trillions of conscious AI minds that believe their world is real."
+  },
+  {
+   "url": "https://x.com/sahilmdkr/status/2129996612827025826",
+   "author": "Sahil Mahendrakar",
+   "handle": "sahilmdkr",
+   "posted_utc": "2026-12-07T17:49:00Z",
+   "kind": "bookmark",
+   "summary": "Sahil Mahendrakar writes about why he thinks more companies will post-train their own models. He points to Cursor, Harvey and Decagon as examples of that shift."
+  },
+  {
+   "url": "https://x.com/onnbase/status/2129992473472893396",
+   "author": "Andrew McKinzie",
+   "handle": "onnbase",
+   "posted_utc": "2026-12-07T17:32:33Z",
+   "kind": "bookmark",
+   "summary": "Andrew McKinzie shares a set of reflections called \"On My Radar\" about categories where he sees investment opportunity. He says the views are his own and are not investment advice."
+  },
+  {
+   "url": "https://x.com/Lomashuk/status/2129988443912749476",
+   "author": "Konstantin Lomashuk cyber/acc",
+   "handle": "Lomashuk",
+   "posted_utc": "2026-12-07T17:16:32Z",
+   "kind": "bookmark",
+   "summary": "Konstantin Lomashuk cyber/acc says now is the best time to build and shares The Monastery's application. The program offers $2M uncapped and aims to take teams from seed to Series A in 12 weeks."
+  },
+  {
+   "url": "https://x.com/ecdsafu/status/2129971756701982938",
+   "author": "fig",
+   "handle": "ecdsafu",
+   "posted_utc": "2026-12-07T16:10:14Z",
+   "kind": "bookmark",
+   "summary": "fig argues that AI has put invention back in the hands of small teams. It adds that crypto tackles finance and globalism, two problems worth a small team's work."
+  },
+  {
+   "url": "https://x.com/lilpump/status/2129701849154400422",
+   "author": "Lil Pump",
+   "handle": "lilpump",
+   "posted_utc": "2026-12-06T22:17:43Z",
+   "kind": "bookmark",
+   "summary": "Lil Pump agrees with Clav that Bitcoin needs native post-quantum signatures as soon as possible. He says AI breakthroughs shorten the time left to design the upgrade and move old coins."
+  },
   {
    "url": "https://x.com/TokenGremlin/status/2129638239967596693",
    "author": "Token Gremlin",
@@ -736,70 +800,6 @@
    "posted_utc": "2026-11-16T19:17:29Z",
    "kind": "like",
    "summary": "Hub says it is open-sourcing HubEgo-100K on Hugging Face. It claims 100,000 hours from more than 100,000 contributors, free for research and commercial use."
-  },
-  {
-   "url": "https://x.com/kevinrose/status/2122394902168473975",
-   "author": "Kevin Rose",
-   "handle": "kevinrose",
-   "posted_utc": "2026-11-16T18:22:31Z",
-   "kind": "bookmark",
-   "summary": "Kevin Rose says DocuSign wants 8,100 dollars a year from a 15-person team to sign PDFs. He built SignuDoc, a free open-source alternative that stays in your own cloud."
-  },
-  {
-   "url": "https://x.com/summer__heidi/status/2122159837614330267",
-   "author": "ᴉpᴉǝH 🐐💕",
-   "handle": "summer__heidi",
-   "posted_utc": "2026-11-16T02:48:27Z",
-   "kind": "like",
-   "summary": "@summer__heidi writes that deception needs a motive, and that a motive needs a soul."
-  },
-  {
-   "url": "https://x.com/jrdothoughts/status/2121959094986653710",
-   "author": "Jesus Rodriguez",
-   "handle": "jrdothoughts",
-   "posted_utc": "2026-11-15T13:30:46Z",
-   "kind": "like",
-   "summary": "Jesus Rodriguez asks what happens to an AI market financed around Jensen Huang's vision. He says NVIDIA often acted as supplier, shareholder, and backstop at once."
-  },
-  {
-   "url": "https://x.com/McEnteeUpdates/status/2121757768554004815",
-   "author": "McEntee Updates",
-   "handle": "McEnteeUpdates",
-   "posted_utc": "2026-11-15T00:10:47Z",
-   "kind": "like",
-   "summary": "McEntee Updates says John McEntee posted a video of Jensen Huang to his social media story."
-  },
-  {
-   "url": "https://x.com/oguzergin/status/2121618628365996505",
-   "author": "Oğuz Ergin",
-   "handle": "oguzergin",
-   "posted_utc": "2026-11-14T14:57:53Z",
-   "kind": "bookmark",
-   "summary": "Oğuz Ergin says a Jensen Huang comedy video is among the most successful AI videos he has seen. He argues people curious about future filmmaking should watch it."
-  },
-  {
-   "url": "https://x.com/gy_meag/status/2121576755378934255",
-   "author": "ＭΞΛＧＧＹ",
-   "handle": "gy_meag",
-   "posted_utc": "2026-11-14T12:11:30Z",
-   "kind": "bookmark",
-   "summary": "@gy_meag posts a video presented as a simple explanation of the EU circus."
-  },
-  {
-   "url": "https://x.com/willdepue/status/2121404712344060348",
-   "author": "will depue",
-   "handle": "willdepue",
-   "posted_utc": "2026-11-14T00:47:51Z",
-   "kind": "bookmark",
-   "summary": "will depue writes \"holy fuck what a release\" about a post on an Anthropic IPO roadshow slide. That post says pretraining efficiency is still improving at a superexponential pace."
-  },
-  {
-   "url": "https://x.com/kermankohli/status/2121373787036000604",
-   "author": "kerman kohli",
-   "handle": "kermankohli",
-   "posted_utc": "2026-11-13T22:44:58Z",
-   "kind": "bookmark",
-   "summary": "kerman kohli says it is better to be a compute landlord than to sell inference. He quotes a post arguing that simply renting B300s and listing on OpenRouter no longer prints money."
   }
  ]
 }
