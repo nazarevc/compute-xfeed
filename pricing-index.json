@@ -1,56 +1,46 @@
 {
-  "updated": "2026-12-08T07:34:00Z",
-  "as_of": "2026-11-10",
+  "updated": "2026-12-08T08:19:00Z",
+  "as_of": "2026-12-08",
   "title": "H100 SXM Pricing Index",
-  "subtitle": "Itô Quote Harvester • 2,111 public quotes",
-  "sources": ["Azure Retail Prices API", "Vast.ai", "RunPod", "SemiAnalysis H100 index"],
+  "subtitle": "Public marketplace & list quotes • multiple sources",
+  "sources": ["gpucompare.com", "MLQ.ai", "GPU Economy", "Price of Compute", "Azure Retail Prices API (via secondary)", "Compute Census", "AI Compute Tracker", "Vast.ai", "RunPod"],
   "spread": {
-    "low": 0.67,
-    "high": 23.33,
-    "multiple": 35,
+    "low": 1.73,
+    "high": 12.29,
+    "multiple": 7.1,
     "unit": "USD per GPU-hour"
   },
   "categories": [
     {
       "name": "Lowest public quote",
-      "price": 0.67,
-      "notes": "Floor across 2,111 quotes"
-    },
-    {
-      "name": "Social Graph Ventures marketplace",
-      "price": 1.95,
-      "notes": "Primer estimate"
+      "price": 1.73,
+      "notes": "Vast.ai marketplace H100 SXM5 (MLQ.ai / gpucompare, ~Dec 7)"
     },
     {
       "name": "Marketplaces & neoclouds median",
-      "price": 2.13,
-      "notes": "Clustered around this level (Vast.ai, RunPod, etc.)"
+      "price": 3.5,
+      "notes": "Typical cluster: GPU Economy $3.49 (34 providers), Price of Compute $3.99 (25 providers), gpucompare ~$4.37-4.39"
     },
     {
-      "name": "Social Graph Ventures hyperscalers",
-      "price_range": "8–9",
-      "notes": "Vs ~$1.95 on marketplaces"
-    },
-    {
-      "name": "Azure on-demand list median",
-      "price": 15.98,
-      "notes": "From Azure Retail Prices API"
+      "name": "Azure on-demand list (ND96isr H100 v5)",
+      "price": 12.29,
+      "notes": "$98.32/hr instance / 8 GPUs (East US, Azure Retail via multiple trackers)"
     },
     {
       "name": "Highest public quote",
-      "price": 23.33,
-      "notes": "Ceiling — 35× the floor"
+      "price": 12.29,
+      "notes": "Azure ND H100 v5 on-demand; some regions higher (e.g. $14.75 reported)"
     }
   ],
   "comparisons": [
     {
-      "label": "Itô July harvest",
-      "detail": "Tighter 2.9× range on a narrower set of H100 quotes"
+      "label": "Hyperscaler premium",
+      "detail": "Azure/Google ~$11-12 vs marketplace floors ~$1.7-2.3 and specialist medians ~$3.5-4.0 (GPU Economy hyperscaler median ~$9.90)"
     },
     {
-      "label": "Social Graph Ventures primer",
-      "detail": "Marketplace H100s near $1.95 against $8 to $9 at hyperscalers"
+      "label": "Marketplace vs list",
+      "detail": "Vast.ai / RunPod community floors under $2; neocloud secure lists $3.5-4.5; hyperscalers $6.88 (AWS) to $12.29 (Azure)"
     }
   ],
-  "narrative": "A quick investigation of pricing data shows how far apart these products can be. The same H100 SXM ranged from $0.67 to $23.33 an hour, a 35x spread. Marketplaces and neoclouds clustered around a $2.13 median, while Azure’s on-demand list median was $15.98."
+  "narrative": "Public H100 SXM quotes on 8 December 2026 ranged from $1.73 per GPU-hour on Vast.ai marketplace listings to $12.29 on Azure’s ND96isr H100 v5 (on-demand, per-GPU equivalent). That is roughly a 7× spread. Marketplace and specialist-cloud medians clustered near $3.50–$4.00 across indices that track dozens of providers (GPU Economy $3.49 across 34, Price of Compute $3.99 across 25). Hyperscaler list prices remain several times higher than the typical neocloud or marketplace rate for the same silicon."
 }
