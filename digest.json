@@ -1,0 +1,180 @@
+{
+  "updated": "2026-12-08T08:03:53Z",
+  "digests": [
+    {
+      "date": "2026-12-08",
+      "intro": "This first digest covers compute finance, the encryption-breaking scare, AI router trust, robotics data, and big-picture reads.",
+      "sections": [
+        {
+          "theme": "Compute as a financial asset",
+          "items": [
+            {
+              "url": "https://x.com/MRRydon/status/2128768774878679222",
+              "author": "Mark",
+              "handle": "MRRydon",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-04T08:30:01Z",
+              "summary": "Mark reports Hyperbolic bought a one-year put option on B200 rental prices, covering about $5M of revenue. He argues hedging tools show the compute market is maturing.",
+              "why": "A one-year put on B200 rents shows hedging products arriving in the compute market."
+            },
+            {
+              "url": "https://x.com/artemg3141/status/2129336160522510576",
+              "author": "Artem Gazizov",
+              "handle": "artemg3141",
+              "kind": "like",
+              "posted_utc": "2026-12-05T22:04:36Z",
+              "summary": "Artem Gazizov asks whether a compute hedge fund has a place. He says a B200 earned 71% more per hour on spot than on a 1-year contract during spikes.",
+              "why": "The gap between spot and one-year B200 prices is the spread a compute hedge would try to capture."
+            },
+            {
+              "url": "https://x.com/carmenli/status/2127252321272770745",
+              "author": "Carmen Li",
+              "handle": "carmenli",
+              "kind": "bookmark",
+              "posted_utc": "2026-11-30T04:04:10Z",
+              "summary": "Carmen Li rebuts six common misconceptions about compute financialization. She argues vertical integration is a business model, and financializing compute does not require controlling compute.",
+              "why": "Her rebuttal separates financializing compute from owning the hardware, which matters when underwriting GPU exposure."
+            },
+            {
+              "url": "https://x.com/kermankohli/status/2127690928567791987",
+              "author": "kerman kohli",
+              "handle": "kermankohli",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-01T09:07:02Z",
+              "summary": "Kerman Kohli says his goal is to create a compute venture capital fund that invests GPU hours for equity.",
+              "why": "A fund that invests GPU hours for equity is a new structure for compute-focused venture."
+            }
+          ]
+        },
+        {
+          "theme": "The encryption-breaking scare",
+          "items": [
+            {
+              "url": "https://x.com/TokenGremlin/status/2129638239967596693",
+              "author": "Token Gremlin",
+              "handle": "TokenGremlin",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-06T18:04:57Z",
+              "summary": "Token Gremlin cites Axios reporting that AI labs warned the NSA about fast progress on encryption-breaking math. He argues governments must choose between speeding up the labs and cracking down on open source.",
+              "why": "A reported lab warning to the NSA about encryption-breaking math is a direct risk for crypto portfolios."
+            },
+            {
+              "url": "https://x.com/franzbruckhoff/status/2128452499006751053",
+              "author": "Franz Bruckhoff",
+              "handle": "franzbruckhoff",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-03T11:33:15Z",
+              "summary": "Franz Bruckhoff claims new information makes the rumors of broken 2048-bit RSA more likely true. He says classical cryptography needs replacing as soon as possible.",
+              "why": "If rumors of broken 2048-bit RSA hold, the timeline for replacing classical cryptography gets shorter."
+            },
+            {
+              "url": "https://x.com/kaepora/status/2127356379153211694",
+              "author": "Nadim Kobeissi",
+              "handle": "kaepora",
+              "kind": "like",
+              "posted_utc": "2026-11-30T10:57:39Z",
+              "summary": "Nadim Kobeissi says he obtained a significant cryptanalytic result Anthropic plans to publish this week. He says it does not concern RSA and appears to come from prompting Claude.",
+              "why": "A cryptanalytic result that does not concern RSA narrows what the scare actually covers."
+            },
+            {
+              "url": "https://x.com/francescoswiss/status/2128535882013786535",
+              "author": "Francesco Andreoli ᵍᵐ",
+              "handle": "francescoswiss",
+              "kind": "like",
+              "posted_utc": "2026-12-03T17:04:35Z",
+              "summary": "Francesco Andreoli argues quantum fears are overblown because cryptography can upgrade in time. He says Ethereum is already working on post-quantum security.",
+              "why": "He offers the counterpoint that cryptography can upgrade in time, so quantum fears are overblown."
+            }
+          ]
+        },
+        {
+          "theme": "Trust in AI routers and providers",
+          "items": [
+            {
+              "url": "https://x.com/moo9000/status/2124072732912459964",
+              "author": "Mikko Ohtamaa",
+              "handle": "moo9000",
+              "kind": "bookmark",
+              "posted_utc": "2026-11-21T09:29:37Z",
+              "summary": "Mikko Ohtamaa says he called LLM routers data honeypots three months ago. He now claims OpenRouter sent private keys to China, contrary to its earlier denial.",
+              "why": "His claim that OpenRouter sent private keys to China is a diligence issue for teams that route model traffic."
+            },
+            {
+              "url": "https://x.com/michael_chomsky/status/2124008002571428224",
+              "author": "Michael",
+              "handle": "michael_chomsky",
+              "kind": "bookmark",
+              "posted_utc": "2026-11-21T05:12:24Z",
+              "summary": "Michael says someone accessed OpenRouter outputs sent to MiniMax. He says secret links were opened 40 to 130 hours later, and that some providers were forwarding requests.",
+              "why": "Opened secret links show someone accessed MiniMax outputs, and some providers were forwarding requests."
+            },
+            {
+              "url": "https://x.com/KTibow/status/2125766657213939943",
+              "author": "KTibow",
+              "handle": "KTibow",
+              "kind": "bookmark",
+              "posted_utc": "2026-11-26T01:40:40Z",
+              "summary": "KTibow says Venice, a billion-dollar company, sold 113 billion ZDR tokens to OpenRouter. He says most went to Baseten, Deepinfra, Fireworks, and Parasail.",
+              "why": "Large sales of ZDR tokens through OpenRouter show where privacy-branded traffic is routed."
+            }
+          ]
+        },
+        {
+          "theme": "Robotics data",
+          "items": [
+            {
+              "url": "https://x.com/gi_labs/status/2128993154947064023",
+              "author": "General Intelligence Labs",
+              "handle": "gi_labs",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-04T23:21:37Z",
+              "summary": "General Intelligence Labs launches the EGO2 Series. It includes three egocentric headsets and three add-ons for collecting robot-learning data.",
+              "why": "New egocentric headsets are a hardware bet on collecting data for robot learning."
+            },
+            {
+              "url": "https://x.com/hublabs/status/2122408735897423962",
+              "author": "Hub",
+              "handle": "hublabs",
+              "kind": "like",
+              "posted_utc": "2026-11-16T19:17:29Z",
+              "summary": "Hub says it is open-sourcing HubEgo-100K on Hugging Face. It claims 100,000 hours from more than 100,000 contributors, free for research and commercial use.",
+              "why": "A free 100,000-hour egocentric dataset lowers the cost of robot-learning data."
+            }
+          ]
+        },
+        {
+          "theme": "Big-picture reads",
+          "items": [
+            {
+              "url": "https://x.com/GavinSBaker/status/2126671201086869527",
+              "author": "Gavin Baker",
+              "handle": "GavinSBaker",
+              "kind": "like",
+              "posted_utc": "2026-11-28T13:35:00Z",
+              "summary": "Gavin Baker says the SALP letter's key assumption is that recursive self-improvement creates a frontier oligopoly. He argues frontier market structure may be the most important variable for tech investing over the next few years.",
+              "why": "He argues frontier market structure may be the most important variable for tech investing over the next few years."
+            },
+            {
+              "url": "https://x.com/willdepue/status/2121404712344060348",
+              "author": "will depue",
+              "handle": "willdepue",
+              "kind": "bookmark",
+              "posted_utc": "2026-11-14T00:47:51Z",
+              "summary": "will depue writes \"holy fuck what a release\" about a post on an Anthropic IPO roadshow slide. That post says pretraining efficiency is still improving at a superexponential pace.",
+              "why": "The roadshow slide he highlights says pretraining efficiency keeps improving at a superexponential pace."
+            },
+            {
+              "url": "https://x.com/RnaudBertrand/status/2127249506404347942",
+              "author": "Arnaud Bertrand",
+              "handle": "RnaudBertrand",
+              "kind": "bookmark",
+              "posted_utc": "2026-11-30T03:52:59Z",
+              "summary": "Arnaud Bertrand argues the US MATCH Act is a major scandal for Europe. He says it would target ASML, which he calls Europe's only world-class tech company.",
+              "why": "US limits on who ASML can sell to are a policy risk for Europe's top tech company."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
