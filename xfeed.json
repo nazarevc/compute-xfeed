@@ -1,4 +1,86 @@
 {
-  "updated": "2026-12-07T07:27:48Z",
-  "posts": []
+  "updated": "2026-12-08T07:19:24Z",
+  "posts": [
+    {
+      "url": "https://x.com/MarcusWallStX/status/2130190081315181046",
+      "author": "MarcusWallSt",
+      "handle": "MarcusWallStX",
+      "posted_utc": "2026-12-08T06:37:47Z",
+      "section": "financing",
+      "summary": "MarcusWallSt claims CoreWeave funding costs around 8 percent, Nebius around 4 percent mostly through converts, and IREN around 4 percent blended with its latest GPU loan around 9 percent. A 4 point gap on 10 billion dollars of debt equals 400 million dollars a year.",
+      "views": 734
+    },
+    {
+      "url": "https://x.com/sizeofai/status/2130188817764372752",
+      "author": "Techintosh",
+      "handle": "sizeofai",
+      "posted_utc": "2026-12-08T06:32:45Z",
+      "section": "prices",
+      "summary": "Techintosh reports that Ornn transaction index shows B200 rental at 8.60 dollars per hour down 9.8 percent in 30 days and B300 at 10.45 dollars down 20.6 percent. Silicon Data B200 index stands at 7.65 dollars up 6.1 percent from the prior week.",
+      "views": 10
+    },
+    {
+      "url": "https://x.com/yang0668/status/2130181299696791983",
+      "author": "BTC老K",
+      "handle": "yang0668",
+      "posted_utc": "2026-12-08T06:02:53Z",
+      "section": "prices",
+      "summary": "BTC老K states Blackwell rental prices fell with B200 at 8.68 dollars per card hour down 3 percent on the week and B300 at 10.60 down 1 percent. The Ornn index fell across the board on December 7.",
+      "views": 21
+    },
+    {
+      "url": "https://x.com/omnisensecapita/status/2130178811887247386",
+      "author": "Omnisense",
+      "handle": "omnisensecapita",
+      "posted_utc": "2026-12-08T05:53:00Z",
+      "section": "prices",
+      "summary": "Omnisense reports that Nvidia H100 GPU rental prices surged 7 percent in a single day and are back above 3 dollars an hour.",
+      "views": 265
+    },
+    {
+      "url": "https://x.com/EliteYoshiii/status/2130158379612188886",
+      "author": "Yoshii",
+      "handle": "EliteYoshiii",
+      "posted_utc": "2026-12-08T04:31:48Z",
+      "section": "financing",
+      "summary": "Yoshii notes Bloomberg Intelligence cut expected neocloud and specialist data center spending by 515 billion dollars to 754.8 billion dollars for 2027 to 2030. CoreWeave priced 4.3 billion dollars in GPU backed debt.",
+      "views": 199
+    },
+    {
+      "url": "https://x.com/cuitutu_ai/status/2130141272287670709",
+      "author": "崔涂涂",
+      "handle": "cuitutu_ai",
+      "posted_utc": "2026-12-08T03:23:50Z",
+      "section": "financing",
+      "summary": "崔涂涂 reports CoreWeave sold 3 billion dollars of stock to Jane Street at 60 dollars a share and obtained a 4.3 billion dollar GPU backed loan plus over 1.5 billion dollars in customer prepayments, raising over 9.5 billion dollars.",
+      "views": 103
+    },
+    {
+      "url": "https://x.com/TheValueist/status/2130134512105562512",
+      "author": "TheValueist",
+      "handle": "TheValueist",
+      "posted_utc": "2026-12-08T02:56:58Z",
+      "section": "prices",
+      "summary": "TheValueist reports weekly on demand GPU rental median prices of H100 SXM at 3.53 dollars, H200 at 5.00 dollars, B200 at 7.99 dollars and B300 at 9.50 dollars per GPU hour. Kalshi compute contracts settle on the Ornn index with December 2026 implied medians of H100 2.92 dollars, H200 6.18 dollars and B200 8.74 dollars.",
+      "views": 2013
+    },
+    {
+      "url": "https://x.com/MaximusLLCjpn/status/2130066584593215789",
+      "author": "Maximus LLC",
+      "handle": "MaximusLLCjpn",
+      "posted_utc": "2026-12-07T22:27:03Z",
+      "section": "financing",
+      "summary": "Maximus LLC reports Applied Digital proposed a 1.49 billion dollar secured note offering to help build a 150 MW Louisiana data center already leased to a Meta subsidiary.",
+      "views": 97
+    },
+    {
+      "url": "https://x.com/SemiAnalysis_/status/2130030806638714975",
+      "author": "SemiAnalysis",
+      "handle": "SemiAnalysis_",
+      "posted_utc": "2026-12-07T20:04:53Z",
+      "section": "prices",
+      "summary": "SemiAnalysis states that the November 19 BIS rule requires a license for data centers outside the US renting serious compute to Chinese companies. They identify over 300 MW of AI compute serving Chinese offtakers at neoclouds that needs a license or new tenant within 90 days, affecting GPU rental pricing.",
+      "views": 94405
+    }
+  ]
 }
