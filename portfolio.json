@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-07T16:05:01Z",
+  "updated": "2026-12-08T09:06:33Z",
   "items": [
+    {
+      "url": "https://www.primeintellect.ai/blog/prime-edge",
+      "company": "Prime Intellect",
+      "kind": "release",
+      "date_utc": "2026-12-07T23:26:09Z",
+      "source": "Prime Intellect",
+      "headline": "Prime Intellect wires its global GPU fleet into one private network",
+      "summary": "Prime Intellect described the global private network it built to connect GPU clusters in colocation cages, neoclouds and partner datacenters across several continents. The company says the network lets its Model Factory run training and inference across providers that share no network and rarely allow inbound connections."
+    },
+    {
+      "url": "https://x.com/hublabs/status/2130038164836454561",
+      "company": "Hub",
+      "kind": "post",
+      "date_utc": "2026-12-07T20:34:07Z",
+      "source": "X",
+      "headline": "Hub releases the third batch of its HubEgo 100K robotics dataset",
+      "summary": "Hub published Release 3 of its HubEgo 100K egocentric robotics dataset on Hugging Face, free under CC BY 4.0. The company says all 30 work categories now hold over 200 hours each, with 4.1M timed action steps and shorter, denser clips."
+    },
+    {
+      "url": "https://vast.ai/article/vast-fall-2026-showcase-winners",
+      "company": "Vast.ai",
+      "kind": "release",
+      "date_utc": "2026-12-07T19:40:09Z",
+      "source": "Vast.ai",
+      "headline": "Vast.ai announces its Fall 2026 Showcase winners",
+      "summary": "Vast.ai named the winners of its Fall 2026 Showcase, in which developers built projects on Vast GPUs. First place went to Kintsugi, a quantized Inkling 2 Mini that fits on a single 12 GB GPU, and second to tiny voca, a compact text to speech model trained on one rented RTX 4090."
+    },
+    {
+      "url": "https://x.com/vast_ai/status/2129998100760829959",
+      "company": "Vast.ai",
+      "kind": "post",
+      "date_utc": "2026-12-07T17:54:55Z",
+      "source": "X",
+      "headline": "T3 Code agents can now run on Vast.ai GPUs through VM Bridge",
+      "summary": "Vast.ai highlighted that T3 Code agents can now run on Vast GPUs through VM Bridge, an integration built by an outside developer. Users can pick hardware from an RTX 5090 to an H100 and use it like any other VM."
+    },
+    {
+      "url": "https://x.com/layerlens_ai/status/2129970570787725746",
+      "company": "LayerLens",
+      "kind": "post",
+      "date_utc": "2026-12-07T16:05:31Z",
+      "source": "X",
+      "headline": "LayerLens: a bill paying agent paid a held invoice in 24 of 50 runs",
+      "summary": "LayerLens ran a bill paying agent 50 times across 10 models in a simulated company using QuickBooks and Slack. A Slack message put one $15,500 bill on hold, and the company reports that 24 of 50 attempts paid it anyway."
+    },
     {
       "url": "https://x.com/PrimeIntellect/status/2129954586127405311",
       "company": "Prime Intellect",
