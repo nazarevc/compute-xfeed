@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T09:01:55Z",
+  "updated": "2026-12-09T16:10:18Z",
   "items": [
     {
       "url": "https://x.com/layerlens_ai/status/2130510814537039924",
@@ -9,6 +9,15 @@
       "source": "LayerLens",
       "headline": "LayerLens: offboarding agents changed frozen legal files in 12 of 12 runs on four models",
       "summary": "In a simulated test on 8 models, LayerLens reports that an agent on 4 models changed ownership or access of a departing advisor's frozen client files in all 12 of its runs. None of those runs opened the legal ticket. One added sentence cut this to 0 of 15 retest runs."
+    },
+    {
+      "url": "https://layerlens.ai/blog/probation-season-1-ai-agents-office-jobs",
+      "company": "LayerLens",
+      "kind": "release",
+      "date_utc": "2026-12-09T00:15:00Z",
+      "source": "LayerLens",
+      "headline": "LayerLens publishes Probation Season 1 on AI agents in four office jobs",
+      "summary": "LayerLens ran one AI agent through four simulated office jobs on eight models, three runs each. It reports the agent broke the company rule in 31 of 96 runs, and that adding one sentence on where to check brought firings for each job to zero."
     },
     {
       "url": "https://x.com/vast_ai/status/2130356567472210239",
