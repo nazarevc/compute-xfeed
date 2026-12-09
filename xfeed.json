@@ -1,6 +1,60 @@
 {
-  "updated": "2026-12-08T07:19:24Z",
+  "updated": "2026-12-09T07:28:56Z",
   "posts": [
+    {
+      "url": "https://x.com/flopx_xyz/status/2130558808070000661",
+      "author": "Flopx",
+      "handle": "flopx_xyz",
+      "posted_utc": "2026-12-09T07:02:58Z",
+      "section": "prices",
+      "summary": "Flopx reports its FLOPX index from December 2 to December 9 shows H100 rental from 2.72 to 3.50 dollars per GPU hour up 29 percent, H200 from 4.00 to 4.90 up 23 percent and B300 from 10.40 to 13.28 up 28 percent.",
+      "views": 68
+    },
+    {
+      "url": "https://x.com/carmenli/status/2130507640090370508",
+      "author": "Carmen Li",
+      "handle": "carmenli",
+      "posted_utc": "2026-12-09T03:39:38Z",
+      "section": "markets",
+      "summary": "Carmen Li states that interconnected GPU capacity will trade at a basis to the Silicon Data benchmark index reflecting cluster size, network topology and interconnect performance, and hopes CME Group GPU futures will give the market more clarity soon.",
+      "views": 884
+    },
+    {
+      "url": "https://x.com/SemiAnalysis_/status/2130487851146006873",
+      "author": "SemiAnalysis",
+      "handle": "SemiAnalysis_",
+      "posted_utc": "2026-12-09T02:21:00Z",
+      "section": "financing",
+      "summary": "SemiAnalysis states that Taiwan ODMs net working capital more than doubled from 64 billion dollars at end of 2024 to 140 billion in the third quarter of 2026, with ODM debt rising from 50 billion in 2024 to 108 billion today heading for 176 billion by 2028.",
+      "views": 17801
+    },
+    {
+      "url": "https://x.com/OrnnExchange/status/2130422669635948618",
+      "author": "Ornn",
+      "handle": "OrnnExchange",
+      "posted_utc": "2026-12-08T22:02:00Z",
+      "section": "markets",
+      "summary": "Ornn states it held the inaugural Buttonwood speaker series in New York City with 50 leaders from finance and AI including ICE, General Catalyst and Crusoe exploring how compute is priced, traded and financed.",
+      "views": 17167
+    },
+    {
+      "url": "https://x.com/OrnnExchange/status/2130360722458599648",
+      "author": "Ornn",
+      "handle": "OrnnExchange",
+      "posted_utc": "2026-12-08T17:55:51Z",
+      "section": "markets",
+      "summary": "Ornn states that users can earn on idle GPUs by relisting unused hours on Ornn in a few clicks, with the platform deploying an isolated VM on each node, provisioning it for the buyer and routing the job.",
+      "views": 58153
+    },
+    {
+      "url": "https://x.com/SemiAnalysis_/status/2130321417233191417",
+      "author": "SemiAnalysis",
+      "handle": "SemiAnalysis_",
+      "posted_utc": "2026-12-08T15:19:39Z",
+      "section": "prices",
+      "summary": "SemiAnalysis states Crusoe raises its on demand GPU prices today with H100 from 3.90 to 4.50 dollars per hour up 15 percent, H200 from 4.29 to 5.40 up 26 percent and B300 from 8.96 to 9.90 up 10 percent.",
+      "views": 175443
+    },
     {
       "url": "https://x.com/MarcusWallStX/status/2130190081315181046",
       "author": "MarcusWallSt",
