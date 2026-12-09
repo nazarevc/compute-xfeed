@@ -1,6 +1,158 @@
 {
-  "updated": "2026-12-08T08:03:53Z",
+  "updated": "2026-12-09T08:40:10Z",
   "digests": [
+    {
+      "date": "2026-12-09",
+      "intro": "Compute is turning into a financial market, while AI shapes how small teams and crypto security evolve.",
+      "sections": [
+        {
+          "theme": "Compute becomes a financial asset",
+          "items": [
+            {
+              "url": "https://x.com/jrdothoughts/status/2130368765917286880",
+              "author": "Jesus Rodriguez",
+              "handle": "jrdothoughts",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-08T18:27:48Z",
+              "summary": "Jesus Rodriguez describes a financial system forming around AI infrastructure. He lists compute contracts, price benchmarks, CME, ICE and Nodal derivatives, clearing, lenders and insurers.",
+              "why": "Derivatives, clearing and insurers around compute would open new product and company categories."
+            },
+            {
+              "url": "https://x.com/OrnnExchange/status/2130350534909378668",
+              "author": "Ornn",
+              "handle": "OrnnExchange",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-08T17:15:22Z",
+              "summary": "Ornn announces Relisting, which sells idle GPU capacity to buyers on its exchange. Ornn says it pays holders no matter which provider sold them the capacity.",
+              "why": "A resale market for idle GPU capacity could make compute liquidity easier to price."
+            },
+            {
+              "url": "https://x.com/evanjconrad/status/2127240623132729743",
+              "author": "evan conrad",
+              "handle": "evanjconrad",
+              "kind": "bookmark",
+              "posted_utc": "2026-11-30T03:17:41Z",
+              "summary": "evan conrad explains how sfcompute does physical settlement and what that means.",
+              "why": "Physical settlement is a core design choice for any compute exchange."
+            },
+            {
+              "url": "https://x.com/dragonfly/status/2127051706752229661",
+              "author": "Dragonfly ＞|＜",
+              "handle": "dragonfly",
+              "kind": "bookmark",
+              "posted_utc": "2026-11-29T14:47:00Z",
+              "summary": "@dragonfly shares why @HadickM says compute is hard to turn into a commodity market. The quoted remarks say chips, software, and power quality are not the same, unlike oil.",
+              "why": "Dragonfly shares an argument that compute differs too much across chips and power to trade like oil."
+            }
+          ]
+        },
+        {
+          "theme": "Power and neocloud supply",
+          "items": [
+            {
+              "url": "https://x.com/infra_marginal/status/2129214209254629583",
+              "author": "InfraMarginal",
+              "handle": "infra_marginal",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-05T14:00:01Z",
+              "summary": "InfraMarginal reports that Jane Street filed to trade physical power in Texas. The filing registers it as a wholesale power marketer and trader in ERCOT, citing Bloomberg.",
+              "why": "A major trading firm entering Texas power markets signals growing financial interest in energy for compute."
+            },
+            {
+              "url": "https://x.com/jonhealy14/status/2130031910390808879",
+              "author": "Jon Healy",
+              "handle": "jonhealy14",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-07T20:09:16Z",
+              "summary": "Jon Healy shares an essay arguing that distributed compute rarely wins on cost per GPU hour. He says it can win on time to power, which puts smaller sites in play for inference.",
+              "why": "Time to power, not price per GPU hour, may decide where smaller inference sites compete."
+            },
+            {
+              "url": "https://x.com/hyperbolic_labs/status/2127810929513423129",
+              "author": "Hyperbolic",
+              "handle": "hyperbolic_labs",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-01T17:03:53Z",
+              "summary": "Hyperbolic announces a partnership with Horizon Compute. It says Horizon's H100 and H200 clusters run on Hyperbolic as a rev-share supplier.",
+              "why": "Rev-share supply deals show how neoclouds can add GPU capacity without owning every cluster."
+            },
+            {
+              "url": "https://x.com/horizon_compute/status/2127862365802959256",
+              "author": "Horizon Compute",
+              "handle": "horizon_compute",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-01T20:28:16Z",
+              "summary": "Horizon Compute says it has supplied compute on Hyperbolic since October 2025. It is now building in the US with powered land and modular data centers.",
+              "why": "Horizon Compute plans powered land and modular data centers, a supply-side model to watch."
+            }
+          ]
+        },
+        {
+          "theme": "AI and cryptography risk",
+          "items": [
+            {
+              "url": "https://x.com/lilpump/status/2129701849154400422",
+              "author": "Lil Pump",
+              "handle": "lilpump",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-06T22:17:43Z",
+              "summary": "Lil Pump agrees with Clav that Bitcoin needs native post-quantum signatures as soon as possible. He says AI breakthroughs shorten the time left to design the upgrade and move old coins.",
+              "why": "The post argues AI progress shortens the timeline for a post-quantum Bitcoin upgrade."
+            },
+            {
+              "url": "https://x.com/kaepora/status/2127377768606232665",
+              "author": "Nadim Kobeissi",
+              "handle": "kaepora",
+              "kind": "like",
+              "posted_utc": "2026-11-30T12:22:39Z",
+              "summary": "Nadim Kobeissi says he does not believe the rumored Anthropic cryptanalytic result affects Bitcoin or Ethereum as deployed today.",
+              "why": "A cryptographer says the rumored result does not affect Bitcoin or Ethereum as deployed today."
+            },
+            {
+              "url": "https://x.com/log4j/status/2128493943587250283",
+              "author": "log4j",
+              "handle": "log4j",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-03T14:17:56Z",
+              "summary": "log4j predicts a novel index calculus attack explains the anonymous lab's RSA and ECC discovery. He points to past exTNFS progress on pairings.",
+              "why": "The post offers a technical guess on the anonymous lab's RSA and ECC claim."
+            }
+          ]
+        },
+        {
+          "theme": "Small teams and AI-native companies",
+          "items": [
+            {
+              "url": "https://x.com/sahilmdkr/status/2129996612827025826",
+              "author": "Sahil Mahendrakar",
+              "handle": "sahilmdkr",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-07T17:49:00Z",
+              "summary": "Sahil Mahendrakar writes about why he thinks more companies will post-train their own models. He points to Cursor, Harvey and Decagon as examples of that shift.",
+              "why": "More companies training their own models would raise demand for post-training compute and tooling."
+            },
+            {
+              "url": "https://x.com/ecdsafu/status/2129971756701982938",
+              "author": "fig",
+              "handle": "ecdsafu",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-07T16:10:14Z",
+              "summary": "fig argues that AI has put invention back in the hands of small teams. It adds that crypto tackles finance and globalism, two problems worth a small team's work.",
+              "why": "The post links AI-enabled small teams to crypto's finance opportunities."
+            },
+            {
+              "url": "https://x.com/quxiaoyin/status/2127999707112943990",
+              "author": "Xiaoyin Qu",
+              "handle": "quxiaoyin",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-02T05:34:01Z",
+              "summary": "Xiaoyin Qu predicts 2027 brings massive layoffs and the start of agent-first organizations. She argues legacy org charts and processes block AI agents.",
+              "why": "A prediction that agent-first organizations arrive in 2027 matters for startup formation."
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "intro": "This first digest covers compute finance, the encryption-breaking scare, AI router trust, robotics data, and big-picture reads.",
