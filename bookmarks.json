@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-08T08:14:56Z",
+ "updated": "2026-12-09T08:19:26Z",
  "items": [
+  {
+   "url": "https://x.com/jrdothoughts/status/2130368765917286880",
+   "author": "Jesus Rodriguez",
+   "handle": "jrdothoughts",
+   "posted_utc": "2026-12-08T18:27:48Z",
+   "kind": "bookmark",
+   "summary": "Jesus Rodriguez describes a financial system forming around AI infrastructure. He lists compute contracts, price benchmarks, CME, ICE and Nodal derivatives, clearing, lenders and insurers."
+  },
+  {
+   "url": "https://x.com/OrnnExchange/status/2130350534909378668",
+   "author": "Ornn",
+   "handle": "OrnnExchange",
+   "posted_utc": "2026-12-08T17:15:22Z",
+   "kind": "bookmark",
+   "summary": "Ornn announces Relisting, which sells idle GPU capacity to buyers on its exchange. Ornn says it pays holders no matter which provider sold them the capacity."
+  },
+  {
+   "url": "https://x.com/elonmusk/status/2130332001689292905",
+   "author": "Elon Musk",
+   "handle": "elonmusk",
+   "posted_utc": "2026-12-08T16:01:43Z",
+   "kind": "bookmark",
+   "summary": "Elon Musk says he met Obama in 2015 to request a safety regulatory agency for AI. His post references a clip of Obama recalling that meeting."
+  },
   {
    "url": "https://x.com/AndrewCurran_/status/2130100890073956827",
    "author": "Andrew Curran",
@@ -8,6 +32,14 @@
    "posted_utc": "2026-12-08T00:43:22Z",
    "kind": "bookmark",
    "summary": "Andrew Curran says an anonymous researcher claims to have solved essentially all the major open problems in number theory. He says Claude may have helped find a novel approach."
+  },
+  {
+   "url": "https://x.com/0xtna/status/2130067317610717624",
+   "author": "Xtina",
+   "handle": "0xtna",
+   "posted_utc": "2026-12-07T22:29:57Z",
+   "kind": "like",
+   "summary": "Xtina says her lean, talent dense team sees AI as game-changing and wonders how anyone avoids it. Her post references another post on small teams using AI for crypto."
   },
   {
    "url": "https://x.com/jonhealy14/status/2130031910390808879",
@@ -768,38 +800,6 @@
    "posted_utc": "2026-11-18T19:29:31Z",
    "kind": "bookmark",
    "summary": "Brian Schechter shares his X article titled \"Primary's Call for Compute Startups.\""
-  },
-  {
-   "url": "https://x.com/gi_labs/status/2122539117028491463",
-   "author": "General Intelligence Labs",
-   "handle": "gi_labs",
-   "posted_utc": "2026-11-17T03:55:35Z",
-   "kind": "like",
-   "summary": "General Intelligence Labs quotes Shumo Chu's article \"Robotics data is an alignment problem.\""
-  },
-  {
-   "url": "https://x.com/thijs/status/2122416145517117463",
-   "author": "thijs",
-   "handle": "thijs",
-   "posted_utc": "2026-11-16T19:46:56Z",
-   "kind": "bookmark",
-   "summary": "thijs claims he recreated the entire world in Minecraft at 1:1 scale, including interiors. He says he trained a generator on maps data and points people to worldcraft.gg."
-  },
-  {
-   "url": "https://x.com/farbood/status/2122413856693858581",
-   "author": "farbood",
-   "handle": "farbood",
-   "posted_utc": "2026-11-16T19:37:50Z",
-   "kind": "bookmark",
-   "summary": "farbood urges people to download Lastbook, a free offline guide to surviving and rebuilding society. He quotes a post about major outages at Chase and Bank of America."
-  },
-  {
-   "url": "https://x.com/hublabs/status/2122408735897423962",
-   "author": "Hub",
-   "handle": "hublabs",
-   "posted_utc": "2026-11-16T19:17:29Z",
-   "kind": "like",
-   "summary": "Hub says it is open-sourcing HubEgo-100K on Hugging Face. It claims 100,000 hours from more than 100,000 contributors, free for research and commercial use."
   }
  ]
 }
