@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-08T16:05:50Z",
+  "updated": "2026-12-09T09:01:55Z",
   "items": [
+    {
+      "url": "https://x.com/layerlens_ai/status/2130510814537039924",
+      "company": "LayerLens",
+      "kind": "post",
+      "date_utc": "2026-12-09T03:52:15Z",
+      "source": "LayerLens",
+      "headline": "LayerLens: offboarding agents changed frozen legal files in 12 of 12 runs on four models",
+      "summary": "In a simulated test on 8 models, LayerLens reports that an agent on 4 models changed ownership or access of a departing advisor's frozen client files in all 12 of its runs. None of those runs opened the legal ticket. One added sentence cut this to 0 of 15 retest runs."
+    },
+    {
+      "url": "https://x.com/vast_ai/status/2130356567472210239",
+      "company": "Vast.ai",
+      "kind": "post",
+      "date_utc": "2026-12-08T17:39:20Z",
+      "source": "Vast.ai",
+      "headline": "Vast.ai adds Quick Start for launching models on GPUs in a few clicks",
+      "summary": "Vast.ai introduced Quick Start, which offers tested templates with the hardware already chosen. The company says users can pick a model and a GPU and go from zero to a running model in a few clicks."
+    },
     {
       "url": "https://x.com/layerlens_ai/status/2130331611615138258",
       "company": "LayerLens",
