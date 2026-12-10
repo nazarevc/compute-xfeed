@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-09T08:19:26Z",
+ "updated": "2026-12-10T08:17:18Z",
  "items": [
+  {
+   "url": "https://x.com/theworldlabs/status/2130362451237748764",
+   "author": "World Labs",
+   "handle": "theworldlabs",
+   "posted_utc": "2026-12-08T18:02:43Z",
+   "kind": "bookmark",
+   "summary": "World Labs published a full technical report on Atlas, its model for reconstructing and generating 3D worlds. It says it will open-source the model weights in early 2027."
+  },
   {
    "url": "https://x.com/jrdothoughts/status/2130368765917286880",
    "author": "Jesus Rodriguez",
@@ -792,14 +800,6 @@
    "posted_utc": "2026-11-19T13:59:38Z",
    "kind": "like",
    "summary": "Jesus Rodriguez argues agentic swarms are becoming an architecture pattern, not just a research stunt. He says swarms loop on evidence, unlike a fixed workflow."
-  },
-  {
-   "url": "https://x.com/BSchech/status/2123136538708160552",
-   "author": "Brian Schechter",
-   "handle": "BSchech",
-   "posted_utc": "2026-11-18T19:29:31Z",
-   "kind": "bookmark",
-   "summary": "Brian Schechter shares his X article titled \"Primary's Call for Compute Startups.\""
   }
  ]
 }
