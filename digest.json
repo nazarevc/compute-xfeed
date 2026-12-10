@@ -1,6 +1,158 @@
 {
-  "updated": "2026-12-09T08:40:10Z",
+  "updated": "2026-12-10T08:38:40Z",
   "digests": [
+    {
+      "date": "2026-12-10",
+      "intro": "Compute keeps looking like a financial market, while Bitcoin sentiment cools and AI privacy questions grow.",
+      "sections": [
+        {
+          "theme": "Compute as a financial asset",
+          "items": [
+            {
+              "url": "https://x.com/evanjconrad/status/2127041892030492726",
+              "author": "evan conrad",
+              "handle": "evanjconrad",
+              "kind": "like",
+              "posted_utc": "2026-11-29T14:08:00Z",
+              "summary": "evan conrad argues that model capabilities are growing superexponentially and that compute is bottlenecked on credit. He concludes that buying GPUs and selling them short term will earn venture returns.",
+              "why": "His credit bottleneck claim frames GPU ownership as a financing play."
+            },
+            {
+              "url": "https://x.com/socialmattr/status/2126789283310919887",
+              "author": "Matt Renner",
+              "handle": "socialmattr",
+              "kind": "bookmark",
+              "posted_utc": "2026-11-28T21:24:13Z",
+              "summary": "Matt Renner says Acasia is considering funding a 48-node Dallas B300 cluster with a 2 million dollar seed. He sketches chip purchases and a neo-cloud sale, and says this is not a solicitation.",
+              "why": "It shows how small GPU cluster deals get sketched in public today."
+            },
+            {
+              "url": "https://x.com/peternoszek/status/2125877854181392619",
+              "author": "peter",
+              "handle": "peternoszek",
+              "kind": "bookmark",
+              "posted_utc": "2026-11-26T09:02:31Z",
+              "summary": "peter writes that compute is not fungible. He quotes Carmen Li on why US access limits could change near-term supply and later Asian deployment.",
+              "why": "The non-fungibility argument bears on how compute contracts and indices get designed."
+            },
+            {
+              "url": "https://x.com/sytaylor/status/2124792060074967254",
+              "author": "Simon Taylor",
+              "handle": "sytaylor",
+              "kind": "like",
+              "posted_utc": "2026-11-23T09:07:58Z",
+              "summary": "Simon Taylor says Maya is criminally under-followed. He quotes her article Compute Latency as a Credit Instrument.",
+              "why": "It points to a credit-markets lens on compute latency."
+            },
+            {
+              "url": "https://x.com/zjasper/status/2128948715868365162",
+              "author": "Jasper",
+              "handle": "zjasper",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-04T20:25:02Z",
+              "summary": "Jasper promotes a piece by engineer Bikram Nehra. It explains what renters still share on a single H100 across four setups.",
+              "why": "Real H100 sharing setups help judge rental economics."
+            }
+          ]
+        },
+        {
+          "theme": "Bitcoin sentiment turns cautious",
+          "items": [
+            {
+              "url": "https://x.com/VinnyLingham/status/2129204441387520104",
+              "author": "Vinny Lingham",
+              "handle": "VinnyLingham",
+              "kind": "like",
+              "posted_utc": "2026-12-05T13:21:12Z",
+              "summary": "Vinny Lingham replies that one big blow up could retest $20k for Bitcoin. He responds to a post on Bitcoin falling below prior cycle highs.",
+              "why": "A well-known crypto voice names a specific downside level."
+            },
+            {
+              "url": "https://x.com/Axel_bitblaze69/status/2129128731835093155",
+              "author": "Axel Bitblaze 🪓",
+              "handle": "Axel_bitblaze69",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-05T08:20:21Z",
+              "summary": "Axel Bitblaze lays out a Bitcoin risk reward case. He cites 18% risk against 3:1 upside to the 200-week average and says he is laddering in.",
+              "why": "It gives a concrete risk and reward framing traders are using now."
+            },
+            {
+              "url": "https://x.com/seedphrase/status/2129126313248034892",
+              "author": "seedphrase",
+              "handle": "seedphrase",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-05T08:10:44Z",
+              "summary": "seedphrase argues that Bitcoin's principles are falling apart as people discuss freezing Satoshi's coins. He says he sold his last BTC this year and favors other protocols.",
+              "why": "It shows how frozen-coin talk shakes trust in Bitcoin's principles."
+            }
+          ]
+        },
+        {
+          "theme": "AI, privacy and security",
+          "items": [
+            {
+              "url": "https://x.com/daveg/status/2127180442885566845",
+              "author": "David Galbraith",
+              "handle": "daveg",
+              "kind": "bookmark",
+              "posted_utc": "2026-11-29T23:18:33Z",
+              "summary": "David Galbraith calls it a very good point that LLMs are unlikely to break RSA. The quoted post says a practical break still needs an algorithm that works at practical cost.",
+              "why": "It speaks to whether AI threatens the cryptography crypto relies on."
+            },
+            {
+              "url": "https://x.com/_orcaman/status/2124035831329341739",
+              "author": "Or Hiltch",
+              "handle": "_orcaman",
+              "kind": "bookmark",
+              "posted_utc": "2026-11-21T07:02:59Z",
+              "summary": "Or Hiltch calls the OpenRouter situation a crazy incident. Quoted details say MiniMax outputs were accessed, and secret links were opened 40 to 130 hours later.",
+              "why": "The incident flags data exposure risk for AI routing services."
+            },
+            {
+              "url": "https://x.com/burkov/status/2123989981538435312",
+              "author": "BURKOV",
+              "handle": "burkov",
+              "kind": "like",
+              "posted_utc": "2026-11-21T04:00:48Z",
+              "summary": "BURKOV claims almost everything sent to OpenRouter is read unless proven otherwise. He estimates a 97.7% chance that a basement-hosted open-weight prompt is saved and analyzed.",
+              "why": "It raises prompt privacy as a product gap for inference providers."
+            }
+          ]
+        },
+        {
+          "theme": "AI models and tools to watch",
+          "items": [
+            {
+              "url": "https://x.com/AndrewCurran_/status/2130100890073956827",
+              "author": "Andrew Curran",
+              "handle": "AndrewCurran_",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-08T00:43:22Z",
+              "summary": "Andrew Curran says an anonymous researcher claims to have solved essentially all the major open problems in number theory. He says Claude may have helped find a novel approach.",
+              "why": "If true, it signals fast progress in AI-assisted math."
+            },
+            {
+              "url": "https://x.com/theworldlabs/status/2130362451237748764",
+              "author": "World Labs",
+              "handle": "theworldlabs",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-08T18:02:43Z",
+              "summary": "World Labs published a full technical report on Atlas, its model for reconstructing and generating 3D worlds. It says it will open-source the model weights in early 2027.",
+              "why": "A planned open-weight release could shape the 3D world model space."
+            },
+            {
+              "url": "https://x.com/atomic_chat_hq/status/2125673484076593218",
+              "author": "atomic.chat",
+              "handle": "atomic_chat_hq",
+              "kind": "bookmark",
+              "posted_utc": "2026-11-25T19:30:26Z",
+              "summary": "atomic.chat says Inkling 2 Mini 26B runs locally on an iPhone 16 Pro. The company says it quantized the model to 1 bit at 6.88 GB with 81.1% accuracy.",
+              "why": "It points to larger models moving onto phones, which affects edge compute demand."
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "intro": "Compute is turning into a financial market, while AI shapes how small teams and crypto security evolve.",
