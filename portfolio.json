@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-09T16:10:18Z",
+  "updated": "2026-12-10T09:06:35Z",
   "items": [
+    {
+      "url": "https://x.com/PrimeIntellect/status/2130772192581587265",
+      "company": "Prime Intellect",
+      "kind": "post",
+      "date_utc": "2026-12-09T21:10:53Z",
+      "source": "Prime Intellect",
+      "headline": "Prime Intellect introduces recipes for Model Factory",
+      "summary": "Prime Intellect introduced recipes for Model Factory, which it says let users launch more than 20 training runs in one click on its infrastructure, on demand or on dedicated clusters. Each recipe is a tested training setup for an open model, covering GPU type, node count, parallelism, context length and inference layout."
+    },
     {
       "url": "https://x.com/layerlens_ai/status/2130510814537039924",
       "company": "LayerLens",
