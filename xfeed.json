@@ -1,6 +1,69 @@
 {
-  "updated": "2026-12-09T07:28:56Z",
+  "updated": "2026-12-10T07:15:00Z",
   "posts": [
+    {
+      "url": "https://x.com/Kalshi/status/2130916673708568631",
+      "author": "Kalshi",
+      "handle": "Kalshi",
+      "posted_utc": "2026-12-10T06:45:00Z",
+      "section": "financing",
+      "summary": "Kalshi reports that Nvidia backed Nscale pauses construction of Anthropic's 45 billion dollar data center due to financing delays.",
+      "views": 11319
+    },
+    {
+      "url": "https://x.com/Temperatur2com/status/2130912915137896855",
+      "author": "Temperature2.com",
+      "handle": "Temperatur2com",
+      "posted_utc": "2026-12-10T06:30:04Z",
+      "section": "prices",
+      "summary": "Temperature2.com reports Ornn Compute Price Index settled December 9 shows B200 at 8.62 dollars per hour down 12.9 percent in 30 days, H200 at 6.54 down 8.8 percent and H100 SXM at 2.90 down 12.1 percent.",
+      "views": 3
+    },
+    {
+      "url": "https://x.com/42space/status/2130897819779367170",
+      "author": "42",
+      "handle": "42space",
+      "posted_utc": "2026-12-10T05:30:05Z",
+      "section": "markets",
+      "summary": "42 states it has compute markets on where Nvidia H100, B200 and B300 hourly rental prices land for December 21 to 31, settled on Ornn's daily index.",
+      "views": 819
+    },
+    {
+      "url": "https://x.com/OrnnExchange/status/2130767366204346828",
+      "author": "Ornn",
+      "handle": "OrnnExchange",
+      "posted_utc": "2026-12-09T20:51:42Z",
+      "section": "markets",
+      "summary": "Ornn states its first Buttonwood event in New York City brought 50 leaders to discuss how compute is priced, traded and financed, with speakers from ICE, General Catalyst, Crusoe and WSJ.",
+      "views": 2137
+    },
+    {
+      "url": "https://x.com/silicondata/status/2130758558631206919",
+      "author": "Silicon Data",
+      "handle": "silicondata",
+      "posted_utc": "2026-12-09T20:16:42Z",
+      "section": "prices",
+      "summary": "Silicon Data points to a blog on implications of OpenAI revenue slowdown versus Anthropic strength for aggregate demand and the price of compute.",
+      "views": 4581
+    },
+    {
+      "url": "https://x.com/OrnnExchange/status/2130665770908631307",
+      "author": "Ornn",
+      "handle": "OrnnExchange",
+      "posted_utc": "2026-12-09T14:08:00Z",
+      "section": "markets",
+      "summary": "Ornn states that users who reserved more GPU capacity than they use can relist unused hours on Ornn to earn revenue, with the platform handling the VM and job routing.",
+      "views": 1840
+    },
+    {
+      "url": "https://x.com/jon_langlois4/status/2130665511528866048",
+      "author": "i Got Options",
+      "handle": "jon_langlois4",
+      "posted_utc": "2026-12-09T14:06:58Z",
+      "section": "prices",
+      "summary": "i Got Options reports Ornn index for December 8 settle shows H100 at 2.98 dollars per hour down 11.6 percent versus one month ago, H200 at 6.14 down 10 percent and B200 at 8.69 down 12.6 percent.",
+      "views": 40
+    },
     {
       "url": "https://x.com/flopx_xyz/status/2130558808070000661",
       "author": "Flopx",
