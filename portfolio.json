@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-10T09:06:35Z",
+  "updated": "2026-12-11T09:01:58Z",
   "items": [
+    {
+      "url": "https://x.com/layerlens_ai/status/2131154526715457544",
+      "company": "LayerLens",
+      "kind": "post",
+      "date_utc": "2026-12-10T22:30:08Z",
+      "source": "LayerLens",
+      "headline": "LayerLens releases 4 free tools for testing AI agents on Claude Explore",
+      "summary": "LayerLens says it put 4 free tools on Claude Explore: a case file, a field guide to 5 agent failure modes, a trap builder and a 10 question readiness check. It says each is built from real agent runs in a LayerLens Environment, including one agent tested across 8 models."
+    },
+    {
+      "url": "https://x.com/layerlens_ai/status/2131126821412323624",
+      "company": "LayerLens",
+      "kind": "post",
+      "date_utc": "2026-12-10T20:40:03Z",
+      "source": "LayerLens",
+      "headline": "LayerLens tests AI agent refund approvals on a Zendesk support desk",
+      "summary": "LayerLens says agents made 76 refund attempts across 228 conversations on a simulated Zendesk desk, and 67 paid out. It reports 66 of those paid after the customer only typed that a photo was attached, though none sent money to a second card."
+    },
     {
       "url": "https://x.com/PrimeIntellect/status/2130772192581587265",
       "company": "Prime Intellect",
