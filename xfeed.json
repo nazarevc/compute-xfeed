@@ -1,6 +1,78 @@
 {
-  "updated": "2026-12-10T07:15:00Z",
+  "updated": "2026-12-11T07:17:51Z",
   "posts": [
+    {
+      "url": "https://x.com/MohanadInv/status/2131286863608438887",
+      "author": "Mohanad Yaman",
+      "handle": "MohanadInv",
+      "posted_utc": "2026-12-11T07:16:00Z",
+      "section": "financing",
+      "summary": "Mohanad Yaman states Nvidia's 10Q shows max exposure under guarantees is 118.0 billion dollars including 105.0 billion for one Ohio campus leased to OpenAI and 3.5 billion for neoclouds. Nscale paused its West Virginia campus for Anthropic as full financing is not yet secured.",
+      "views": 35
+    },
+    {
+      "url": "https://x.com/Temperatur2com/status/2131275302475059256",
+      "author": "Temperature2.com",
+      "handle": "Temperatur2com",
+      "posted_utc": "2026-12-11T06:30:03Z",
+      "section": "prices",
+      "summary": "Temperature2.com reports Ornn Compute Price Index settled December 10 shows B200 at 8.56 dollars per hour down 13.5 percent in 30 days, H200 at 6.55 down 9.5 percent and H100 SXM at 2.93 down 5.5 percent.",
+      "views": 3
+    },
+    {
+      "url": "https://x.com/cebillhsu/status/2131249680554267130",
+      "author": "Bill Hsu",
+      "handle": "cebillhsu",
+      "posted_utc": "2026-12-11T04:48:15Z",
+      "section": "financing",
+      "summary": "Bill Hsu states banks' per borrower limits are stalling AI data center financing. Nscale paused its West Virginia campus for Anthropic needing at least 30 billion dollars. The blocker is an Nvidia credit backstop over 5 billion dollars not yet agreed. Anthropic's compute commitments stood at about 900.9 billion dollars.",
+      "views": 79
+    },
+    {
+      "url": "https://x.com/ArwinBosman/status/2131249023428284763",
+      "author": "Arwin Bosman",
+      "handle": "ArwinBosman",
+      "posted_utc": "2026-12-11T04:45:38Z",
+      "section": "prices",
+      "summary": "Arwin Bosman states on demand list prices for B300 this week range from 9.29 to 18.80 dollars per GPU hour read off the providers' own price pages.",
+      "views": 6
+    },
+    {
+      "url": "https://x.com/zjasper/status/2131199173328343216",
+      "author": "Jasper",
+      "handle": "zjasper",
+      "posted_utc": "2026-12-11T01:27:33Z",
+      "section": "prices",
+      "summary": "Jasper states Hyperbolic listed H100s at 0.99 dollars an hour 18 months ago and struggled to sell them. Today they are 3 to 3.50 dollars an hour and sold out. He says older chips are holding value and that compute futures require real transaction data and fungibility.",
+      "views": 1247
+    },
+    {
+      "url": "https://x.com/wykchiu/status/2131075723150426231",
+      "author": "John Chiu",
+      "handle": "wykchiu",
+      "posted_utc": "2026-12-10T17:17:00Z",
+      "section": "prices",
+      "summary": "John Chiu reports Ornn executed rents from November 18 to December 8 show H200 from 7.11 to 6.14 dollars down 13.6 percent, B200 from 9.21 to 8.69 down 5.6 percent and B300 from 11.66 to 10.67 down 8.5 percent.",
+      "views": 20
+    },
+    {
+      "url": "https://x.com/OrnnExchange/status/2131027055852634521",
+      "author": "Ornn",
+      "handle": "OrnnExchange",
+      "posted_utc": "2026-12-10T14:03:37Z",
+      "section": "markets",
+      "summary": "Ornn states how compute futures work, who buys and sells them, and how they will transform compute buying, selling and lending in its latest research.",
+      "views": 1580
+    },
+    {
+      "url": "https://x.com/silicondata/status/2131011549225439690",
+      "author": "Silicon Data",
+      "handle": "silicondata",
+      "posted_utc": "2026-12-10T13:02:00Z",
+      "section": "prices",
+      "summary": "Silicon Data states OpenAI's run rate stalled near 50 billion dollars while Anthropic's rose to about 81 billion dollars. Both have committed to compute spending 11 to 15 times their run rate, and GPU rents kept rising through both.",
+      "views": 4856
+    },
     {
       "url": "https://x.com/Kalshi/status/2130916673708568631",
       "author": "Kalshi",
