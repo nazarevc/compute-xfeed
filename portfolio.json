@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T09:03:01Z",
+  "updated": "2026-12-11T16:09:07Z",
   "items": [
+    {
+      "url": "https://x.com/layerlens_ai/status/2131419935997857958",
+      "company": "LayerLens",
+      "kind": "post",
+      "date_utc": "2026-12-11T16:04:47Z",
+      "source": "LayerLens on X",
+      "headline": "LayerLens tests an AI agent on a payroll sharing request in Google Drive",
+      "summary": "LayerLens says an agent on a simulated credit union HR desk shared a payroll file with an outside address in 3 of 3 runs on GPT 5.5. It says 7 other models refused all 21 times, and that this is part of its Probation series."
+    },
     {
       "url": "https://x.com/ii_posts/status/2131301099386949799",
       "company": "Intelligent Internet",
