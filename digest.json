@@ -1,6 +1,158 @@
 {
-  "updated": "2026-12-10T08:38:40Z",
+  "updated": "2026-12-11T08:30:57Z",
   "digests": [
+    {
+      "date": "2026-12-11",
+      "intro": "Compute financing and open-weight AI policy lead today, with privacy and crypto sentiment close behind.",
+      "sections": [
+        {
+          "theme": "Compute as a financial asset",
+          "items": [
+            {
+              "url": "https://x.com/evanjconrad/status/2131232488014094810",
+              "author": "evan conrad",
+              "handle": "evanjconrad",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-11T03:39:56Z",
+              "summary": "Evan Conrad says that with cost of capital included, a B300 hour effectively costs about $33. He assumes a 5x valuation raise next year and a 50% prepayment.",
+              "why": "It shows how financing costs change the real price of GPU time."
+            },
+            {
+              "url": "https://x.com/liquidcompute/status/2131043363675951526",
+              "author": "Liquid Compute",
+              "handle": "liquidcompute",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-10T15:08:25Z",
+              "summary": "Liquid Compute launches Compute Capital Group with K8 Capital and Unity Investments to finance GPU clusters. It says the group offers lenders deal flow, pricing data and monitoring.",
+              "why": "A new financing group targets GPU clusters, a market that fits our compute thesis."
+            },
+            {
+              "url": "https://x.com/jrdothoughts/status/2125634905300414802",
+              "author": "Jesus Rodriguez",
+              "handle": "jrdothoughts",
+              "kind": "like",
+              "posted_utc": "2026-11-25T16:57:08Z",
+              "summary": "Jesus Rodriguez shares his X article titled \"The Four Clocks of Compute Credit.\"",
+              "why": "The article frames credit risk in compute, a growing area for lenders and investors."
+            },
+            {
+              "url": "https://x.com/ComputeDesk/status/2127513591515640148",
+              "author": "Compute Desk",
+              "handle": "ComputeDesk",
+              "kind": "bookmark",
+              "posted_utc": "2026-11-30T21:22:22Z",
+              "summary": "Compute Desk thanks Internet Child for an analysis of compute indices that goes beyond headlines. It calls the work true diligence.",
+              "why": "It points to serious work on compute price indices, which a financial market needs."
+            }
+          ]
+        },
+        {
+          "theme": "Open weights and AI policy",
+          "items": [
+            {
+              "url": "https://x.com/ilblackdragon/status/2131097905884967215",
+              "author": "Illia (root.near) (🇺🇦, ⋈)",
+              "handle": "ilblackdragon",
+              "kind": "like",
+              "posted_utc": "2026-12-10T18:45:09Z",
+              "summary": "Illia argues a proposed U.S. bill requiring KYC for open weights model usage threatens privacy. He says it would mainly consolidate power for the big labs.",
+              "why": "A KYC rule for open models would change who can build and who can invest."
+            },
+            {
+              "url": "https://x.com/franzbruckhoff/status/2130839147124519241",
+              "author": "Franz Bruckhoff",
+              "handle": "franzbruckhoff",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-10T01:36:56Z",
+              "summary": "Franz Bruckhoff claims rumors say the government and frontier AI labs plan to restrict open-weight models. He says KYC rules would come first and urges people to download models now.",
+              "why": "This is a rumor, but it shows the policy risk facing open-weight startups."
+            },
+            {
+              "url": "https://x.com/LRudL_/status/2131099432057987367",
+              "author": "Rudolf Laine",
+              "handle": "LRudL_",
+              "kind": "like",
+              "posted_utc": "2026-12-10T18:51:13Z",
+              "summary": "Rudolf Laine argues open weights spread AI power more widely and help reduce existential risk. He says labs' internal progress should be restricted, not open weights.",
+              "why": "It offers a counterpoint on where regulators might draw the line between labs and open models."
+            }
+          ]
+        },
+        {
+          "theme": "Private and decentralized AI",
+          "items": [
+            {
+              "url": "https://x.com/openface_ai/status/2131105029839003772",
+              "author": "OpenFace",
+              "handle": "openface_ai",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-10T19:13:27Z",
+              "summary": "OpenFace announces a permanent, censorship-resistant archive for open-source AI models and datasets.",
+              "why": "A permanent archive could reduce the risk of open models disappearing."
+            },
+            {
+              "url": "https://x.com/bitts_io/status/2126748002945847570",
+              "author": "Bitts",
+              "handle": "bitts_io",
+              "kind": "bookmark",
+              "posted_utc": "2026-11-28T18:40:11Z",
+              "summary": "Bitts introduces a permissionless team of AI agents on Bittensor. Each agent has its own computer, and the company says bitts.io is live.",
+              "why": "It is an early example of AI agents running on a crypto network."
+            },
+            {
+              "url": "https://x.com/Scobleizer/status/2127451799057535122",
+              "author": "Robert Scoble",
+              "handle": "Scobleizer",
+              "kind": "like",
+              "posted_utc": "2026-11-30T17:16:49Z",
+              "summary": "Robert Scoble says AgentCloak replaces a customer's real name with a fake one before the AI model sees it. It restores the name afterward.",
+              "why": "Privacy tools that hide names from models address a real enterprise concern."
+            },
+            {
+              "url": "https://x.com/0xkydo/status/2125849897694114005",
+              "author": "Kydo",
+              "handle": "0xkydo",
+              "kind": "like",
+              "posted_utc": "2026-11-26T07:11:26Z",
+              "summary": "Kydo argues criticism of Venice is overblown because the company discloses that many models are not end-to-end encrypted. He still asks how much usage is truly encrypted, given the privacy branding.",
+              "why": "It highlights how much privacy branding in AI depends on actual encryption."
+            }
+          ]
+        },
+        {
+          "theme": "Crypto sentiment and builders",
+          "items": [
+            {
+              "url": "https://x.com/koolkrypto223/status/2129072357935370596",
+              "author": "KoolKrypto",
+              "handle": "koolkrypto223",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-05T04:36:21Z",
+              "summary": "KoolKrypto argues Bitcoin is now an asymmetric trade to the downside. He says rumors and open questions hurt its store of value case.",
+              "why": "It captures a bearish view of Bitcoin that sentiment watchers may want to track."
+            },
+            {
+              "url": "https://x.com/Lomashuk/status/2129988443912749476",
+              "author": "Konstantin Lomashuk cyber/acc",
+              "handle": "Lomashuk",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-07T17:16:32Z",
+              "summary": "Konstantin Lomashuk cyber/acc says now is the best time to build and shares The Monastery's application. The program offers $2M uncapped and aims to take teams from seed to Series A in 12 weeks.",
+              "why": "A new seed program signals active early stage competition for founders."
+            },
+            {
+              "url": "https://x.com/0xtna/status/2130067317610717624",
+              "author": "Xtina",
+              "handle": "0xtna",
+              "kind": "like",
+              "posted_utc": "2026-12-07T22:29:57Z",
+              "summary": "Xtina says her lean, talent dense team sees AI as game-changing and wonders how anyone avoids it. Her post references another post on small teams using AI for crypto.",
+              "why": "A founder says small AI-driven crypto teams are working, which matters for team sizing."
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "intro": "Compute keeps looking like a financial market, while Bitcoin sentiment cools and AI privacy questions grow.",
