@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T09:01:58Z",
+  "updated": "2026-12-11T09:03:01Z",
   "items": [
+    {
+      "url": "https://x.com/ii_posts/status/2131301099386949799",
+      "company": "Intelligent Internet",
+      "kind": "post",
+      "date_utc": "2026-12-11T08:12:34Z",
+      "source": "Intelligent Internet",
+      "headline": "Intelligent Internet shares Emad Mostaque's The First Principle release",
+      "summary": "Intelligent Internet shared Emad Mostaque's release of The First Principle, available at tfp.ii.inc with a companion paper, Intelligent Epistemology, and a note on its Lean verification. Emad says the work starts from a single statement, that consistent inference is possible, and claims the results are checked in Lean."
+    },
     {
       "url": "https://x.com/layerlens_ai/status/2131154526715457544",
       "company": "LayerLens",
