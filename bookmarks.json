@@ -1,13 +1,53 @@
 {
- "updated": "2026-12-10T08:17:18Z",
+ "updated": "2026-12-11T08:11:54Z",
  "items": [
   {
-   "url": "https://x.com/theworldlabs/status/2130362451237748764",
-   "author": "World Labs",
-   "handle": "theworldlabs",
-   "posted_utc": "2026-12-08T18:02:43Z",
+   "url": "https://x.com/evanjconrad/status/2131232488014094810",
+   "author": "evan conrad",
+   "handle": "evanjconrad",
+   "posted_utc": "2026-12-11T03:39:56Z",
    "kind": "bookmark",
-   "summary": "World Labs published a full technical report on Atlas, its model for reconstructing and generating 3D worlds. It says it will open-source the model weights in early 2027."
+   "summary": "Evan Conrad says that with cost of capital included, a B300 hour effectively costs about $33. He assumes a 5x valuation raise next year and a 50% prepayment."
+  },
+  {
+   "url": "https://x.com/openface_ai/status/2131105029839003772",
+   "author": "OpenFace",
+   "handle": "openface_ai",
+   "posted_utc": "2026-12-10T19:13:27Z",
+   "kind": "bookmark",
+   "summary": "OpenFace announces a permanent, censorship-resistant archive for open-source AI models and datasets."
+  },
+  {
+   "url": "https://x.com/LRudL_/status/2131099432057987367",
+   "author": "Rudolf Laine",
+   "handle": "LRudL_",
+   "posted_utc": "2026-12-10T18:51:13Z",
+   "kind": "like",
+   "summary": "Rudolf Laine argues open weights spread AI power more widely and help reduce existential risk. He says labs' internal progress should be restricted, not open weights."
+  },
+  {
+   "url": "https://x.com/ilblackdragon/status/2131097905884967215",
+   "author": "Illia (root.near) (🇺🇦, ⋈)",
+   "handle": "ilblackdragon",
+   "posted_utc": "2026-12-10T18:45:09Z",
+   "kind": "like",
+   "summary": "Illia argues a proposed U.S. bill requiring KYC for open weights model usage threatens privacy. He says it would mainly consolidate power for the big labs."
+  },
+  {
+   "url": "https://x.com/liquidcompute/status/2131043363675951526",
+   "author": "Liquid Compute",
+   "handle": "liquidcompute",
+   "posted_utc": "2026-12-10T15:08:25Z",
+   "kind": "bookmark",
+   "summary": "Liquid Compute launches Compute Capital Group with K8 Capital and Unity Investments to finance GPU clusters. It says the group offers lenders deal flow, pricing data and monitoring."
+  },
+  {
+   "url": "https://x.com/franzbruckhoff/status/2130839147124519241",
+   "author": "Franz Bruckhoff",
+   "handle": "franzbruckhoff",
+   "posted_utc": "2026-12-10T01:36:56Z",
+   "kind": "bookmark",
+   "summary": "Franz Bruckhoff claims rumors say the government and frontier AI labs plan to restrict open-weight models. He says KYC rules would come first and urges people to download models now."
   },
   {
    "url": "https://x.com/jrdothoughts/status/2130368765917286880",
@@ -16,6 +56,14 @@
    "posted_utc": "2026-12-08T18:27:48Z",
    "kind": "bookmark",
    "summary": "Jesus Rodriguez describes a financial system forming around AI infrastructure. He lists compute contracts, price benchmarks, CME, ICE and Nodal derivatives, clearing, lenders and insurers."
+  },
+  {
+   "url": "https://x.com/theworldlabs/status/2130362451237748764",
+   "author": "World Labs",
+   "handle": "theworldlabs",
+   "posted_utc": "2026-12-08T18:02:43Z",
+   "kind": "bookmark",
+   "summary": "World Labs published a full technical report on Atlas, its model for reconstructing and generating 3D worlds. It says it will open-source the model weights in early 2027."
   },
   {
    "url": "https://x.com/OrnnExchange/status/2130350534909378668",
@@ -752,54 +800,6 @@
    "posted_utc": "2026-11-20T20:39:15Z",
    "kind": "like",
    "summary": "Jesus Rodriguez says AI might have just cracked the Riemann Hypothesis, a problem open for 167 years. He adds that the market responded by asking about Q3 capex guidance."
-  },
-  {
-   "url": "https://x.com/yrechtman/status/2123804104996577773",
-   "author": "yoni rechtman",
-   "handle": "yrechtman",
-   "posted_utc": "2026-11-20T15:42:11Z",
-   "kind": "like",
-   "summary": "yoni rechtman riffs that he was born too early for the stars and too late for the seas. He says he arrived just in time to sell egocentric video data to the labs."
-  },
-  {
-   "url": "https://x.com/tycenjm/status/2123522915786535182",
-   "author": "tyce",
-   "handle": "tycenjm",
-   "posted_utc": "2026-11-19T21:04:50Z",
-   "kind": "like",
-   "summary": "tyce posts a video after his wife asks what SlopCore is."
-  },
-  {
-   "url": "https://x.com/thesimaximalist/status/2123503328000897387",
-   "author": "The SI Maximalist 🎬💙",
-   "handle": "thesimaximalist",
-   "posted_utc": "2026-11-19T19:47:00Z",
-   "kind": "bookmark",
-   "summary": "The SI Maximalist highlights a music video that puts 131 AI agents to work on a piano melody. He calls tetsuoai's Attention Is All You Need an absolute slop core banger."
-  },
-  {
-   "url": "https://x.com/lambdacalcc/status/2123476146427724227",
-   "author": "jackie",
-   "handle": "lambdacalcc",
-   "posted_utc": "2026-11-19T17:59:00Z",
-   "kind": "bookmark",
-   "summary": "jackie shares a video she labels the labs' alignment strategy. She quotes @paulfchristiano's view that no single alignment approach is over 50% likely to work as intended."
-  },
-  {
-   "url": "https://x.com/a16z/status/2123452728722833673",
-   "author": "a16z",
-   "handle": "a16z",
-   "posted_utc": "2026-11-19T16:25:57Z",
-   "kind": "bookmark",
-   "summary": "a16z says Nick Bostrom argues that delaying superintelligence has its own risks, including postponed medical breakthroughs. The post promotes his conversation with Eddy Lazzarin and Elena Burger."
-  },
-  {
-   "url": "https://x.com/jrdothoughts/status/2123415907024208149",
-   "author": "Jesus Rodriguez",
-   "handle": "jrdothoughts",
-   "posted_utc": "2026-11-19T13:59:38Z",
-   "kind": "like",
-   "summary": "Jesus Rodriguez argues agentic swarms are becoming an architecture pattern, not just a research stunt. He says swarms loop on evidence, unlike a fixed workflow."
   }
  ]
 }
