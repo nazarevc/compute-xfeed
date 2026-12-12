@@ -1,6 +1,190 @@
 {
-  "updated": "2026-12-11T08:30:57Z",
+  "updated": "2026-12-12T08:33:45Z",
   "digests": [
+    {
+      "date": "2026-12-12",
+      "intro": "Compute markets and open AI lead today. Robotics, privacy and venture capital trends follow.",
+      "sections": [
+        {
+          "theme": "Compute markets and financing",
+          "items": [
+            {
+              "url": "https://x.com/wayne_nelmz/status/2131557117559791723",
+              "author": "wayne nelms",
+              "handle": "wayne_nelmz",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-12T01:09:53Z",
+              "summary": "Wayne Nelms quotes an Ornn post about relisting idle GPU capacity. He says many people assume this already existed and calls it a sign of a successful product.",
+              "why": "Resale of idle GPU capacity points to a more liquid compute market."
+            },
+            {
+              "url": "https://x.com/evanjconrad/status/2127267168341602456",
+              "author": "evan conrad",
+              "handle": "evanjconrad",
+              "kind": "bookmark",
+              "posted_utc": "2026-11-30T05:03:10Z",
+              "summary": "evan conrad writes \"Correct\" on a post arguing compute will never be standardized. The quoted post says finance wants to treat compute as homogeneous, like oil, but cannot.",
+              "why": "Compute that resists standardization limits how financial products can be built on it."
+            },
+            {
+              "url": "https://x.com/socialmattr/status/2127045030766678144",
+              "author": "Matt Renner",
+              "handle": "socialmattr",
+              "kind": "like",
+              "posted_utc": "2026-11-29T14:20:28Z",
+              "summary": "Matt Renner replies that evan conrad is correct on all points. That post argued that buying GPUs and selling them short term will earn venture returns.",
+              "why": "A reply backing the thesis that short-term GPU resale can earn venture-style returns."
+            }
+          ]
+        },
+        {
+          "theme": "Open AI and open models",
+          "items": [
+            {
+              "url": "https://x.com/GavinSBaker/status/2131411653769974205",
+              "author": "Gavin Baker",
+              "handle": "GavinSBaker",
+              "kind": "like",
+              "posted_utc": "2026-12-11T15:31:52Z",
+              "summary": "Gavin Baker argues open-source AI is profoundly American. He says he does not want two or three companies choosing which values AI models embed.",
+              "why": "A prominent investor frames open models as a values and market-structure question."
+            },
+            {
+              "url": "https://x.com/Sim_Pop/status/2131343618476511463",
+              "author": "SP 🔥",
+              "handle": "Sim_Pop",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-11T11:01:31Z",
+              "summary": "SP argues open AI is essential infrastructure for a free society. The thread draws on a report by cryptographer Nadim Kobeissi on frontier science concentrating in a few AI labs.",
+              "why": "Concentration of frontier research in a few labs shapes the case for open AI."
+            },
+            {
+              "url": "https://x.com/0xBurdete/status/2131476810462355523",
+              "author": "Burdete",
+              "handle": "0xBurdete",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-11T19:50:47Z",
+              "summary": "Burdete says Igor Babuschkin showed a fine-tuned open model beating Claude on one workflow, far cheaper. He claims it took one prompt and $46.",
+              "why": "If true, cheap fine-tuned open models could pressure the pricing of closed labs."
+            },
+            {
+              "url": "https://x.com/themethodshow/status/2131441084274475192",
+              "author": "The Method",
+              "handle": "themethodshow",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-11T17:28:49Z",
+              "summary": "The Method shares episode 4, an interview with Prime Intellect CEO Vincent Weisser. It covers open superintelligence, autonomous AI agents in science, and decentralizing intelligence.",
+              "why": "Prime Intellect works on decentralized AI, which overlaps with compute and crypto."
+            },
+            {
+              "url": "https://x.com/general_compute/status/2131437732064825700",
+              "author": "General Compute",
+              "handle": "general_compute",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-11T17:15:30Z",
+              "summary": "General Compute announces a cyber defense tool for red and blue teams. It pairs abliterated open-weights models with ultrafast inference and runs its harness locally in the terminal.",
+              "why": "Pairing open-weights models with fast inference shows demand for specialized inference."
+            }
+          ]
+        },
+        {
+          "theme": "Robotics and simulation",
+          "items": [
+            {
+              "url": "https://x.com/dimensionalos/status/2131212280121418034",
+              "author": "Dimensional",
+              "handle": "dimensionalos",
+              "kind": "like",
+              "posted_utc": "2026-12-11T02:19:38Z",
+              "summary": "Dimensional introduces its resident blobit_ai, which turns a deployment environment into a calibrated simulation. It runs robot policies thousands of times to find failures without breaking hardware.",
+              "why": "Simulation before deployment could cut the hardware cost of testing robot policies."
+            },
+            {
+              "url": "https://x.com/shumochu/status/2124616093226729751",
+              "author": "Shumo Chu",
+              "handle": "shumochu",
+              "kind": "bookmark",
+              "posted_utc": "2026-11-22T21:28:44Z",
+              "summary": "Shumo Chu says his team solves planning and visual reasoning first, then manipulation. He argues most roboticists are wrong and that bitter lessons win again.",
+              "why": "A founder's claim on sequencing robotics work, relevant to where robot startups compete."
+            },
+            {
+              "url": "https://x.com/shumochu/status/2126480306165440804",
+              "author": "Shumo Chu",
+              "handle": "shumochu",
+              "kind": "like",
+              "posted_utc": "2026-11-28T00:56:27Z",
+              "summary": "Shumo Chu says it is very true that hardware and setup issues, not the model, broke robot tests. He tells readers to stay tuned for new robots from General Intelligence Labs.",
+              "why": "Hardware and setup failures, not models, can decide whether robot pilots succeed."
+            }
+          ]
+        },
+        {
+          "theme": "Crypto, privacy and security",
+          "items": [
+            {
+              "url": "https://x.com/nondualrandy/status/2131048680916484416",
+              "author": "Randy",
+              "handle": "nondualrandy",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-10T15:29:33Z",
+              "summary": "Randy says a quoted post made him consider selling all his BTC. The quoted author describes a possible February fork that would move about 18 million BTC by 2027.",
+              "why": "A claimed Bitcoin fork risk is a tail scenario worth knowing, though it is one author's claim."
+            },
+            {
+              "url": "https://x.com/MattAhlborg/status/2126292162849706010",
+              "author": "Matt Ahlborg",
+              "handle": "MattAhlborg",
+              "kind": "bookmark",
+              "posted_utc": "2026-11-27T12:28:50Z",
+              "summary": "Matt Ahlborg argues VeniceAI has privacy problems and opens a 25-part thread. He says the latest controversy is not the first and questions how Erik Voorhees describes the product.",
+              "why": "Privacy claims in AI products are drawing scrutiny, which matters for crypto-aligned AI bets."
+            },
+            {
+              "url": "https://x.com/chhddavid/status/2125586011187015799",
+              "author": "David Ch",
+              "handle": "chhddavid",
+              "kind": "bookmark",
+              "posted_utc": "2026-11-25T13:42:51Z",
+              "summary": "David Ch calls a people-search API launch terrifying. The quoted post describes Treg's People API, priced at 7 cents per full profile search.",
+              "why": "A cheap people-search API shows how fast privacy risk is becoming a product category."
+            }
+          ]
+        },
+        {
+          "theme": "Venture, capital and AI leadership",
+          "items": [
+            {
+              "url": "https://x.com/daveg/status/2131374534586495108",
+              "author": "David Galbraith",
+              "handle": "daveg",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-11T13:04:22Z",
+              "summary": "David Galbraith argues China is now the best place for venture capital. He quotes a post saying Hong Kong's new bill removes taxes on capital gains and carried interest.",
+              "why": "A claimed Hong Kong tax change could shift where venture capital flows."
+            },
+            {
+              "url": "https://x.com/armenberjikly/status/2128261577275306035",
+              "author": "Armen Berjikly",
+              "handle": "armenberjikly",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-02T22:54:35Z",
+              "summary": "Armen Berjikly argues Instinct has deep substance, despite critics who want it to fail. He reports that its cost to serve is falling 10x every 3 months.",
+              "why": "A claimed 10x drop in serving cost every 3 months would reshape AI unit economics."
+            },
+            {
+              "url": "https://x.com/allTheYud/status/2127531067737555392",
+              "author": "Eliezer Yudkowsky",
+              "handle": "allTheYud",
+              "kind": "bookmark",
+              "posted_utc": "2026-11-30T22:31:48Z",
+              "summary": "Eliezer Yudkowsky argues AI executives cannot articulate a positive vision for a future with AGI. He says none were selected for original intellectual vision.",
+              "why": "A sharp critique of AI leadership that frames the debate investors face on risk."
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "intro": "Compute financing and open-weight AI policy lead today, with privacy and crypto sentiment close behind.",
