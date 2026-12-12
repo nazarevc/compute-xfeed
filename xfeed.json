@@ -1,1 +1,14 @@
-PLACEHOLDER_FOR_FULL_JSON
+{
+  "updated": "2026-12-12T07:16:13Z",
+  "posts": [
+    {
+      "url": "https://x.com/Temperatur2com/status/2131637695835218386",
+      "author": "Temperature2.com",
+      "handle": "Temperatur2com",
+      "posted_utc": "2026-12-12T06:30:05Z",
+      "section": "prices",
+      "summary": "Temperature2.com reports Ornn Compute Price Index settled December 11 shows B200 at 8.56 dollars per hour down 13.0 percent in 30 days, H200 at 5.97 down 23.0 percent and H100 SXM at 2.80 down 13.8 percent.",
+      "views": 3
+    }
+  ]
+}
