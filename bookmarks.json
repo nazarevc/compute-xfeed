@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-12T08:16:46Z",
+  "updated": "2026-12-13T08:12:00Z",
   "items": [
+    {
+      "url": "https://x.com/evanjconrad/status/2131882417258717232",
+      "author": "evan conrad",
+      "handle": "evanjconrad",
+      "posted_utc": "2026-12-12T22:42:31Z",
+      "kind": "bookmark",
+      "summary": "Evan Conrad describes a hypothetical AI company that prepays $33M for a 1024 GPU cluster. He argues the 900% cost of that capital destroys value, and short-term compute would serve it better."
+    },
+    {
+      "url": "https://x.com/martin_casado/status/2131828784680861939",
+      "author": "martin_casado",
+      "handle": "martin_casado",
+      "posted_utc": "2026-12-12T19:09:24Z",
+      "kind": "bookmark",
+      "summary": "Martin Casado says it is incredible that people now ask questions at this level of ambition. He says he is excited for what we will learn about the universe."
+    },
+    {
+      "url": "https://x.com/pu3he/status/2131728277207396758",
+      "author": "Jay",
+      "handle": "pu3he",
+      "posted_utc": "2026-12-12T12:30:01Z",
+      "kind": "bookmark",
+      "summary": "Jay recaps a clip of David Sacks on the All-In podcast. Sacks argues open models guard against power concentration, surveillance and censorship."
+    },
+    {
+      "url": "https://x.com/pu3he/status/2131573895048380457",
+      "author": "Jay",
+      "handle": "pu3he",
+      "posted_utc": "2026-12-12T02:16:33Z",
+      "kind": "bookmark",
+      "summary": "Jay says Microsoft AI chief Mustafa Suleyman answered Dario Amodei's 60 Minutes remarks on Bloomberg. He says Suleyman praised Nvidia and Meta leaders, then suggested Amodei show some humility."
+    },
     {
       "url": "https://x.com/wayne_nelmz/status/2131557117559791723",
       "author": "wayne nelms",
@@ -72,6 +104,14 @@
       "posted_utc": "2026-12-11T11:01:31Z",
       "kind": "bookmark",
       "summary": "SP argues open AI is essential infrastructure for a free society. The thread draws on a report by cryptographer Nadim Kobeissi on frontier science concentrating in a few AI labs."
+    },
+    {
+      "url": "https://x.com/SarahSenobari/status/2131334121045553188",
+      "author": "sarah",
+      "handle": "SarahSenobari",
+      "posted_utc": "2026-12-11T10:23:47Z",
+      "kind": "bookmark",
+      "summary": "Sarah says Black Forest Labs ended location-based pay. She says every salary in every office now follows San Francisco rates to keep talent density."
     },
     {
       "url": "https://x.com/evanjconrad/status/2131232488014094810",
@@ -760,46 +800,6 @@
       "posted_utc": "2026-11-25T16:57:08Z",
       "kind": "like",
       "summary": "Jesus Rodriguez shares his X article titled \"The Four Clocks of Compute Credit.\""
-    },
-    {
-      "url": "https://x.com/0xtna/status/2125634621333446744",
-      "author": "Xtina",
-      "handle": "0xtna",
-      "posted_utc": "2026-11-25T16:56:00Z",
-      "kind": "like",
-      "summary": "Xtina argues that founder-led marketing works only if the founder has a personality."
-    },
-    {
-      "url": "https://x.com/chhddavid/status/2125586011187015799",
-      "author": "David Ch",
-      "handle": "chhddavid",
-      "posted_utc": "2026-11-25T13:42:51Z",
-      "kind": "bookmark",
-      "summary": "David Ch calls a people-search API launch terrifying. The quoted post describes Treg's People API, priced at 7 cents per full profile search."
-    },
-    {
-      "url": "https://x.com/sytaylor/status/2124792060074967254",
-      "author": "Simon Taylor",
-      "handle": "sytaylor",
-      "posted_utc": "2026-11-23T09:07:58Z",
-      "kind": "like",
-      "summary": "Simon Taylor says Maya is criminally under-followed. He quotes her article Compute Latency as a Credit Instrument."
-    },
-    {
-      "url": "https://x.com/willdepue/status/2124786003231781281",
-      "author": "will depue",
-      "handle": "willdepue",
-      "posted_utc": "2026-11-23T08:43:54Z",
-      "kind": "bookmark",
-      "summary": "will depue recommends ryan greene's post on compression and intelligence. He says it covers everything you need to know on the topic."
-    },
-    {
-      "url": "https://x.com/shumochu/status/2124616093226729751",
-      "author": "Shumo Chu",
-      "handle": "shumochu",
-      "posted_utc": "2026-11-22T21:28:44Z",
-      "kind": "bookmark",
-      "summary": "Shumo Chu says his team solves planning and visual reasoning first, then manipulation. He argues most roboticists are wrong and that bitter lessons win again."
     }
   ]
 }
