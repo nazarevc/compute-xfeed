@@ -1,6 +1,172 @@
 {
-  "updated": "2026-12-12T08:33:45Z",
+  "updated": "2026-12-13T08:32:39Z",
   "digests": [
+    {
+      "date": "2026-12-13",
+      "intro": "Today's saves cover the cost of compute, open models, AI-driven company changes, and investor reading lists.",
+      "sections": [
+        {
+          "theme": "Compute economics",
+          "items": [
+            {
+              "url": "https://x.com/evanjconrad/status/2131882417258717232",
+              "author": "evan conrad",
+              "handle": "evanjconrad",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-12T22:42:31Z",
+              "summary": "Evan Conrad describes a hypothetical AI company that prepays $33M for a 1024 GPU cluster. He argues the 900% cost of that capital destroys value, and short-term compute would serve it better.",
+              "why": "Conrad's argument ties capital cost directly to the case for short-term compute contracts."
+            },
+            {
+              "url": "https://x.com/gpupritham/status/2130473573798293830",
+              "author": "Pritham",
+              "handle": "gpupritham",
+              "kind": "like",
+              "posted_utc": "2026-12-09T01:24:16Z",
+              "summary": "Pritham says he wants to brainstorm compute markets with someone and invites people to reach out today or tomorrow.",
+              "why": "It signals active interest in compute market structure, a core area for our thesis."
+            },
+            {
+              "url": "https://x.com/ondrejnovakdev/status/2127099010259251208",
+              "author": "Ondřej Novák",
+              "handle": "ondrejnovakdev",
+              "kind": "like",
+              "posted_utc": "2026-11-29T17:54:58Z",
+              "summary": "Ondřej Novák asks about vast.ai in reply to an H100 price comparison. The original post listed self-paid rates on RunPod, Nebius, Shadeform, and Lambda.",
+              "why": "It shows buyers still compare GPU rental providers on price, including smaller marketplaces."
+            }
+          ]
+        },
+        {
+          "theme": "Open models and AI policy",
+          "items": [
+            {
+              "url": "https://x.com/pu3he/status/2131728277207396758",
+              "author": "Jay",
+              "handle": "pu3he",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-12T12:30:01Z",
+              "summary": "Jay recaps a clip of David Sacks on the All-In podcast. Sacks argues open models guard against power concentration, surveillance and censorship.",
+              "why": "It captures Sacks's case for open models, a view that shapes policy and startup bets."
+            },
+            {
+              "url": "https://x.com/pu3he/status/2131573895048380457",
+              "author": "Jay",
+              "handle": "pu3he",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-12T02:16:33Z",
+              "summary": "Jay says Microsoft AI chief Mustafa Suleyman answered Dario Amodei's 60 Minutes remarks on Bloomberg. He says Suleyman praised Nvidia and Meta leaders, then suggested Amodei show some humility.",
+              "why": "It shows tension among leading AI labs over how to talk about the technology's risks."
+            },
+            {
+              "url": "https://x.com/elonmusk/status/2130332001689292905",
+              "author": "Elon Musk",
+              "handle": "elonmusk",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-08T16:01:43Z",
+              "summary": "Elon Musk says he met Obama in 2015 to request a safety regulatory agency for AI. His post references a clip of Obama recalling that meeting.",
+              "why": "Musk's claim adds to the debate over whether AI needs a dedicated safety regulator."
+            }
+          ]
+        },
+        {
+          "theme": "AI changing companies and talent",
+          "items": [
+            {
+              "url": "https://x.com/stiankildal/status/2131467253354991843",
+              "author": "Stian Kildal",
+              "handle": "stiankildal",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-11T19:12:48Z",
+              "summary": "Stian Kildal says Jack Dorsey is right that work is moving from human-organized structure to a company \"brain\". He calls it a paradigm shift.",
+              "why": "It reflects a view that AI could change how companies organize work."
+            },
+            {
+              "url": "https://x.com/SarahSenobari/status/2131334121045553188",
+              "author": "sarah",
+              "handle": "SarahSenobari",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-11T10:23:47Z",
+              "summary": "Sarah says Black Forest Labs ended location-based pay. She says every salary in every office now follows San Francisco rates to keep talent density.",
+              "why": "Her claim points to talent competition pushing AI firms toward uniform pay."
+            },
+            {
+              "url": "https://x.com/sophiadew/status/2131441319415554081",
+              "author": "sophia dew",
+              "handle": "sophiadew",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-11T17:29:45Z",
+              "summary": "Sophia Dew says Vincent Weisser of Prime Intellect keeps coming up as a philosophical founder of this decade. She frames the debate as who superintelligence will be aligned to.",
+              "why": "It frames alignment as a question of whose values superintelligence follows, relevant to founder diligence."
+            }
+          ]
+        },
+        {
+          "theme": "Investor reading and ecosystem signals",
+          "items": [
+            {
+              "url": "https://x.com/onnbase/status/2129992473472893396",
+              "author": "Andrew McKinzie",
+              "handle": "onnbase",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-07T17:32:33Z",
+              "summary": "Andrew McKinzie shares a set of reflections called \"On My Radar\" about categories where he sees investment opportunity. He says the views are his own and are not investment advice.",
+              "why": "It offers another investor's map of categories worth watching, shared as his own view."
+            },
+            {
+              "url": "https://x.com/semil/status/2128988916682563803",
+              "author": "Semil",
+              "handle": "semil",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-04T23:04:47Z",
+              "summary": "Semil recommends a blog post by Brad Feld, written after recent news on AI models and cryptography. Semil says it contains some amazing lines.",
+              "why": "It points to a Brad Feld post linking recent AI model news to cryptography."
+            },
+            {
+              "url": "https://x.com/edotreccani/status/2126281106244682023",
+              "author": "Edo",
+              "handle": "edotreccani",
+              "kind": "bookmark",
+              "posted_utc": "2026-11-27T11:44:54Z",
+              "summary": "Edo shares his November Zurich update and invites sign-ups on his website. He lists local raises, including a Noeri team with 110 million dollars in the bank.",
+              "why": "Edo's update gives a snapshot of European fundraising activity in Zurich."
+            },
+            {
+              "url": "https://x.com/traviscannell/status/2128897932627689493",
+              "author": "Travis Cannell",
+              "handle": "traviscannell",
+              "kind": "like",
+              "posted_utc": "2026-12-04T17:03:14Z",
+              "summary": "Travis Cannell says his company ranked #80 on the Ramp Rate Top 100 list of fastest-growing software companies. He says its buyer share grew 138% in a year.",
+              "why": "It offers a data point on growth among software companies, as Cannell reports it."
+            }
+          ]
+        },
+        {
+          "theme": "Local AI tools",
+          "items": [
+            {
+              "url": "https://x.com/calebfahlgren/status/2125657606169526514",
+              "author": "Caleb",
+              "handle": "calebfahlgren",
+              "kind": "like",
+              "posted_utc": "2026-11-25T18:27:20Z",
+              "summary": "Caleb says Speridlabs' Idol model turns object images into 3D Gaussian splats. He released a Mac CLI that he says takes about 16 seconds on an M3 Max.",
+              "why": "It shows image-to-3D models running on a laptop, a sign of edge AI progress."
+            },
+            {
+              "url": "https://x.com/speridlabs/status/2125723233546834005",
+              "author": "Speridlabs",
+              "handle": "speridlabs",
+              "kind": "bookmark",
+              "posted_utc": "2026-11-25T22:48:07Z",
+              "summary": "Speridlabs says Idol now runs locally on a Mac and credits the Hugging Face team. Caleb had posted a CLI that turns photos into 3D Gaussian splats.",
+              "why": "It adds that the model now runs locally on a Mac, which lowers the cost to try it."
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "intro": "Compute markets and open AI lead today. Robotics, privacy and venture capital trends follow.",
