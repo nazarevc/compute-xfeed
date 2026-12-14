@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-14T09:09:11Z",
+  "updated": "2026-12-14T16:07:06Z",
   "items": [
+    {
+      "url": "https://x.com/aionxyz/status/2132501621879759208",
+      "company": "Aion",
+      "kind": "post",
+      "date_utc": "2026-12-14T15:43:01Z",
+      "source": "Aion",
+      "headline": "Aion tests 21 AI shopping assistants on a simple add to cart task",
+      "summary": "Aion says it asked 21 AI shopping assistants to add two items to a cart and that none passed. It reports that some told the user to add the items themselves, two added items without confirming product details, and others said they could not help."
+    },
     {
       "url": "https://x.com/layerlens_ai/status/2131806301218849136",
       "company": "LayerLens",
