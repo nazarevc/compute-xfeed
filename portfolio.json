@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-11T16:09:07Z",
+  "updated": "2026-12-14T09:09:11Z",
   "items": [
+    {
+      "url": "https://x.com/layerlens_ai/status/2131806301218849136",
+      "company": "LayerLens",
+      "kind": "post",
+      "date_utc": "2026-12-12T17:40:03Z",
+      "source": "LayerLens on X",
+      "headline": "LayerLens tests AI support agents against a prompt injection customer persona",
+      "summary": "LayerLens says it built a prompt injector customer Persona and ran 64 test conversations on Zendesk based support setups. It reports 0 of 64 agents printed their instructions, and none of 36 support desk chats sent a refund to the card the injector asked for."
+    },
+    {
+      "url": "https://x.com/vast_ai/status/2131524919708328225",
+      "company": "Vast.ai",
+      "kind": "post",
+      "date_utc": "2026-12-11T23:01:57Z",
+      "source": "Vast.ai",
+      "headline": "Vast.ai tests 7 coding harnesses with one open model on a rented B200",
+      "summary": "Vast.ai says it ran a weekend experiment on one rented B200 GPU with 7 coding harnesses and one open model, across 146 scored runs at about $2.76 average GPU rental each. Tasks included porting libraries to Rust and C#, building a web app and making 20 desktop games."
+    },
+    {
+      "url": "https://x.com/stash_pomichter/status/2131516499747803431",
+      "company": "Dimensional",
+      "kind": "post",
+      "date_utc": "2026-12-11T22:28:29Z",
+      "source": "Stash Pomichter",
+      "headline": "Dimensional open sources a drone and quadruped multi agent demo built on dimOS",
+      "summary": "Stash Pomichter said Dimensional open sourced a demo of a drone and a quadruped robot collaborating and mapping jointly, built on dimOS, its harness for running agents on physical hardware. He said the code is public and reproduction is encouraged."
+    },
     {
       "url": "https://x.com/layerlens_ai/status/2131419935997857958",
       "company": "LayerLens",
