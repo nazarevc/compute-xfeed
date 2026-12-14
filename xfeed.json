@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-13T07:17:28Z",
+  "updated": "2026-12-14T07:25:00Z",
   "posts": [
+    {
+      "url": "https://x.com/Temperatur2com/status/2132362461411967063",
+      "author": "Temperature2.com",
+      "handle": "Temperatur2com",
+      "posted_utc": "2026-12-14T06:30:02Z",
+      "section": "prices",
+      "summary": "Temperature2.com reports Ornn Compute Price Index settled December 13 shows B200 at 8.53 dollars per hour down 12.2 percent in 30 days, H200 at 5.73 down 14.9 percent and H100 SXM at 2.85 down 13.4 percent.",
+      "views": 1
+    },
+    {
+      "url": "https://x.com/MrktMovingStats/status/2132357990032240671",
+      "author": "Market Moving Stats",
+      "handle": "MrktMovingStats",
+      "posted_utc": "2026-12-14T06:12:16Z",
+      "section": "markets",
+      "summary": "Market Moving Stats states Polymarket assigns a 38 percent chance that the average Ornn H100 rental price in January 2027 stays at or below 3.00 dollars, down from 50 percent the prior day.",
+      "views": 8
+    },
+    {
+      "url": "https://x.com/BobbyAI_zh/status/2132342114965225484",
+      "author": "Bobby AI\u5b9e\u4e60\u751f",
+      "handle": "BobbyAI_zh",
+      "posted_utc": "2026-12-14T05:09:11Z",
+      "section": "financing",
+      "summary": "Bobby AI\u5b9e\u4e60\u751f reports Financial Times says loans collateralized by AI chips exceeded 200 billion dollars, citing CoreWeave deals at SOFR plus 2.25 or 4.50 percent by customer credit and Silicon Data H100 rental at 3.19 dollars on December 13.",
+      "views": 21
+    },
+    {
+      "url": "https://x.com/OrnnExchange/status/2132223036107469130",
+      "author": "Ornn",
+      "handle": "OrnnExchange",
+      "posted_utc": "2026-12-13T21:16:01Z",
+      "section": "prices",
+      "summary": "Ornn states that a16z data from its Compute Price Index shows H200 and B200 clearing prices have more than doubled since April even as token prices fell 70 percent.",
+      "views": 1895
+    },
+    {
+      "url": "https://x.com/treasuryox/status/2132177641981792670",
+      "author": "Treasury Ox",
+      "handle": "treasuryox",
+      "posted_utc": "2026-12-13T18:15:38Z",
+      "section": "markets",
+      "summary": "Treasury Ox reports a Polymarket trader wagered 12268 dollars that the Ornn index average B200 GPU rental price will exceed 8 dollars per hour in February 2027, noting December 11 median on-demand at 8.34 dollars.",
+      "views": 490
+    },
     {
       "url": "https://x.com/Schulz_Research/status/2132008956633428241",
       "author": "Schulz Duggan",
@@ -27,6 +72,15 @@
       "section": "financing",
       "summary": "Stanley He claims prepayment on neocloud contracts is a loan where the discount equals the interest, making it suboptimal for most startups given their real cost of equity.",
       "views": 443
+    },
+    {
+      "url": "https://x.com/arykcap/status/2131858013065789668",
+      "author": "ARYK",
+      "handle": "arykcap",
+      "posted_utc": "2026-12-12T21:05:32Z",
+      "section": "prices",
+      "summary": "ARYK reports Ornn index B300 rentals on executed contracts fell from 14.23 to 10.45 dollars per hour as supply came online.",
+      "views": 488
     },
     {
       "url": "https://x.com/OpenNEXTLab/status/2131767809420247163",
