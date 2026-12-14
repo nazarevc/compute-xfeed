@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-13T08:12:00Z",
+  "updated": "2026-12-14T08:11:03Z",
   "items": [
+    {
+      "url": "https://x.com/pu3he/status/2132336573467554186",
+      "author": "Jay",
+      "handle": "pu3he",
+      "posted_utc": "2026-12-14T04:47:10Z",
+      "kind": "bookmark",
+      "summary": "Jay recaps a Paris AI summit clip. He says Michael I. Jordan and Yann LeCun criticized Sam Altman and Dario Amodei over AI doom marketing."
+    },
+    {
+      "url": "https://x.com/skeptrune/status/2132236192322339135",
+      "author": "Nick Khami",
+      "handle": "skeptrune",
+      "posted_utc": "2026-12-13T22:08:17Z",
+      "kind": "bookmark",
+      "summary": "Nick Khami says 32 B300 nodes are now live. He says he racked and networked them himself, with contractors."
+    },
+    {
+      "url": "https://x.com/socialmattr/status/2132143666995097819",
+      "author": "Matt Renner",
+      "handle": "socialmattr",
+      "posted_utc": "2026-12-13T16:00:38Z",
+      "kind": "bookmark",
+      "summary": "Matt Renner says most compute buyers lack procurement planning. He announces Reservations in the Acasia deal desk, locking future capacity and price for 1% of year one."
+    },
+    {
+      "url": "https://x.com/retohaeberli/status/2132049136551924166",
+      "author": "Reto Haeberli",
+      "handle": "retohaeberli",
+      "posted_utc": "2026-12-13T09:45:00Z",
+      "kind": "bookmark",
+      "summary": "Reto Haeberli reports that Black Forest Labs is acquiring ETH spin-off Mimic. He says ETH Zurich calls it Europe's largest robotics startup acquisition."
+    },
+    {
+      "url": "https://x.com/AIExplorerTim/status/2132003151192719526",
+      "author": "AI探路者Tim",
+      "handle": "AIExplorerTim",
+      "posted_utc": "2026-12-13T06:42:16Z",
+      "kind": "bookmark",
+      "summary": "Tim recommends a 60 minute Cambridge talk by Demis Hassabis on the next five years of AI. He urges followers to save it and watch."
+    },
     {
       "url": "https://x.com/evanjconrad/status/2131882417258717232",
       "author": "evan conrad",
@@ -58,6 +98,14 @@
       "summary": "Stian Kildal says Jack Dorsey is right that work is moving from human-organized structure to a company \"brain\". He calls it a paradigm shift."
     },
     {
+      "url": "https://x.com/claudeligula/status/2131458547317604808",
+      "author": "Dario Amodei's Horse",
+      "handle": "claudeligula",
+      "posted_utc": "2026-12-11T18:38:12Z",
+      "kind": "bookmark",
+      "summary": "This parody account posts as Dario Amodei's horse. It opens a thread clarifying its role at Anthropic and in the coming restructuring of human civilization."
+    },
+    {
       "url": "https://x.com/sophiadew/status/2131441319415554081",
       "author": "sophia dew",
       "handle": "sophiadew",
@@ -80,6 +128,14 @@
       "posted_utc": "2026-12-11T17:15:30Z",
       "kind": "bookmark",
       "summary": "General Compute announces a cyber defense tool for red and blue teams. It pairs abliterated open-weights models with ultrafast inference and runs its harness locally in the terminal."
+    },
+    {
+      "url": "https://x.com/USDai_Official/status/2131426253513089523",
+      "author": "USD.AI",
+      "handle": "USDai_Official",
+      "posted_utc": "2026-12-11T16:29:53Z",
+      "kind": "bookmark",
+      "summary": "USD.AI shares an article titled \"Introducing Compute IQ: Consistent Underwriting for GPU Financing\"."
     },
     {
       "url": "https://x.com/GavinSBaker/status/2131411653769974205",
@@ -744,62 +800,6 @@
       "posted_utc": "2026-11-26T07:11:26Z",
       "kind": "like",
       "summary": "Kydo argues criticism of Venice is overblown because the company discloses that many models are not end-to-end encrypted. He still asks how much usage is truly encrypted, given the privacy branding."
-    },
-    {
-      "url": "https://x.com/apples_jimmy/status/2125821522350919841",
-      "author": "Jimmy Apples 🍎/acc",
-      "handle": "apples_jimmy",
-      "posted_utc": "2026-11-26T05:18:41Z",
-      "kind": "bookmark",
-      "summary": "Jimmy Apples says an OpenAI staff paper may help unify gravity with quantum mechanics. He points to ven chandrasekaran's arXiv paper on vacuum gravity in 4d."
-    },
-    {
-      "url": "https://x.com/KTibow/status/2125766657213939943",
-      "author": "KTibow",
-      "handle": "KTibow",
-      "posted_utc": "2026-11-26T01:40:40Z",
-      "kind": "bookmark",
-      "summary": "KTibow says Venice, a billion-dollar company, sold 113 billion ZDR tokens to OpenRouter. He says most went to Baseten, Deepinfra, Fireworks, and Parasail."
-    },
-    {
-      "url": "https://x.com/gavinpurcell/status/2125737349124624653",
-      "author": "Gavin Purcell",
-      "handle": "gavinpurcell",
-      "posted_utc": "2026-11-25T23:44:12Z",
-      "kind": "bookmark",
-      "summary": "Gavin Purcell urges people to watch a quoted post on a PC, calling it bonkers. The quoted post says Opus 5.6 is the most powerful model the author has used."
-    },
-    {
-      "url": "https://x.com/speridlabs/status/2125723233546834005",
-      "author": "Speridlabs",
-      "handle": "speridlabs",
-      "posted_utc": "2026-11-25T22:48:07Z",
-      "kind": "bookmark",
-      "summary": "Speridlabs says Idol now runs locally on a Mac and credits the Hugging Face team. Caleb had posted a CLI that turns photos into 3D Gaussian splats."
-    },
-    {
-      "url": "https://x.com/atomic_chat_hq/status/2125673484076593218",
-      "author": "atomic.chat",
-      "handle": "atomic_chat_hq",
-      "posted_utc": "2026-11-25T19:30:26Z",
-      "kind": "bookmark",
-      "summary": "atomic.chat says Inkling 2 Mini 26B runs locally on an iPhone 16 Pro. The company says it quantized the model to 1 bit at 6.88 GB with 81.1% accuracy."
-    },
-    {
-      "url": "https://x.com/calebfahlgren/status/2125657606169526514",
-      "author": "Caleb",
-      "handle": "calebfahlgren",
-      "posted_utc": "2026-11-25T18:27:20Z",
-      "kind": "like",
-      "summary": "Caleb says Speridlabs' Idol model turns object images into 3D Gaussian splats. He released a Mac CLI that he says takes about 16 seconds on an M3 Max."
-    },
-    {
-      "url": "https://x.com/jrdothoughts/status/2125634905300414802",
-      "author": "Jesus Rodriguez",
-      "handle": "jrdothoughts",
-      "posted_utc": "2026-11-25T16:57:08Z",
-      "kind": "like",
-      "summary": "Jesus Rodriguez shares his X article titled \"The Four Clocks of Compute Credit.\""
     }
   ]
 }
