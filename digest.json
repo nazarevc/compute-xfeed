@@ -1,6 +1,149 @@
 {
-  "updated": "2026-12-13T08:32:39Z",
+  "updated": "2026-12-14T08:34:57Z",
   "digests": [
+    {
+      "date": "2026-12-14",
+      "intro": "Today's saves cover GPU capacity and financing, a public fight over AI doom talk, and Europe's startup scene.",
+      "sections": [
+        {
+          "theme": "Compute capacity and financing",
+          "items": [
+            {
+              "url": "https://x.com/skeptrune/status/2132236192322339135",
+              "author": "Nick Khami",
+              "handle": "skeptrune",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-13T22:08:17Z",
+              "summary": "Nick Khami says 32 B300 nodes are now live. He says he racked and networked them himself, with contractors.",
+              "why": "A small team standing up 32 B300 nodes shows how accessible frontier GPU capacity has become."
+            },
+            {
+              "url": "https://x.com/socialmattr/status/2132143666995097819",
+              "author": "Matt Renner",
+              "handle": "socialmattr",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-13T16:00:38Z",
+              "summary": "Matt Renner says most compute buyers lack procurement planning. He announces Reservations in the Acasia deal desk, locking future capacity and price for 1% of year one.",
+              "why": "Reservations that lock capacity and price would give compute buyers a tool to hedge future costs."
+            },
+            {
+              "url": "https://x.com/USDai_Official/status/2131426253513089523",
+              "author": "USD.AI",
+              "handle": "USDai_Official",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-11T16:29:53Z",
+              "summary": "USD.AI shares an article titled \"Introducing Compute IQ: Consistent Underwriting for GPU Financing\".",
+              "why": "Standard underwriting for GPU loans is a key step toward treating compute as a financeable asset."
+            },
+            {
+              "url": "https://x.com/geohotarchive/status/2127692247562961201",
+              "author": "george hotz archive",
+              "handle": "geohotarchive",
+              "kind": "like",
+              "posted_utc": "2026-12-01T09:12:17Z",
+              "summary": "George Hotz Archive shares a blog post titled \"Get in losers, we're building AI\".",
+              "why": "A blog post on building AI offers a builder's view on where the work is heading."
+            }
+          ]
+        },
+        {
+          "theme": "The AI doom debate",
+          "items": [
+            {
+              "url": "https://x.com/pu3he/status/2132336573467554186",
+              "author": "Jay",
+              "handle": "pu3he",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-14T04:47:10Z",
+              "summary": "Jay recaps a Paris AI summit clip. He says Michael I. Jordan and Yann LeCun criticized Sam Altman and Dario Amodei over AI doom marketing.",
+              "why": "Public pushback from respected researchers could shape how regulators and investors weigh AI risk claims."
+            },
+            {
+              "url": "https://x.com/krishnanrohit/status/2126827066347987165",
+              "author": "rohit",
+              "handle": "krishnanrohit",
+              "kind": "bookmark",
+              "posted_utc": "2026-11-28T23:54:21Z",
+              "summary": "rohit calls a thread the best SALP letter analysis he has seen. The thread says Refine reviewed the 167-page letter arguing for 2028 superintelligence and found issues.",
+              "why": "A critique of a superintelligence forecast helps investors test the timelines behind big AI bets."
+            },
+            {
+              "url": "https://x.com/futurenomics/status/2126363154880049572",
+              "author": "Sam",
+              "handle": "futurenomics",
+              "kind": "like",
+              "posted_utc": "2026-11-27T17:10:56Z",
+              "summary": "Sam posts a satirical dialogue between Dario Amodei and Liu Cixin. In it, Amodei compares Claude to a sophon and says someone must control powerful capabilities.",
+              "why": "The satire shows how the control debate around frontier labs is playing out in popular culture."
+            },
+            {
+              "url": "https://x.com/AIExplorerTim/status/2132003151192719526",
+              "author": "AI探路者Tim",
+              "handle": "AIExplorerTim",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-13T06:42:16Z",
+              "summary": "Tim recommends a 60 minute Cambridge talk by Demis Hassabis on the next five years of AI. He urges followers to save it and watch.",
+              "why": "A talk from a leading lab chief offers a primary-source view of the next five years of AI."
+            }
+          ]
+        },
+        {
+          "theme": "Europe and global startup markets",
+          "items": [
+            {
+              "url": "https://x.com/retohaeberli/status/2132049136551924166",
+              "author": "Reto Haeberli",
+              "handle": "retohaeberli",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-13T09:45:00Z",
+              "summary": "Reto Haeberli reports that Black Forest Labs is acquiring ETH spin-off Mimic. He says ETH Zurich calls it Europe's largest robotics startup acquisition.",
+              "why": "A large robotics exit by a spin-off signals growing deal flow for European deep tech."
+            },
+            {
+              "url": "https://x.com/Marseglia/status/2130997610743759348",
+              "author": "Mariangela",
+              "handle": "Marseglia",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-10T12:06:37Z",
+              "summary": "Mariangela of Amazon announces plans for a dedicated Portuguese store in 2027. Businesses in Portugal and abroad can start preparing to sell on it now.",
+              "why": "A dedicated Amazon store could open a new sales channel for Portuguese and foreign businesses."
+            },
+            {
+              "url": "https://x.com/JFinnyc/status/2129427527634665598",
+              "author": "JF 👾",
+              "handle": "JFinnyc",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-06T04:07:40Z",
+              "summary": "JF shares an article on living in Shenzhen beyond the tech hype. JF argues that neighborhood, community and cultural nuance matter more the longer you stay.",
+              "why": "A ground-level view of Shenzhen adds context for investors tracking China's hardware ecosystem."
+            }
+          ]
+        },
+        {
+          "theme": "AI and human purpose",
+          "items": [
+            {
+              "url": "https://x.com/bneiluj/status/2126232126471176408",
+              "author": "Julien B.",
+              "handle": "bneiluj",
+              "kind": "like",
+              "posted_utc": "2026-11-27T08:30:17Z",
+              "summary": "Julien B. doubts that AI abundance will make people happy. He says he knows no one who got happier with nothing to work toward.",
+              "why": "This skeptical view questions whether AI abundance will translate into the human outcomes founders promise."
+            },
+            {
+              "url": "https://x.com/edleonklinger/status/2130026077456048540",
+              "author": "Ed Leon Klinger",
+              "handle": "edleonklinger",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-07T19:46:05Z",
+              "summary": "Ed Leon Klinger argues that the chance we live in base reality is essentially zero. He says future simulations will hold trillions of conscious AI minds that believe their world is real.",
+              "why": "This argument shows how far some thinkers take the consequences of ever more capable AI."
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "intro": "Today's saves cover the cost of compute, open models, AI-driven company changes, and investor reading lists.",
