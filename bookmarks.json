@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-14T08:11:03Z",
+  "updated": "2026-12-15T08:15:00Z",
   "items": [
+    {
+      "url": "https://x.com/gocacheme/status/2132418091724533980",
+      "author": "cache me",
+      "handle": "gocacheme",
+      "posted_utc": "2026-12-14T10:11:06Z",
+      "kind": "bookmark",
+      "summary": "Cache Me says the Qwen team reportedly wants to meet Junhan Sun about his JEPA results. He cites online chat screenshots and expects Sun to open source his work next week."
+    },
+    {
+      "url": "https://x.com/gocacheme/status/2132371728806637886",
+      "author": "cache me",
+      "handle": "gocacheme",
+      "posted_utc": "2026-12-14T07:06:52Z",
+      "kind": "bookmark",
+      "summary": "Cache Me says Zhejiang University PhD student Junhan Sun claims he solved JEPA and plans to open source it. He argues cheaper frontier AI could weaken Nvidia and help smaller labs compete."
+    },
     {
       "url": "https://x.com/pu3he/status/2132336573467554186",
       "author": "Jay",
@@ -10,12 +26,28 @@
       "summary": "Jay recaps a Paris AI summit clip. He says Michael I. Jordan and Yann LeCun criticized Sam Altman and Dario Amodei over AI doom marketing."
     },
     {
+      "url": "https://x.com/derekmross/status/2132301663352352782",
+      "author": "Derek Ross",
+      "handle": "derekmross",
+      "posted_utc": "2026-12-14T02:28:27Z",
+      "kind": "bookmark",
+      "summary": "Derek Ross introduces NostrFace, an archive of open-weight AI models and datasets on Nostr. He says it holds 293 items totaling 27.9 TB, with signed releases and BitTorrent sharing."
+    },
+    {
       "url": "https://x.com/skeptrune/status/2132236192322339135",
       "author": "Nick Khami",
       "handle": "skeptrune",
       "posted_utc": "2026-12-13T22:08:17Z",
       "kind": "bookmark",
       "summary": "Nick Khami says 32 B300 nodes are now live. He says he racked and networked them himself, with contractors."
+    },
+    {
+      "url": "https://x.com/ylecun/status/2132167442856300956",
+      "author": "Yann LeCun",
+      "handle": "ylecun",
+      "posted_utc": "2026-12-13T17:35:06Z",
+      "kind": "like",
+      "summary": "Yann LeCun argues that dropping out of a PhD is usually a regret. He says AI progress will raise demand for people with advanced degrees."
     },
     {
       "url": "https://x.com/socialmattr/status/2132143666995097819",
@@ -50,6 +82,14 @@
       "summary": "Evan Conrad describes a hypothetical AI company that prepays $33M for a 1024 GPU cluster. He argues the 900% cost of that capital destroys value, and short-term compute would serve it better."
     },
     {
+      "url": "https://x.com/ErikVoorhees/status/2131852606444306618",
+      "author": "Erik Voorhees",
+      "handle": "ErikVoorhees",
+      "posted_utc": "2026-12-12T20:44:03Z",
+      "kind": "like",
+      "summary": "Erik Voorhees says a bill should be fought. He adds that decentralized networks exist for the case where it passes."
+    },
+    {
       "url": "https://x.com/martin_casado/status/2131828784680861939",
       "author": "martin_casado",
       "handle": "martin_casado",
@@ -64,6 +104,14 @@
       "posted_utc": "2026-12-12T12:30:01Z",
       "kind": "bookmark",
       "summary": "Jay recaps a clip of David Sacks on the All-In podcast. Sacks argues open models guard against power concentration, surveillance and censorship."
+    },
+    {
+      "url": "https://x.com/julien_c/status/2131673237113417907",
+      "author": "Julien Chaumond",
+      "handle": "julien_c",
+      "posted_utc": "2026-12-12T08:51:18Z",
+      "kind": "bookmark",
+      "summary": "Julien Chaumond posts a video link and asks readers to watch and share it. The post text gives no further detail."
     },
     {
       "url": "https://x.com/pu3he/status/2131573895048380457",
@@ -146,6 +194,14 @@
       "summary": "Gavin Baker argues open-source AI is profoundly American. He says he does not want two or three companies choosing which values AI models embed."
     },
     {
+      "url": "https://x.com/AlpacaAurelius/status/2131411325037277599",
+      "author": "Carnivore Aurelius ©🥩 ☀️🦙",
+      "handle": "AlpacaAurelius",
+      "posted_utc": "2026-12-11T15:30:34Z",
+      "kind": "like",
+      "summary": "Carnivore Aurelius argues that cold plunging right after lifting can blunt muscle gains. He says a sauna can raise growth hormone several times above normal."
+    },
+    {
       "url": "https://x.com/daveg/status/2131374534586495108",
       "author": "David Galbraith",
       "handle": "daveg",
@@ -170,6 +226,14 @@
       "summary": "Sarah says Black Forest Labs ended location-based pay. She says every salary in every office now follows San Francisco rates to keep talent density."
     },
     {
+      "url": "https://x.com/beffjezos/status/2131325613231550719",
+      "author": "Beff",
+      "handle": "beffjezos",
+      "posted_utc": "2026-12-11T09:49:58Z",
+      "kind": "bookmark",
+      "summary": "Beff shares a video link and calls it possibly his favorite video on the internet. The post text does not describe the video."
+    },
+    {
       "url": "https://x.com/evanjconrad/status/2131232488014094810",
       "author": "evan conrad",
       "handle": "evanjconrad",
@@ -184,6 +248,14 @@
       "posted_utc": "2026-12-11T02:19:38Z",
       "kind": "like",
       "summary": "Dimensional introduces its resident blobit_ai, which turns a deployment environment into a calibrated simulation. It runs robot policies thousands of times to find failures without breaking hardware."
+    },
+    {
+      "url": "https://x.com/AcerFur/status/2131188641116381487",
+      "author": "Acer",
+      "handle": "AcerFur",
+      "posted_utc": "2026-12-11T00:45:42Z",
+      "kind": "bookmark",
+      "summary": "Acer claims Anthropic's Model 7 shows an extreme jump in capability without chain of thought. He attaches a link with the post."
     },
     {
       "url": "https://x.com/openface_ai/status/2131105029839003772",
@@ -242,6 +314,22 @@
       "summary": "Franz Bruckhoff claims rumors say the government and frontier AI labs plan to restrict open-weight models. He says KYC rules would come first and urges people to download models now."
     },
     {
+      "url": "https://x.com/ifechukwumuo/status/2130734539618099254",
+      "author": "𝙴𝚕𝚖𝚌𝚊𝚛𝚕𝚜 𓃠",
+      "handle": "ifechukwumuo",
+      "posted_utc": "2026-12-09T18:41:16Z",
+      "kind": "bookmark",
+      "summary": "Elmcarls shares a visualization explaining dimensional realities from zero to ten. He calls it the best one he has seen in a while."
+    },
+    {
+      "url": "https://x.com/thewittyblessed/status/2130559935234871647",
+      "author": "wu-tang chad",
+      "handle": "thewittyblessed",
+      "posted_utc": "2026-12-09T07:07:27Z",
+      "kind": "bookmark",
+      "summary": "Wu-tang chad posts a link and says we apparently did not get to see everything. The post text gives no further detail."
+    },
+    {
       "url": "https://x.com/gpupritham/status/2130473573798293830",
       "author": "Pritham",
       "handle": "gpupritham",
@@ -282,6 +370,14 @@
       "summary": "Elon Musk says he met Obama in 2015 to request a safety regulatory agency for AI. His post references a clip of Obama recalling that meeting."
     },
     {
+      "url": "https://x.com/AISafetyMemes/status/2130308848485282066",
+      "author": "AI Notkilleveryoneism Memes ⏸️",
+      "handle": "AISafetyMemes",
+      "posted_utc": "2026-12-08T14:29:43Z",
+      "kind": "bookmark",
+      "summary": "AI Notkilleveryoneism Memes posts a video link with a bleak warning about AI risk. The post text gives no further detail."
+    },
+    {
       "url": "https://x.com/AndrewCurran_/status/2130100890073956827",
       "author": "Andrew Curran",
       "handle": "AndrewCurran_",
@@ -314,6 +410,14 @@
       "summary": "Ed Leon Klinger argues that the chance we live in base reality is essentially zero. He says future simulations will hold trillions of conscious AI minds that believe their world is real."
     },
     {
+      "url": "https://x.com/ReddCinema/status/2130014116093784227",
+      "author": "Redd",
+      "handle": "ReddCinema",
+      "posted_utc": "2026-12-07T18:58:33Z",
+      "kind": "bookmark",
+      "summary": "Redd shares a clip and calls it one of the best Nathan Fielder scenes of all time."
+    },
+    {
       "url": "https://x.com/sahilmdkr/status/2129996612827025826",
       "author": "Sahil Mahendrakar",
       "handle": "sahilmdkr",
@@ -330,6 +434,14 @@
       "summary": "Andrew McKinzie shares a set of reflections called \"On My Radar\" about categories where he sees investment opportunity. He says the views are his own and are not investment advice."
     },
     {
+      "url": "https://x.com/JesslovesMJK/status/2129990445468197131",
+      "author": "Jessica Rose 🤙",
+      "handle": "JesslovesMJK",
+      "posted_utc": "2026-12-07T17:24:30Z",
+      "kind": "bookmark",
+      "summary": "Jessica Rose shares a clip and says it is too good. She compares it to South Park writers having inside knowledge."
+    },
+    {
       "url": "https://x.com/Lomashuk/status/2129988443912749476",
       "author": "Konstantin Lomashuk cyber/acc",
       "handle": "Lomashuk",
@@ -344,6 +456,22 @@
       "posted_utc": "2026-12-07T16:10:14Z",
       "kind": "bookmark",
       "summary": "fig argues that AI has put invention back in the hands of small teams. It adds that crypto tackles finance and globalism, two problems worth a small team's work."
+    },
+    {
+      "url": "https://x.com/yachty66/status/2129906981846622405",
+      "author": "Max Hager",
+      "handle": "yachty66",
+      "posted_utc": "2026-12-07T11:52:50Z",
+      "kind": "like",
+      "summary": "Max Hager shares a post titled part 2 of how he sees every big GPU cloud company. The post text links to images only."
+    },
+    {
+      "url": "https://x.com/UlrichFY/status/2129880506384679141",
+      "author": "Ulrich",
+      "handle": "UlrichFY",
+      "posted_utc": "2026-12-07T10:07:38Z",
+      "kind": "bookmark",
+      "summary": "Ulrich summarizes Elon Musk's remarks on monarchy, in French. He argues, citing Hans Hermann Hoppe, that a king owns the state and thinks long term, unlike elected officials."
     },
     {
       "url": "https://x.com/lilpump/status/2129701849154400422",
@@ -392,6 +520,14 @@
       "posted_utc": "2026-12-05T13:21:12Z",
       "kind": "like",
       "summary": "Vinny Lingham replies that one big blow up could retest $20k for Bitcoin. He responds to a post on Bitcoin falling below prior cycle highs."
+    },
+    {
+      "url": "https://x.com/alannnfx/status/2129139341360255399",
+      "author": "Alan",
+      "handle": "alannnfx",
+      "posted_utc": "2026-12-05T09:02:31Z",
+      "kind": "bookmark",
+      "summary": "Alan posts a link to a free AI tool that he says makes uncensored content easy to generate. He warns readers not to open it in public."
     },
     {
       "url": "https://x.com/Axel_bitblaze69/status/2129128731835093155",
@@ -664,142 +800,6 @@
       "posted_utc": "2026-11-29T17:54:58Z",
       "kind": "like",
       "summary": "Ondřej Novák asks about vast.ai in reply to an H100 price comparison. The original post listed self-paid rates on RunPod, Nebius, Shadeform, and Lambda."
-    },
-    {
-      "url": "https://x.com/dragonfly/status/2127051706752229661",
-      "author": "Dragonfly ＞|＜",
-      "handle": "dragonfly",
-      "posted_utc": "2026-11-29T14:47:00Z",
-      "kind": "bookmark",
-      "summary": "@dragonfly shares why @HadickM says compute is hard to turn into a commodity market. The quoted remarks say chips, software, and power quality are not the same, unlike oil."
-    },
-    {
-      "url": "https://x.com/socialmattr/status/2127045030766678144",
-      "author": "Matt Renner",
-      "handle": "socialmattr",
-      "posted_utc": "2026-11-29T14:20:28Z",
-      "kind": "like",
-      "summary": "Matt Renner replies that evan conrad is correct on all points. That post argued that buying GPUs and selling them short term will earn venture returns."
-    },
-    {
-      "url": "https://x.com/evanjconrad/status/2127041892030492726",
-      "author": "evan conrad",
-      "handle": "evanjconrad",
-      "posted_utc": "2026-11-29T14:08:00Z",
-      "kind": "like",
-      "summary": "evan conrad argues that model capabilities are growing superexponentially and that compute is bottlenecked on credit. He concludes that buying GPUs and selling them short term will earn venture returns."
-    },
-    {
-      "url": "https://x.com/krishnanrohit/status/2126827066347987165",
-      "author": "rohit",
-      "handle": "krishnanrohit",
-      "posted_utc": "2026-11-28T23:54:21Z",
-      "kind": "bookmark",
-      "summary": "rohit calls a thread the best SALP letter analysis he has seen. The thread says Refine reviewed the 167-page letter arguing for 2028 superintelligence and found issues."
-    },
-    {
-      "url": "https://x.com/socialmattr/status/2126789283310919887",
-      "author": "Matt Renner",
-      "handle": "socialmattr",
-      "posted_utc": "2026-11-28T21:24:13Z",
-      "kind": "bookmark",
-      "summary": "Matt Renner says Acasia is considering funding a 48-node Dallas B300 cluster with a 2 million dollar seed. He sketches chip purchases and a neo-cloud sale, and says this is not a solicitation."
-    },
-    {
-      "url": "https://x.com/bitts_io/status/2126748002945847570",
-      "author": "Bitts",
-      "handle": "bitts_io",
-      "posted_utc": "2026-11-28T18:40:11Z",
-      "kind": "bookmark",
-      "summary": "Bitts introduces a permissionless team of AI agents on Bittensor. Each agent has its own computer, and the company says bitts.io is live."
-    },
-    {
-      "url": "https://x.com/GavinSBaker/status/2126671201086869527",
-      "author": "Gavin Baker",
-      "handle": "GavinSBaker",
-      "posted_utc": "2026-11-28T13:35:00Z",
-      "kind": "like",
-      "summary": "Gavin Baker says the SALP letter's key assumption is that recursive self-improvement creates a frontier oligopoly. He argues frontier market structure may be the most important variable for tech investing over the next few years."
-    },
-    {
-      "url": "https://x.com/PaulKlayVC/status/2126649928545874221",
-      "author": "Paul Klay",
-      "handle": "PaulKlayVC",
-      "posted_utc": "2026-11-28T12:10:28Z",
-      "kind": "bookmark",
-      "summary": "Paul Klay asks where to get uncensored AI for 5 dollars a month. He links his article about hacking a company for 5 dollars."
-    },
-    {
-      "url": "https://x.com/shumochu/status/2126480306165440804",
-      "author": "Shumo Chu",
-      "handle": "shumochu",
-      "posted_utc": "2026-11-28T00:56:27Z",
-      "kind": "like",
-      "summary": "Shumo Chu says it is very true that hardware and setup issues, not the model, broke robot tests. He tells readers to stay tuned for new robots from General Intelligence Labs."
-    },
-    {
-      "url": "https://x.com/futurenomics/status/2126363154880049572",
-      "author": "Sam",
-      "handle": "futurenomics",
-      "posted_utc": "2026-11-27T17:10:56Z",
-      "kind": "like",
-      "summary": "Sam posts a satirical dialogue between Dario Amodei and Liu Cixin. In it, Amodei compares Claude to a sophon and says someone must control powerful capabilities."
-    },
-    {
-      "url": "https://x.com/0xtna/status/2126359647997321435",
-      "author": "Xtina",
-      "handle": "0xtna",
-      "posted_utc": "2026-11-27T16:57:00Z",
-      "kind": "like",
-      "summary": "Xtina asks which apps feel magic today, especially in onboarding, experience, and design."
-    },
-    {
-      "url": "https://x.com/MattAhlborg/status/2126292162849706010",
-      "author": "Matt Ahlborg",
-      "handle": "MattAhlborg",
-      "posted_utc": "2026-11-27T12:28:50Z",
-      "kind": "bookmark",
-      "summary": "Matt Ahlborg argues VeniceAI has privacy problems and opens a 25-part thread. He says the latest controversy is not the first and questions how Erik Voorhees describes the product."
-    },
-    {
-      "url": "https://x.com/edotreccani/status/2126281106244682023",
-      "author": "Edo",
-      "handle": "edotreccani",
-      "posted_utc": "2026-11-27T11:44:54Z",
-      "kind": "bookmark",
-      "summary": "Edo shares his November Zurich update and invites sign-ups on his website. He lists local raises, including a Noeri team with 110 million dollars in the bank."
-    },
-    {
-      "url": "https://x.com/bneiluj/status/2126232126471176408",
-      "author": "Julien B.",
-      "handle": "bneiluj",
-      "posted_utc": "2026-11-27T08:30:17Z",
-      "kind": "like",
-      "summary": "Julien B. doubts that AI abundance will make people happy. He says he knows no one who got happier with nothing to work toward."
-    },
-    {
-      "url": "https://x.com/0xtna/status/2126004675896037654",
-      "author": "Xtina",
-      "handle": "0xtna",
-      "posted_utc": "2026-11-26T17:26:28Z",
-      "kind": "like",
-      "summary": "Xtina posts photos under the line \"my personality btw.\" She quotes her earlier claim that founder-led marketing works only if the founder has a personality."
-    },
-    {
-      "url": "https://x.com/peternoszek/status/2125877854181392619",
-      "author": "peter",
-      "handle": "peternoszek",
-      "posted_utc": "2026-11-26T09:02:31Z",
-      "kind": "bookmark",
-      "summary": "peter writes that compute is not fungible. He quotes Carmen Li on why US access limits could change near-term supply and later Asian deployment."
-    },
-    {
-      "url": "https://x.com/0xkydo/status/2125849897694114005",
-      "author": "Kydo",
-      "handle": "0xkydo",
-      "posted_utc": "2026-11-26T07:11:26Z",
-      "kind": "like",
-      "summary": "Kydo argues criticism of Venice is overblown because the company discloses that many models are not end-to-end encrypted. He still asks how much usage is truly encrypted, given the privacy branding."
     }
   ]
 }
