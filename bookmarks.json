@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-15T08:15:00Z",
+  "updated": "2026-12-16T08:15:45Z",
   "items": [
+    {
+      "url": "https://x.com/lennypruss/status/2133025306294489543",
+      "author": "Lenny Pruss",
+      "handle": "lennypruss",
+      "posted_utc": "2026-12-16T02:23:57Z",
+      "kind": "bookmark",
+      "summary": "Lenny Pruss argues that VCs have not lost independent thought but respond to powerful economic incentives. He says investors now underwrite the durability of the market narrative, so they keep funding obvious AI companies."
+    },
+    {
+      "url": "https://x.com/Scobleizer/status/2132925906327155038",
+      "author": "Robert Scoble",
+      "handle": "Scobleizer",
+      "posted_utc": "2026-12-15T19:48:58Z",
+      "kind": "bookmark",
+      "summary": "Robert Scoble says X is the way to watch the world and showcases X Pro. He says he will share in the comments everything needed to monitor the situation."
+    },
+    {
+      "url": "https://x.com/apagut/status/2132827004265181299",
+      "author": "Alex Agut",
+      "handle": "apagut",
+      "posted_utc": "2026-12-15T13:15:58Z",
+      "kind": "bookmark",
+      "summary": "Alex Agut, who says he is a former Bitcoin company CEO, agrees with a post claiming Bitcoin is over. He says greed and egos corrupted Bitcoin and special interests hijacked the project."
+    },
+    {
+      "url": "https://x.com/schmosby_xbt/status/2132553200766976418",
+      "author": "schmosby",
+      "handle": "schmosby_xbt",
+      "posted_utc": "2026-12-14T19:07:58Z",
+      "kind": "bookmark",
+      "summary": "Schmosby says Bitcoin's fire may finally be going out because it has run out of things to become. He says money, hype and talent are moving from crypto into AI."
+    },
     {
       "url": "https://x.com/gocacheme/status/2132418091724533980",
       "author": "cache me",
@@ -768,38 +800,6 @@
       "posted_utc": "2026-11-30T03:52:59Z",
       "kind": "bookmark",
       "summary": "Arnaud Bertrand argues the US MATCH Act is a major scandal for Europe. He says it would target ASML, which he calls Europe's only world-class tech company."
-    },
-    {
-      "url": "https://x.com/evanjconrad/status/2127240623132729743",
-      "author": "evan conrad",
-      "handle": "evanjconrad",
-      "posted_utc": "2026-11-30T03:17:41Z",
-      "kind": "bookmark",
-      "summary": "evan conrad explains how sfcompute does physical settlement and what that means."
-    },
-    {
-      "url": "https://x.com/PeterShor1/status/2127195683803586799",
-      "author": "Peter Shor",
-      "handle": "PeterShor1",
-      "posted_utc": "2026-11-30T00:19:07Z",
-      "kind": "bookmark",
-      "summary": "Peter Shor claims the internet is officially dead, killed by AI."
-    },
-    {
-      "url": "https://x.com/daveg/status/2127180442885566845",
-      "author": "David Galbraith",
-      "handle": "daveg",
-      "posted_utc": "2026-11-29T23:18:33Z",
-      "kind": "bookmark",
-      "summary": "David Galbraith calls it a very good point that LLMs are unlikely to break RSA. The quoted post says a practical break still needs an algorithm that works at practical cost."
-    },
-    {
-      "url": "https://x.com/ondrejnovakdev/status/2127099010259251208",
-      "author": "Ondřej Novák",
-      "handle": "ondrejnovakdev",
-      "posted_utc": "2026-11-29T17:54:58Z",
-      "kind": "like",
-      "summary": "Ondřej Novák asks about vast.ai in reply to an H100 price comparison. The original post listed self-paid rates on RunPod, Nebius, Shadeform, and Lambda."
     }
   ]
 }
