@@ -1,6 +1,158 @@
 {
-  "updated": "2026-12-15T08:36:33Z",
+  "updated": "2026-12-16T08:35:33Z",
   "digests": [
+    {
+      "date": "2026-12-16",
+      "intro": "New saves question Bitcoin's momentum and VC incentives in AI. Older picks on compute markets and AI-native companies fill out the day.",
+      "sections": [
+        {
+          "theme": "Bitcoin sentiment and the shift to AI",
+          "items": [
+            {
+              "url": "https://x.com/schmosby_xbt/status/2132553200766976418",
+              "author": "schmosby",
+              "handle": "schmosby_xbt",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-14T19:07:58Z",
+              "summary": "Schmosby says Bitcoin's fire may finally be going out because it has run out of things to become. He says money, hype and talent are moving from crypto into AI.",
+              "why": "A claim that money and talent are leaving crypto for AI matters for where founders and capital go next."
+            },
+            {
+              "url": "https://x.com/apagut/status/2132827004265181299",
+              "author": "Alex Agut",
+              "handle": "apagut",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-15T13:15:58Z",
+              "summary": "Alex Agut, who says he is a former Bitcoin company CEO, agrees with a post claiming Bitcoin is over. He says greed and egos corrupted Bitcoin and special interests hijacked the project.",
+              "why": "A self-described former Bitcoin company CEO agreeing that Bitcoin is over adds to the cautious crypto mood."
+            },
+            {
+              "url": "https://x.com/lilpump/status/2129701849154400422",
+              "author": "Lil Pump",
+              "handle": "lilpump",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-06T22:17:43Z",
+              "summary": "Lil Pump agrees with Clav that Bitcoin needs native post-quantum signatures as soon as possible. He says AI breakthroughs shorten the time left to design the upgrade and move old coins.",
+              "why": "The post argues that AI progress shortens the time Bitcoin has to adopt post-quantum signatures."
+            }
+          ]
+        },
+        {
+          "theme": "Venture incentives and AI talent",
+          "items": [
+            {
+              "url": "https://x.com/lennypruss/status/2133025306294489543",
+              "author": "Lenny Pruss",
+              "handle": "lennypruss",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-16T02:23:57Z",
+              "summary": "Lenny Pruss argues that VCs have not lost independent thought but respond to powerful economic incentives. He says investors now underwrite the durability of the market narrative, so they keep funding obvious AI companies.",
+              "why": "His claim that investors underwrite narrative durability explains why they keep funding obvious AI companies."
+            },
+            {
+              "url": "https://x.com/ylecun/status/2132167442856300956",
+              "author": "Yann LeCun",
+              "handle": "ylecun",
+              "kind": "like",
+              "posted_utc": "2026-12-13T17:35:06Z",
+              "summary": "Yann LeCun argues that dropping out of a PhD is usually a regret. He says AI progress will raise demand for people with advanced degrees.",
+              "why": "His claim that AI will raise demand for advanced degrees bears on hiring and research talent."
+            }
+          ]
+        },
+        {
+          "theme": "Compute markets, power and supply",
+          "items": [
+            {
+              "url": "https://x.com/jrdothoughts/status/2130368765917286880",
+              "author": "Jesus Rodriguez",
+              "handle": "jrdothoughts",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-08T18:27:48Z",
+              "summary": "Jesus Rodriguez describes a financial system forming around AI infrastructure. He lists compute contracts, price benchmarks, CME, ICE and Nodal derivatives, clearing, lenders and insurers.",
+              "why": "Derivatives, clearing and insurance around compute would open new product categories for investors."
+            },
+            {
+              "url": "https://x.com/OrnnExchange/status/2130350534909378668",
+              "author": "Ornn",
+              "handle": "OrnnExchange",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-08T17:15:22Z",
+              "summary": "Ornn announces Relisting, which sells idle GPU capacity to buyers on its exchange. Ornn says it pays holders no matter which provider sold them the capacity.",
+              "why": "A resale market for idle GPUs could make spare compute capacity easier to trade and price."
+            },
+            {
+              "url": "https://x.com/jonhealy14/status/2130031910390808879",
+              "author": "Jon Healy",
+              "handle": "jonhealy14",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-07T20:09:16Z",
+              "summary": "Jon Healy shares an essay arguing that distributed compute rarely wins on cost per GPU hour. He says it can win on time to power, which puts smaller sites in play for inference.",
+              "why": "The essay argues that time to power can matter more than price per GPU hour for smaller inference sites."
+            },
+            {
+              "url": "https://x.com/infra_marginal/status/2129214209254629583",
+              "author": "InfraMarginal",
+              "handle": "infra_marginal",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-05T14:00:01Z",
+              "summary": "InfraMarginal reports that Jane Street filed to trade physical power in Texas. The filing registers it as a wholesale power marketer and trader in ERCOT, citing Bloomberg.",
+              "why": "A major trading firm registering to trade physical power in Texas signals finance moving into energy for compute."
+            },
+            {
+              "url": "https://x.com/hyperbolic_labs/status/2127810929513423129",
+              "author": "Hyperbolic",
+              "handle": "hyperbolic_labs",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-01T17:03:53Z",
+              "summary": "Hyperbolic announces a partnership with Horizon Compute. It says Horizon's H100 and H200 clusters run on Hyperbolic as a rev-share supplier.",
+              "why": "A revenue share supply deal shows how Hyperbolic can add GPU capacity without owning every cluster."
+            },
+            {
+              "url": "https://x.com/horizon_compute/status/2127862365802959256",
+              "author": "Horizon Compute",
+              "handle": "horizon_compute",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-01T20:28:16Z",
+              "summary": "Horizon Compute says it has supplied compute on Hyperbolic since October 2025. It is now building in the US with powered land and modular data centers.",
+              "why": "Its plan for powered land and modular data centers is a supply-side model worth watching."
+            }
+          ]
+        },
+        {
+          "theme": "AI-native companies and small teams",
+          "items": [
+            {
+              "url": "https://x.com/sahilmdkr/status/2129996612827025826",
+              "author": "Sahil Mahendrakar",
+              "handle": "sahilmdkr",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-07T17:49:00Z",
+              "summary": "Sahil Mahendrakar writes about why he thinks more companies will post-train their own models. He points to Cursor, Harvey and Decagon as examples of that shift.",
+              "why": "His view that more companies will post-train their own models points to demand for post-training tools and compute."
+            },
+            {
+              "url": "https://x.com/quxiaoyin/status/2127999707112943990",
+              "author": "Xiaoyin Qu",
+              "handle": "quxiaoyin",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-02T05:34:01Z",
+              "summary": "Xiaoyin Qu predicts 2027 brings massive layoffs and the start of agent-first organizations. She argues legacy org charts and processes block AI agents.",
+              "why": "Her prediction that agent-first organizations arrive in 2027 matters for how new startups get built."
+            },
+            {
+              "url": "https://x.com/ecdsafu/status/2129971756701982938",
+              "author": "fig",
+              "handle": "ecdsafu",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-07T16:10:14Z",
+              "summary": "fig argues that AI has put invention back in the hands of small teams. It adds that crypto tackles finance and globalism, two problems worth a small team's work.",
+              "why": "The post argues that AI lets small teams invent again, including in crypto and finance."
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "intro": "Today's saves cover compute hedging, a claimed open source AI result, and fresh talk of encryption risk.",
