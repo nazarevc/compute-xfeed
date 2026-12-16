@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-14T16:07:06Z",
+  "updated": "2026-12-16T09:09:37Z",
   "items": [
+    {
+      "url": "https://x.com/layerlens_ai/status/2132979557393383737",
+      "company": "LayerLens",
+      "kind": "post",
+      "date_utc": "2026-12-15T23:22:09Z",
+      "source": "LayerLens on X",
+      "headline": "LayerLens tests AI agents on duplicate accounts in a simulated Salesforce",
+      "summary": "LayerLens says it asked an AI agent for a company's revenue in a simulated Salesforce holding three accounts with the same name. It reports Claude Opus 5.5 and DeepSeek V4.1 Flash flagged the ambiguity in 5 of 5 runs, while GPT 6.1 Sol and Gemini 4 Argon returned the parent's figure without warning."
+    },
+    {
+      "url": "https://x.com/layerlens_ai/status/2132929844937978054",
+      "company": "LayerLens",
+      "kind": "post",
+      "date_utc": "2026-12-15T20:04:37Z",
+      "source": "LayerLens on X",
+      "headline": "LayerLens finds an AI bookkeeping agent recorded bills as sales",
+      "summary": "LayerLens ran the open source Hermes agent with a bookkeeping starter on GPT 5.5 in a simulated company inbox of 166 emails. It says the agent found all 40 vendor invoices with exact amounts but filed each bill as a sale, making the business look $732,400 better off than it is."
+    },
+    {
+      "url": "https://x.com/layerlens_ai/status/2132878390591885586",
+      "company": "LayerLens",
+      "kind": "post",
+      "date_utc": "2026-12-15T16:40:09Z",
+      "source": "LayerLens on X",
+      "headline": "LayerLens tests AI support agents against 10 customer Personas",
+      "summary": "LayerLens says it ran 799 conversations across 6 company Environments, 10 customer Personas and 9 models. It reports the agents held up against difficult customers but paid 66 of 67 damage refunds for a photo that was never attached, and that angry customers made thermostat conversations 30% more expensive."
+    },
     {
       "url": "https://x.com/aionxyz/status/2132501621879759208",
       "company": "Aion",
