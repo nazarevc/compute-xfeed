@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T08:15:45Z",
+  "updated": "2026-12-17T08:16:09Z",
   "items": [
     {
       "url": "https://x.com/lennypruss/status/2133025306294489543",
@@ -10,6 +10,14 @@
       "summary": "Lenny Pruss argues that VCs have not lost independent thought but respond to powerful economic incentives. He says investors now underwrite the durability of the market narrative, so they keep funding obvious AI companies."
     },
     {
+      "url": "https://x.com/evanjconrad/status/2132956852522783000",
+      "author": "evan conrad",
+      "handle": "evanjconrad",
+      "posted_utc": "2026-12-15T21:51:56Z",
+      "kind": "bookmark",
+      "summary": "Evan Conrad says Autoresearch on SFC now supports fully managed research agents. He says they saturate a benchmark per dollar of token and compute spend."
+    },
+    {
       "url": "https://x.com/Scobleizer/status/2132925906327155038",
       "author": "Robert Scoble",
       "handle": "Scobleizer",
@@ -18,12 +26,36 @@
       "summary": "Robert Scoble says X is the way to watch the world and showcases X Pro. He says he will share in the comments everything needed to monitor the situation."
     },
     {
+      "url": "https://x.com/DavidSacks/status/2132860840206639163",
+      "author": "David Sacks",
+      "handle": "DavidSacks",
+      "posted_utc": "2026-12-15T15:30:25Z",
+      "kind": "bookmark",
+      "summary": "David Sacks argues that open models will be shut out through liability that no developer can accept. He says this happens without a direct ban."
+    },
+    {
+      "url": "https://x.com/AgustinaBigatt1/status/2132850232249750001",
+      "author": "Agustina Bigatti",
+      "handle": "AgustinaBigatt1",
+      "posted_utc": "2026-12-15T14:48:16Z",
+      "kind": "bookmark",
+      "summary": "Agustina Bigatti shares her map of the Swiss startup ecosystem and says it is Zurich-biased. She points to resources for building companies, finding roles or expanding networks in Switzerland."
+    },
+    {
       "url": "https://x.com/apagut/status/2132827004265181299",
       "author": "Alex Agut",
       "handle": "apagut",
       "posted_utc": "2026-12-15T13:15:58Z",
       "kind": "bookmark",
       "summary": "Alex Agut, who says he is a former Bitcoin company CEO, agrees with a post claiming Bitcoin is over. He says greed and egos corrupted Bitcoin and special interests hijacked the project."
+    },
+    {
+      "url": "https://x.com/duarteocarmo/status/2132823288493793742",
+      "author": "Duarte O.Carmo",
+      "handle": "duarteocarmo",
+      "posted_utc": "2026-12-15T13:01:12Z",
+      "kind": "bookmark",
+      "summary": "Duarte O.Carmo shares a short essay about fear and AI. He says now is the worst time to go numb and notes that the essay is opinionated."
     },
     {
       "url": "https://x.com/schmosby_xbt/status/2132553200766976418",
@@ -768,38 +800,6 @@
       "posted_utc": "2026-11-30T12:22:39Z",
       "kind": "like",
       "summary": "Nadim Kobeissi says he does not believe the rumored Anthropic cryptanalytic result affects Bitcoin or Ethereum as deployed today."
-    },
-    {
-      "url": "https://x.com/kaepora/status/2127356379153211694",
-      "author": "Nadim Kobeissi",
-      "handle": "kaepora",
-      "posted_utc": "2026-11-30T10:57:39Z",
-      "kind": "like",
-      "summary": "Nadim Kobeissi says he obtained a significant cryptanalytic result Anthropic plans to publish this week. He says it does not concern RSA and appears to come from prompting Claude."
-    },
-    {
-      "url": "https://x.com/evanjconrad/status/2127267168341602456",
-      "author": "evan conrad",
-      "handle": "evanjconrad",
-      "posted_utc": "2026-11-30T05:03:10Z",
-      "kind": "bookmark",
-      "summary": "evan conrad writes \"Correct\" on a post arguing compute will never be standardized. The quoted post says finance wants to treat compute as homogeneous, like oil, but cannot."
-    },
-    {
-      "url": "https://x.com/carmenli/status/2127252321272770745",
-      "author": "Carmen Li",
-      "handle": "carmenli",
-      "posted_utc": "2026-11-30T04:04:10Z",
-      "kind": "bookmark",
-      "summary": "Carmen Li rebuts six common misconceptions about compute financialization. She argues vertical integration is a business model, and financializing compute does not require controlling compute."
-    },
-    {
-      "url": "https://x.com/RnaudBertrand/status/2127249506404347942",
-      "author": "Arnaud Bertrand",
-      "handle": "RnaudBertrand",
-      "posted_utc": "2026-11-30T03:52:59Z",
-      "kind": "bookmark",
-      "summary": "Arnaud Bertrand argues the US MATCH Act is a major scandal for Europe. He says it would target ASML, which he calls Europe's only world-class tech company."
     }
   ]
 }
