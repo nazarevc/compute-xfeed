@@ -1,6 +1,145 @@
 {
-  "updated": "2026-12-16T08:35:33Z",
+  "updated": "2026-12-17T08:33:56Z",
   "digests": [
+    {
+      "date": "2026-12-17",
+      "intro": "New saves cover research agents, open model liability, GPU clouds and Swiss startups. Older picks on AI research, GPU rentals, Bitcoin and cryptography fill out the day.",
+      "sections": [
+        {
+          "theme": "AI research agents and open models",
+          "items": [
+            {
+              "url": "https://x.com/evanjconrad/status/2132956852522783000",
+              "author": "evan conrad",
+              "handle": "evanjconrad",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-15T21:51:56Z",
+              "summary": "Evan Conrad says Autoresearch on SFC now supports fully managed research agents. He says they saturate a benchmark per dollar of token and compute spend.",
+              "why": "Managed research agents tuned for benchmark results per dollar could change how teams budget AI research spend."
+            },
+            {
+              "url": "https://x.com/DavidSacks/status/2132860840206639163",
+              "author": "David Sacks",
+              "handle": "DavidSacks",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-15T15:30:25Z",
+              "summary": "David Sacks argues that open models will be shut out through liability that no developer can accept. He says this happens without a direct ban.",
+              "why": "His warning that liability rules could shut out open models without a ban flags a policy risk."
+            },
+            {
+              "url": "https://x.com/theworldlabs/status/2130362451237748764",
+              "author": "World Labs",
+              "handle": "theworldlabs",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-08T18:02:43Z",
+              "summary": "World Labs published a full technical report on Atlas, its model for reconstructing and generating 3D worlds. It says it will open-source the model weights in early 2027.",
+              "why": "A planned open-weight release of Atlas could shape the 3D world model space."
+            },
+            {
+              "url": "https://x.com/AndrewCurran_/status/2130100890073956827",
+              "author": "Andrew Curran",
+              "handle": "AndrewCurran_",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-08T00:43:22Z",
+              "summary": "Andrew Curran says an anonymous researcher claims to have solved essentially all the major open problems in number theory. He says Claude may have helped find a novel approach.",
+              "why": "If the claim holds, it would signal fast progress in AI-assisted mathematics."
+            }
+          ]
+        },
+        {
+          "theme": "GPU cloud landscape and rental setups",
+          "items": [
+            {
+              "url": "https://x.com/yachty66/status/2129906981846622405",
+              "author": "Max Hager",
+              "handle": "yachty66",
+              "kind": "like",
+              "posted_utc": "2026-12-07T11:52:50Z",
+              "summary": "Max Hager shares a post titled part 2 of how he sees every big GPU cloud company. The post text links to images only.",
+              "why": "A second look at the big GPU cloud companies helps compare the compute suppliers investors watch."
+            },
+            {
+              "url": "https://x.com/zjasper/status/2128948715868365162",
+              "author": "Jasper",
+              "handle": "zjasper",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-04T20:25:02Z",
+              "summary": "Jasper promotes a piece by engineer Bikram Nehra. It explains what renters still share on a single H100 across four setups.",
+              "why": "Real H100 sharing setups help judge the economics of renting GPUs."
+            }
+          ]
+        },
+        {
+          "theme": "Bitcoin sentiment",
+          "items": [
+            {
+              "url": "https://x.com/VinnyLingham/status/2129204441387520104",
+              "author": "Vinny Lingham",
+              "handle": "VinnyLingham",
+              "kind": "like",
+              "posted_utc": "2026-12-05T13:21:12Z",
+              "summary": "Vinny Lingham replies that one big blow up could retest $20k for Bitcoin. He responds to a post on Bitcoin falling below prior cycle highs.",
+              "why": "A well-known crypto investor names a possible downside level for Bitcoin."
+            },
+            {
+              "url": "https://x.com/Axel_bitblaze69/status/2129128731835093155",
+              "author": "Axel Bitblaze 🪓",
+              "handle": "Axel_bitblaze69",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-05T08:20:21Z",
+              "summary": "Axel Bitblaze lays out a Bitcoin risk reward case. He cites 18% risk against 3:1 upside to the 200-week average and says he is laddering in.",
+              "why": "It gives a concrete risk and reward case that one trader uses for buying Bitcoin."
+            },
+            {
+              "url": "https://x.com/seedphrase/status/2129126313248034892",
+              "author": "seedphrase",
+              "handle": "seedphrase",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-05T08:10:44Z",
+              "summary": "seedphrase argues that Bitcoin's principles are falling apart as people discuss freezing Satoshi's coins. He says he sold his last BTC this year and favors other protocols.",
+              "why": "It shows how talk of freezing Satoshi's coins shakes one holder's trust in Bitcoin's principles."
+            }
+          ]
+        },
+        {
+          "theme": "Cryptography risk",
+          "items": [
+            {
+              "url": "https://x.com/log4j/status/2128493943587250283",
+              "author": "log4j",
+              "handle": "log4j",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-03T14:17:56Z",
+              "summary": "log4j predicts a novel index calculus attack explains the anonymous lab's RSA and ECC discovery. He points to past exTNFS progress on pairings.",
+              "why": "The post offers a technical guess about the anonymous lab's RSA and ECC claim."
+            },
+            {
+              "url": "https://x.com/kaepora/status/2127377768606232665",
+              "author": "Nadim Kobeissi",
+              "handle": "kaepora",
+              "kind": "like",
+              "posted_utc": "2026-11-30T12:22:39Z",
+              "summary": "Nadim Kobeissi says he does not believe the rumored Anthropic cryptanalytic result affects Bitcoin or Ethereum as deployed today.",
+              "why": "A cryptographer says the rumored result does not affect Bitcoin or Ethereum as deployed today."
+            }
+          ]
+        },
+        {
+          "theme": "European startup ecosystems",
+          "items": [
+            {
+              "url": "https://x.com/AgustinaBigatt1/status/2132850232249750001",
+              "author": "Agustina Bigatti",
+              "handle": "AgustinaBigatt1",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-15T14:48:16Z",
+              "summary": "Agustina Bigatti shares her map of the Swiss startup ecosystem and says it is Zurich-biased. She points to resources for building companies, finding roles or expanding networks in Switzerland.",
+              "why": "A map of Swiss startup resources helps track founders and networks in a European market."
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "intro": "New saves question Bitcoin's momentum and VC incentives in AI. Older picks on compute markets and AI-native companies fill out the day.",
