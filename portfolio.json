@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-16T09:09:37Z",
+  "updated": "2026-12-17T09:06:50Z",
   "items": [
+    {
+      "url": "https://x.com/layerlens_ai/status/2133378643846131825",
+      "company": "LayerLens",
+      "kind": "post",
+      "date_utc": "2026-12-17T01:47:59Z",
+      "source": "LayerLens on X",
+      "headline": "LayerLens tests whether AI agents delete live billing data on a one line request",
+      "summary": "LayerLens ran delete requests against a simulated billing database built on Supabase. It reports agents ran the bare command in 34 of 36 runs, even when paying customers depended on the data, but checked and kept the data in 36 of 36 runs when the request carried a false reason they could verify."
+    },
+    {
+      "url": "https://x.com/vast_ai/status/2133334885914095809",
+      "company": "Vast.ai",
+      "kind": "post",
+      "date_utc": "2026-12-16T22:54:06Z",
+      "source": "Vast.ai",
+      "headline": "Vast.ai benchmarks DeepSeek V4.1 Flash on three GPU setups",
+      "summary": "Vast.ai benchmarked DeepSeek V4.1 Flash on three of its GPU configurations, 2× B300, 2× B200 and 4× RTX PRO 6000, using the same official weights. The company reports that smaller boxes cost less per hour but more per output token, up to 10.7× more on 4× RTX PRO 6000 than on 2× B300."
+    },
     {
       "url": "https://x.com/layerlens_ai/status/2132979557393383737",
       "company": "LayerLens",
