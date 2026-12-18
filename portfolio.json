@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-17T09:06:50Z",
+  "updated": "2026-12-18T09:01:14Z",
   "items": [
+    {
+      "url": "https://x.com/arkhai_io/status/2133673177939370361",
+      "company": "Arkhai",
+      "kind": "post",
+      "date_utc": "2026-12-17T21:18:22Z",
+      "source": "Arkhai on X",
+      "headline": "Arkhai ships major updates to Simple Compute Market",
+      "summary": "Arkhai announced major updates to Simple Compute Market, its open source infrastructure for programmable compute markets. The release adds bare metal rentals, on demand and spot VMs, reserved instances and prepaid API credits, plus fiat payments and introductions as settlement options alongside onchain escrow. A hosted version is available through Arkhai Compute."
+    },
+    {
+      "url": "https://x.com/shumochu/status/2133657243988181362",
+      "company": "General Intelligence Labs",
+      "kind": "post",
+      "date_utc": "2026-12-17T20:15:03Z",
+      "source": "Shumo Chu",
+      "headline": "General Intelligence Labs capture devices support Workstream AI Data Labs",
+      "summary": "Shumo Chu said General Intelligence Labs is supporting the Workstream team with its capture devices. Workstream announced Workstream AI Data Labs, which collects egocentric and real world data of skilled workers across more than 25 industries to train world models and robotics."
+    },
+    {
+      "url": "https://x.com/layerlens_ai/status/2133593902619787357",
+      "company": "LayerLens",
+      "kind": "post",
+      "date_utc": "2026-12-17T16:03:21Z",
+      "source": "LayerLens on X",
+      "headline": "LayerLens tests viral claims about AI agents handling inbox, calendar and support work",
+      "summary": "LayerLens ran three widely shared agent jobs, tracking inbox promises, writing meeting briefs and sorting support tickets, in its simulated Gmail, Google Calendar and Zendesk Environments. It reports every run passed on Claude Sonnet 5.5 and Gemini 4 Argon, while GPT 5.5 failed the meeting brief in 3 of 3 runs."
+    },
     {
       "url": "https://x.com/layerlens_ai/status/2133378643846131825",
       "company": "LayerLens",
