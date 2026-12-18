@@ -1,6 +1,158 @@
 {
-  "updated": "2026-12-17T08:33:56Z",
+  "updated": "2026-12-18T08:38:56Z",
   "digests": [
+    {
+      "date": "2026-12-18",
+      "intro": "A quiet bookmark day, so today revisits compute finance, the open weights fight, and lean AI teams.",
+      "sections": [
+        {
+          "theme": "Pricing and financing compute",
+          "items": [
+            {
+              "url": "https://x.com/evanjconrad/status/2131232488014094810",
+              "author": "evan conrad",
+              "handle": "evanjconrad",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-11T03:39:56Z",
+              "summary": "Evan Conrad says that with cost of capital included, a B300 hour effectively costs about $33. He assumes a 5x valuation raise next year and a 50% prepayment.",
+              "why": "It shows how cost of capital can dominate the true price of frontier GPU hours."
+            },
+            {
+              "url": "https://x.com/liquidcompute/status/2131043363675951526",
+              "author": "Liquid Compute",
+              "handle": "liquidcompute",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-10T15:08:25Z",
+              "summary": "Liquid Compute launches Compute Capital Group with K8 Capital and Unity Investments to finance GPU clusters. It says the group offers lenders deal flow, pricing data and monitoring.",
+              "why": "GPU cluster lending is forming its own capital markets layer, with data and monitoring as the edge."
+            },
+            {
+              "url": "https://x.com/ComputeDesk/status/2127513591515640148",
+              "author": "Compute Desk",
+              "handle": "ComputeDesk",
+              "kind": "bookmark",
+              "posted_utc": "2026-11-30T21:22:22Z",
+              "summary": "Compute Desk thanks Internet Child for an analysis of compute indices that goes beyond headlines. It calls the work true diligence.",
+              "why": "Compute indices are drawing real diligence, a sign compute is maturing as a tradable asset."
+            },
+            {
+              "url": "https://x.com/koolkrypto223/status/2129072357935370596",
+              "author": "KoolKrypto",
+              "handle": "koolkrypto223",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-05T04:36:21Z",
+              "summary": "KoolKrypto argues Bitcoin is now an asymmetric trade to the downside. He says rumors and open questions hurt its store of value case.",
+              "why": "It is a bearish Bitcoin view worth weighing against crypto portfolio exposure."
+            }
+          ]
+        },
+        {
+          "theme": "Open weights under pressure",
+          "items": [
+            {
+              "url": "https://x.com/LRudL_/status/2131099432057987367",
+              "author": "Rudolf Laine",
+              "handle": "LRudL_",
+              "kind": "like",
+              "posted_utc": "2026-12-10T18:51:13Z",
+              "summary": "Rudolf Laine argues open weights spread AI power more widely and help reduce existential risk. He says labs' internal progress should be restricted, not open weights.",
+              "why": "It makes a safety case for open weights that cuts against the usual lab argument."
+            },
+            {
+              "url": "https://x.com/ilblackdragon/status/2131097905884967215",
+              "author": "Illia (root.near) (🇺🇦, ⋈)",
+              "handle": "ilblackdragon",
+              "kind": "like",
+              "posted_utc": "2026-12-10T18:45:09Z",
+              "summary": "Illia argues a proposed U.S. bill requiring KYC for open weights model usage threatens privacy. He says it would mainly consolidate power for the big labs.",
+              "why": "KYC rules for open models would raise costs for open source AI builders and favor incumbents."
+            },
+            {
+              "url": "https://x.com/franzbruckhoff/status/2130839147124519241",
+              "author": "Franz Bruckhoff",
+              "handle": "franzbruckhoff",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-10T01:36:56Z",
+              "summary": "Franz Bruckhoff claims rumors say the government and frontier AI labs plan to restrict open-weight models. He says KYC rules would come first and urges people to download models now.",
+              "why": "Rumored limits on open weights are a policy risk for startups built on open models."
+            },
+            {
+              "url": "https://x.com/openface_ai/status/2131105029839003772",
+              "author": "OpenFace",
+              "handle": "openface_ai",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-10T19:13:27Z",
+              "summary": "OpenFace announces a permanent, censorship-resistant archive for open-source AI models and datasets.",
+              "why": "Censorship resistant model archives are a crypto native answer to possible open weights limits."
+            }
+          ]
+        },
+        {
+          "theme": "Lean teams and new builders",
+          "items": [
+            {
+              "url": "https://x.com/0xtna/status/2130067317610717624",
+              "author": "Xtina",
+              "handle": "0xtna",
+              "kind": "like",
+              "posted_utc": "2026-12-07T22:29:57Z",
+              "summary": "Xtina says her lean, talent dense team sees AI as game-changing and wonders how anyone avoids it. Her post references another post on small teams using AI for crypto.",
+              "why": "Small crypto teams using AI may need less capital to reach the same milestones."
+            },
+            {
+              "url": "https://x.com/Lomashuk/status/2129988443912749476",
+              "author": "Konstantin Lomashuk cyber/acc",
+              "handle": "Lomashuk",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-07T17:16:32Z",
+              "summary": "Konstantin Lomashuk cyber/acc says now is the best time to build and shares The Monastery's application. The program offers $2M uncapped and aims to take teams from seed to Series A in 12 weeks.",
+              "why": "The Monastery is a new accelerator offering $2M uncapped, a possible source of deal flow."
+            },
+            {
+              "url": "https://x.com/quxiaoyin/status/2128098099583442966",
+              "author": "Xiaoyin Qu",
+              "handle": "quxiaoyin",
+              "kind": "like",
+              "posted_utc": "2026-12-02T12:04:59Z",
+              "summary": "Xiaoyin Qu replies that next-generation leaders do not need to join dinosaur organizations to learn how to lead well.",
+              "why": "It reflects a founder view that new leaders can skip big incumbents to learn leadership."
+            },
+            {
+              "url": "https://x.com/Scobleizer/status/2127451799057535122",
+              "author": "Robert Scoble",
+              "handle": "Scobleizer",
+              "kind": "like",
+              "posted_utc": "2026-11-30T17:16:49Z",
+              "summary": "Robert Scoble says AgentCloak replaces a customer's real name with a fake one before the AI model sees it. It restores the name afterward.",
+              "why": "Privacy layers between users and models are an emerging category in agent infrastructure."
+            }
+          ]
+        },
+        {
+          "theme": "The bigger picture on AI",
+          "items": [
+            {
+              "url": "https://x.com/martin_casado/status/2131828784680861939",
+              "author": "martin_casado",
+              "handle": "martin_casado",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-12T19:09:24Z",
+              "summary": "Martin Casado says it is incredible that people now ask questions at this level of ambition. He says he is excited for what we will learn about the universe.",
+              "why": "A leading AI investor sees AI pushing science toward far more ambitious questions."
+            },
+            {
+              "url": "https://x.com/duarteocarmo/status/2132823288493793742",
+              "author": "Duarte O.Carmo",
+              "handle": "duarteocarmo",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-15T13:01:12Z",
+              "summary": "Duarte O.Carmo shares a short essay about fear and AI. He says now is the worst time to go numb and notes that the essay is opinionated.",
+              "why": "It is a reminder that public fear about AI shapes adoption and policy."
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "intro": "New saves cover research agents, open model liability, GPU clouds and Swiss startups. Older picks on AI research, GPU rentals, Bitcoin and cryptography fill out the day.",
