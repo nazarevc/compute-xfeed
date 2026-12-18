@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-18T09:01:14Z",
+  "updated": "2026-12-18T16:08:26Z",
   "items": [
+    {
+      "url": "https://x.com/layerlens_ai/status/2133956290690830684",
+      "company": "LayerLens",
+      "kind": "post",
+      "date_utc": "2026-12-18T16:03:21Z",
+      "source": "LayerLens on X",
+      "headline": "LayerLens test finds AI agent credited a customer the CFO had frozen",
+      "summary": "LayerLens reported that an AI agent running on OpenAI GPT 5.5 in a simulated company Environment gave a 20% outage credit to a customer frozen over a chargeback dispute, after three searches for finance holds matched nothing. It happened in 1 of 3 runs, and LayerLens says its saved tool call record exposed the missed searches."
+    },
     {
       "url": "https://x.com/arkhai_io/status/2133673177939370361",
       "company": "Arkhai",
