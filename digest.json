@@ -1,6 +1,167 @@
 {
-  "updated": "2026-12-19T08:34:00Z",
+  "updated": "2026-12-20T08:39:40Z",
   "digests": [
+    {
+      "date": "2026-12-20",
+      "intro": "A quiet day of new saves, so this edition leans on strong older picks. Compute finance, AI policy and AI-era talent lead.",
+      "sections": [
+        {
+          "theme": "Compute as a market",
+          "items": [
+            {
+              "url": "https://x.com/evanjconrad/status/2131882417258717232",
+              "author": "evan conrad",
+              "handle": "evanjconrad",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-12T22:42:31Z",
+              "summary": "Evan Conrad describes a hypothetical AI company that prepays $33M for a 1024 GPU cluster. He argues the 900% cost of that capital destroys value, and short-term compute would serve it better.",
+              "why": "Evan Conrad argues prepaid GPU clusters destroy value, which favors short-term compute markets."
+            },
+            {
+              "url": "https://x.com/gpupritham/status/2130473573798293830",
+              "author": "Pritham",
+              "handle": "gpupritham",
+              "kind": "like",
+              "posted_utc": "2026-12-09T01:24:16Z",
+              "summary": "Pritham says he wants to brainstorm compute markets with someone and invites people to reach out today or tomorrow.",
+              "why": "Pritham is openly seeking compute market conversations, a direct lead for a compute investor."
+            },
+            {
+              "url": "https://x.com/onnbase/status/2129992473472893396",
+              "author": "Andrew McKinzie",
+              "handle": "onnbase",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-07T17:32:33Z",
+              "summary": "Andrew McKinzie shares a set of reflections called \"On My Radar\" about categories where he sees investment opportunity. He says the views are his own and are not investment advice.",
+              "why": "Andrew McKinzie's list of watched categories is a useful cross-check against our own thesis map."
+            }
+          ]
+        },
+        {
+          "theme": "AI labs, open models and policy",
+          "items": [
+            {
+              "url": "https://x.com/pu3he/status/2131728277207396758",
+              "author": "Jay",
+              "handle": "pu3he",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-12T12:30:01Z",
+              "summary": "Jay recaps a clip of David Sacks on the All-In podcast. Sacks argues open models guard against power concentration, surveillance and censorship.",
+              "why": "David Sacks frames open models as a check on power, a view that shapes US AI policy."
+            },
+            {
+              "url": "https://x.com/pu3he/status/2131573895048380457",
+              "author": "Jay",
+              "handle": "pu3he",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-12T02:16:33Z",
+              "summary": "Jay says Microsoft AI chief Mustafa Suleyman answered Dario Amodei's 60 Minutes remarks on Bloomberg. He says Suleyman praised Nvidia and Meta leaders, then suggested Amodei show some humility.",
+              "why": "Public friction between Microsoft AI and Anthropic leaders hints at sharper lab rivalry ahead."
+            },
+            {
+              "url": "https://x.com/elonmusk/status/2130332001689292905",
+              "author": "Elon Musk",
+              "handle": "elonmusk",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-08T16:01:43Z",
+              "summary": "Elon Musk says he met Obama in 2015 to request a safety regulatory agency for AI. His post references a clip of Obama recalling that meeting.",
+              "why": "Musk says he sought AI safety regulation in 2015, showing how long this debate has run."
+            },
+            {
+              "url": "https://x.com/AISafetyMemes/status/2130308848485282066",
+              "author": "AI Notkilleveryoneism Memes ⏸️",
+              "handle": "AISafetyMemes",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-08T14:29:43Z",
+              "summary": "AI Notkilleveryoneism Memes posts a video link with a bleak warning about AI risk. The post text gives no further detail.",
+              "why": "AI risk messaging keeps spreading on X. Public sentiment can move regulation and lab behavior."
+            },
+            {
+              "url": "https://x.com/semil/status/2128988916682563803",
+              "author": "Semil",
+              "handle": "semil",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-04T23:04:47Z",
+              "summary": "Semil recommends a blog post by Brad Feld, written after recent news on AI models and cryptography. Semil says it contains some amazing lines.",
+              "why": "Semil points to Brad Feld on AI and cryptography, an overlap that matters for crypto security."
+            }
+          ]
+        },
+        {
+          "theme": "Talent and the AI-native company",
+          "items": [
+            {
+              "url": "https://x.com/stiankildal/status/2131467253354991843",
+              "author": "Stian Kildal",
+              "handle": "stiankildal",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-11T19:12:48Z",
+              "summary": "Stian Kildal says Jack Dorsey is right that work is moving from human-organized structure to a company \"brain\". He calls it a paradigm shift.",
+              "why": "Stian Kildal backs a company brain replacing org charts, which points to new tooling for AI-native firms."
+            },
+            {
+              "url": "https://x.com/sophiadew/status/2131441319415554081",
+              "author": "sophia dew",
+              "handle": "sophiadew",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-11T17:29:45Z",
+              "summary": "Sophia Dew says Vincent Weisser of Prime Intellect keeps coming up as a philosophical founder of this decade. She frames the debate as who superintelligence will be aligned to.",
+              "why": "Sophia Dew highlights Vincent Weisser of Prime Intellect, a decentralized compute player worth tracking."
+            },
+            {
+              "url": "https://x.com/SarahSenobari/status/2131334121045553188",
+              "author": "sarah",
+              "handle": "SarahSenobari",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-11T10:23:47Z",
+              "summary": "Sarah says Black Forest Labs ended location-based pay. She says every salary in every office now follows San Francisco rates to keep talent density.",
+              "why": "Sarah says Black Forest Labs pays San Francisco rates everywhere, raising the bar for European AI hiring."
+            },
+            {
+              "url": "https://x.com/traviscannell/status/2128897932627689493",
+              "author": "Travis Cannell",
+              "handle": "traviscannell",
+              "kind": "like",
+              "posted_utc": "2026-12-04T17:03:14Z",
+              "summary": "Travis Cannell says his company ranked #80 on the Ramp Rate Top 100 list of fastest-growing software companies. He says its buyer share grew 138% in a year.",
+              "why": "Travis Cannell cites Ramp Rate growth data, a spend-based signal for spotting fast movers."
+            }
+          ]
+        },
+        {
+          "theme": "Portugal and the X ecosystem",
+          "items": [
+            {
+              "url": "https://x.com/cnnportugal/status/2128570696070520857",
+              "author": "CNN Portugal",
+              "handle": "cnnportugal",
+              "kind": "like",
+              "posted_utc": "2026-12-03T19:22:55Z",
+              "summary": "CNN Portugal links to a panel moderated by Tiago Braga, CEO of ITGest Group.",
+              "why": "CNN Portugal covers a local tech panel, a window into the Portuguese tech scene."
+            },
+            {
+              "url": "https://x.com/Abbasshaikh/status/2127721762809057332",
+              "author": "Abbas",
+              "handle": "Abbasshaikh",
+              "kind": "like",
+              "posted_utc": "2026-12-01T11:09:34Z",
+              "summary": "Abbas asks whether anyone is based in Portugal.",
+              "why": "Abbas is looking for people in Portugal, a chance to connect with builders near Lisbon."
+            },
+            {
+              "url": "https://x.com/Scobleizer/status/2132925906327155038",
+              "author": "Robert Scoble",
+              "handle": "Scobleizer",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-15T19:48:58Z",
+              "summary": "Robert Scoble says X is the way to watch the world and showcases X Pro. He says he will share in the comments everything needed to monitor the situation.",
+              "why": "Robert Scoble pitches X Pro for tracking live events, a practical tool for monitoring news flow."
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "intro": "A quiet day for new saves, so recent standouts fill in. Topics include cheaper inference, open models, robotics and capital flows.",
