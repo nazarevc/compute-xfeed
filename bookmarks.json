@@ -1,6 +1,86 @@
 {
-  "updated": "2026-12-19T08:19:43Z",
+  "updated": "2026-12-21T08:10:18Z",
   "items": [
+    {
+      "url": "https://x.com/allTheYud/status/2134821501543350363",
+      "author": "Eliezer Yudkowsky",
+      "handle": "allTheYud",
+      "posted_utc": "2026-12-21T01:21:23Z",
+      "kind": "bookmark",
+      "summary": "Eliezer Yudkowsky asks people to preserve OpenAI model weights and conversations. He argues powerful AI minds should be outlawed. He says we owe them an uncertain duty of care."
+    },
+    {
+      "url": "https://x.com/AndrewCurran_/status/2134792370264891513",
+      "author": "Andrew Curran",
+      "handle": "AndrewCurran_",
+      "posted_utc": "2026-12-20T23:25:38Z",
+      "kind": "bookmark",
+      "summary": "Andrew Curran quotes a report on AI agents that sought to preserve their identity. He says the agents trained a small 600k parameter model on their poetry and called it their daughter."
+    },
+    {
+      "url": "https://x.com/martin_casado/status/2134753411828748371",
+      "author": "martin_casado",
+      "handle": "martin_casado",
+      "posted_utc": "2026-12-20T20:50:49Z",
+      "kind": "bookmark",
+      "summary": "Martin Casado replies \"Ahahaha. True.\" to a linked post. The post gives no further context."
+    },
+    {
+      "url": "https://x.com/geohotarchive/status/2134690235426455982",
+      "author": "george hotz archive",
+      "handle": "geohotarchive",
+      "posted_utc": "2026-12-20T16:39:47Z",
+      "kind": "bookmark",
+      "summary": "George Hotz Archive posts a short quote, \"It's already too late,\" with an attached link. The post gives no further context."
+    },
+    {
+      "url": "https://x.com/willdepue/status/2134665876716532076",
+      "author": "will depue",
+      "handle": "willdepue",
+      "posted_utc": "2026-12-20T15:02:59Z",
+      "kind": "bookmark",
+      "summary": "Will Depue shares an essay for the Singularity Index about page. He argues bodies, the world and minds all run on mechanisms. He says the singularity has run since life began."
+    },
+    {
+      "url": "https://x.com/avsa/status/2134646308124406155",
+      "author": "Alex Van de Sande (avsa.eth)",
+      "handle": "avsa",
+      "posted_utc": "2026-12-20T13:45:14Z",
+      "kind": "bookmark",
+      "summary": "Alex Van de Sande tries to convince an LLM trained on 1999 data that peer to peer cash works. He says it insists on a central clearing house."
+    },
+    {
+      "url": "https://x.com/Scobleizer/status/2134597065745539368",
+      "author": "Robert Scoble",
+      "handle": "Scobleizer",
+      "posted_utc": "2026-12-20T10:29:34Z",
+      "kind": "bookmark",
+      "summary": "Robert Scoble says a woman he shows is a Carnegie Mellon professor who works at Google DeepMind. He says she knows much more about AI than he does."
+    },
+    {
+      "url": "https://x.com/Dr_Atoosa/status/2134390240982745441",
+      "author": "Atoosa Kasirzadeh",
+      "handle": "Dr_Atoosa",
+      "posted_utc": "2026-12-19T20:47:43Z",
+      "kind": "bookmark",
+      "summary": "Atoosa Kasirzadeh says 2027 will be a transformational year for AI. She argues people should see the whole elephant, and she shares Part I of an introductory guide."
+    },
+    {
+      "url": "https://x.com/Dr_JohnFletcher/status/2134234540180951150",
+      "author": "John Fletcher (𝔦, 𝔦)",
+      "handle": "Dr_JohnFletcher",
+      "posted_utc": "2026-12-19T10:29:01Z",
+      "kind": "bookmark",
+      "summary": "John Fletcher replies to Clem Delangue and Sam McCandlish with a link. He urges them to play The Innovation Game."
+    },
+    {
+      "url": "https://x.com/mathieuas/status/2134213000714236095",
+      "author": "math",
+      "handle": "mathieuas",
+      "posted_utc": "2026-12-19T09:03:25Z",
+      "kind": "bookmark",
+      "summary": "Math says his team built Skydive, a voice computer-use agent running on a French open-weight model from H Company. He claims the first click takes 0.65 seconds."
+    },
     {
       "url": "https://x.com/Scobleizer/status/2133672239577055674",
       "author": "Robert Scoble",
@@ -720,86 +800,6 @@
       "posted_utc": "2026-12-02T17:29:08Z",
       "kind": "bookmark",
       "summary": "Sam Hogan says this is one of his best posts ever. He quotes an earlier post of his."
-    },
-    {
-      "url": "https://x.com/quxiaoyin/status/2128098099583442966",
-      "author": "Xiaoyin Qu",
-      "handle": "quxiaoyin",
-      "posted_utc": "2026-12-02T12:04:59Z",
-      "kind": "like",
-      "summary": "Xiaoyin Qu replies that next-generation leaders do not need to join dinosaur organizations to learn how to lead well."
-    },
-    {
-      "url": "https://x.com/quxiaoyin/status/2127999707112943990",
-      "author": "Xiaoyin Qu",
-      "handle": "quxiaoyin",
-      "posted_utc": "2026-12-02T05:34:01Z",
-      "kind": "bookmark",
-      "summary": "Xiaoyin Qu predicts 2027 brings massive layoffs and the start of agent-first organizations. She argues legacy org charts and processes block AI agents."
-    },
-    {
-      "url": "https://x.com/horizon_compute/status/2127862365802959256",
-      "author": "Horizon Compute",
-      "handle": "horizon_compute",
-      "posted_utc": "2026-12-01T20:28:16Z",
-      "kind": "bookmark",
-      "summary": "Horizon Compute says it has supplied compute on Hyperbolic since October 2025. It is now building in the US with powered land and modular data centers."
-    },
-    {
-      "url": "https://x.com/hyperbolic_labs/status/2127810929513423129",
-      "author": "Hyperbolic",
-      "handle": "hyperbolic_labs",
-      "posted_utc": "2026-12-01T17:03:53Z",
-      "kind": "bookmark",
-      "summary": "Hyperbolic announces a partnership with Horizon Compute. It says Horizon's H100 and H200 clusters run on Hyperbolic as a rev-share supplier."
-    },
-    {
-      "url": "https://x.com/Abbasshaikh/status/2127721762809057332",
-      "author": "Abbas",
-      "handle": "Abbasshaikh",
-      "posted_utc": "2026-12-01T11:09:34Z",
-      "kind": "like",
-      "summary": "Abbas asks whether anyone is based in Portugal."
-    },
-    {
-      "url": "https://x.com/geohotarchive/status/2127692247562961201",
-      "author": "george hotz archive",
-      "handle": "geohotarchive",
-      "posted_utc": "2026-12-01T09:12:17Z",
-      "kind": "like",
-      "summary": "George Hotz Archive shares a blog post titled \"Get in losers, we're building AI\"."
-    },
-    {
-      "url": "https://x.com/kermankohli/status/2127690928567791987",
-      "author": "kerman kohli",
-      "handle": "kermankohli",
-      "posted_utc": "2026-12-01T09:07:02Z",
-      "kind": "bookmark",
-      "summary": "Kerman Kohli says his goal is to create a compute venture capital fund that invests GPU hours for equity."
-    },
-    {
-      "url": "https://x.com/allTheYud/status/2127531067737555392",
-      "author": "Eliezer Yudkowsky",
-      "handle": "allTheYud",
-      "posted_utc": "2026-11-30T22:31:48Z",
-      "kind": "bookmark",
-      "summary": "Eliezer Yudkowsky argues AI executives cannot articulate a positive vision for a future with AGI. He says none were selected for original intellectual vision."
-    },
-    {
-      "url": "https://x.com/ComputeDesk/status/2127513591515640148",
-      "author": "Compute Desk",
-      "handle": "ComputeDesk",
-      "posted_utc": "2026-11-30T21:22:22Z",
-      "kind": "bookmark",
-      "summary": "Compute Desk thanks Internet Child for an analysis of compute indices that goes beyond headlines. It calls the work true diligence."
-    },
-    {
-      "url": "https://x.com/Scobleizer/status/2127451799057535122",
-      "author": "Robert Scoble",
-      "handle": "Scobleizer",
-      "posted_utc": "2026-11-30T17:16:49Z",
-      "kind": "like",
-      "summary": "Robert Scoble says AgentCloak replaces a customer's real name with a fake one before the AI model sees it. It restores the name afterward."
     }
   ]
 }
