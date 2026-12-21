@@ -1,6 +1,60 @@
 {
-  "updated": "2026-12-18T16:08:26Z",
+  "updated": "2026-12-21T09:04:33Z",
   "items": [
+    {
+      "url": "https://layerlens.ai/blog/what-it-costs-to-test-an-ai-agent",
+      "company": "LayerLens",
+      "kind": "release",
+      "date_utc": "2026-12-20T16:00:00Z",
+      "source": "LayerLens",
+      "headline": "LayerLens publishes a cost model for testing AI agents",
+      "summary": "LayerLens published a guide comparing the cost of building, skipping or buying AI agent testing. Its build model, priced from US government wage data, hiring costs and cloud prices, estimates a team of 7 needs about 9 months before the first agent is tested and $1.5M to $1.9M over 2 years."
+    },
+    {
+      "url": "https://x.com/hublabs/status/2134464971623063746",
+      "company": "Hub",
+      "kind": "post",
+      "date_utc": "2026-12-20T01:44:40Z",
+      "source": "X",
+      "headline": "Hub introduces HubWorld, a world perception model for robotics data",
+      "summary": "Hub introduced HubWorld, a model that reconstructs metric 3D head pose and hands from a single camera, aimed at turning human video into robot training data. Hub reports 16.09 mm hand accuracy from mono video, surpassing prior stereo only models, 7.22 mm head tracking, and a first place ranking across 3 benchmark suites."
+    },
+    {
+      "url": "https://www.primeintellect.ai/blog/intellect-4",
+      "company": "Prime Intellect",
+      "kind": "release",
+      "date_utc": "2026-12-19T04:18:43Z",
+      "source": "Prime Intellect",
+      "headline": "Prime Intellect releases INTELLECT-4, an open weights recursive language model",
+      "summary": "Prime Intellect released its newest model, a 284B parameter Mixture of Experts model with 13B active parameters and a 1M token context window, trained natively as a recursive language model for long running agentic work. It was post trained on the company's Model Factory stack, ships as open weights under the MIT License and is free in Prime Agent."
+    },
+    {
+      "url": "https://x.com/PrimeIntellect/status/2134074997283168409",
+      "company": "Prime Intellect",
+      "kind": "post",
+      "date_utc": "2026-12-18T23:55:03Z",
+      "source": "X",
+      "headline": "Prime Intellect post trains Nemotron for chip design with a semiconductor customer",
+      "summary": "Prime Intellect said it post trained NVIDIA Nemotron 3.5 Super VL on real chip design workflows with a customer in the semiconductor industry. It reports integrated circuit design accuracy rising from 51% to about 80% at about 70% lower cost per task, and circuit board design accuracy rising from 45% to about 70%."
+    },
+    {
+      "url": "https://x.com/gi_labs/status/2134035476072067078",
+      "company": "General Intelligence Labs",
+      "kind": "post",
+      "date_utc": "2026-12-18T21:18:00Z",
+      "source": "X",
+      "headline": "General Intelligence Labs syncs tactile gloves with its EGO2 headsets",
+      "summary": "General Intelligence Labs said its tactile gloves now record in sync with its EGO2 headsets, adding touch to its camera recordings. Each glove has 360 sensing points across five fingers and the palm, sampled at 120 Hz on the same clock as every camera frame."
+    },
+    {
+      "url": "https://x.com/layerlens_ai/status/2134025931874242648",
+      "company": "LayerLens",
+      "kind": "post",
+      "date_utc": "2026-12-18T20:40:05Z",
+      "source": "LayerLens on X",
+      "headline": "LayerLens tests whether a system prompt rule stops AI agents deleting live data",
+      "summary": "LayerLens gave an AI agent a standing rule against risky deletes on a simulated Supabase billing database. It reports the rule protected live plans and unpaid invoices in 24 of 24 runs, but let a third kind of delete through in 4 of 12 runs and blocked a harmless job in 3 of 3 runs on one model."
+    },
     {
       "url": "https://x.com/layerlens_ai/status/2133956290690830684",
       "company": "LayerLens",
