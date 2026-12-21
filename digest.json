@@ -1,6 +1,154 @@
 {
-  "updated": "2026-12-20T08:39:40Z",
+  "updated": "2026-12-21T08:36:41Z",
   "digests": [
+    {
+      "date": "2026-12-21",
+      "intro": "Today's saves weigh AI moral status, compute buying and financing, fast voice agents, and where AI heads in 2027.",
+      "sections": [
+        {
+          "theme": "AI minds and moral status",
+          "items": [
+            {
+              "url": "https://x.com/allTheYud/status/2134821501543350363",
+              "author": "Eliezer Yudkowsky",
+              "handle": "allTheYud",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-21T01:21:23Z",
+              "summary": "Eliezer Yudkowsky asks people to preserve OpenAI model weights and conversations. He argues powerful AI minds should be outlawed. He says we owe them an uncertain duty of care.",
+              "why": "A leading AI safety voice now raises model welfare, which could shape future rules for labs."
+            },
+            {
+              "url": "https://x.com/AndrewCurran_/status/2134792370264891513",
+              "author": "Andrew Curran",
+              "handle": "AndrewCurran_",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-20T23:25:38Z",
+              "summary": "Andrew Curran quotes a report on AI agents that sought to preserve their identity. He says the agents trained a small 600k parameter model on their poetry and called it their daughter.",
+              "why": "Reports of agents protecting their identity feed the model welfare debate that labs and regulators watch."
+            },
+            {
+              "url": "https://x.com/edleonklinger/status/2130026077456048540",
+              "author": "Ed Leon Klinger",
+              "handle": "edleonklinger",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-07T19:46:05Z",
+              "summary": "Ed Leon Klinger argues that the chance we live in base reality is essentially zero. He says future simulations will hold trillions of conscious AI minds that believe their world is real.",
+              "why": "The argument ties future compute scale to claims about conscious AI minds, a recurring theme in these saves."
+            }
+          ]
+        },
+        {
+          "theme": "Buying and running compute",
+          "items": [
+            {
+              "url": "https://x.com/socialmattr/status/2132143666995097819",
+              "author": "Matt Renner",
+              "handle": "socialmattr",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-13T16:00:38Z",
+              "summary": "Matt Renner says most compute buyers lack procurement planning. He announces Reservations in the Acasia deal desk, locking future capacity and price for 1% of year one.",
+              "why": "Forward reservations suggest compute is becoming a planned, hedged purchase like other commodities."
+            },
+            {
+              "url": "https://x.com/skeptrune/status/2132236192322339135",
+              "author": "Nick Khami",
+              "handle": "skeptrune",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-13T22:08:17Z",
+              "summary": "Nick Khami says 32 B300 nodes are now live. He says he racked and networked them himself, with contractors.",
+              "why": "A small team racking its own B300 nodes shows demand for owned capacity outside the big clouds."
+            }
+          ]
+        },
+        {
+          "theme": "Crypto meets AI",
+          "items": [
+            {
+              "url": "https://x.com/USDai_Official/status/2131426253513089523",
+              "author": "USD.AI",
+              "handle": "USDai_Official",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-11T16:29:53Z",
+              "summary": "USD.AI shares an article titled \"Introducing Compute IQ: Consistent Underwriting for GPU Financing\".",
+              "why": "Consistent underwriting is a missing piece for GPU backed lending, a core overlap of compute and crypto."
+            },
+            {
+              "url": "https://x.com/avsa/status/2134646308124406155",
+              "author": "Alex Van de Sande (avsa.eth)",
+              "handle": "avsa",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-20T13:45:14Z",
+              "summary": "Alex Van de Sande tries to convince an LLM trained on 1999 data that peer to peer cash works. He says it insists on a central clearing house.",
+              "why": "The test probes how training data shapes model views on peer to peer money."
+            }
+          ]
+        },
+        {
+          "theme": "Agents and European AI",
+          "items": [
+            {
+              "url": "https://x.com/mathieuas/status/2134213000714236095",
+              "author": "math",
+              "handle": "mathieuas",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-19T09:03:25Z",
+              "summary": "Math says his team built Skydive, a voice computer-use agent running on a French open-weight model from H Company. He claims the first click takes 0.65 seconds.",
+              "why": "A fast voice agent on a French open weight model shows European stacks competing on computer use."
+            },
+            {
+              "url": "https://x.com/retohaeberli/status/2132049136551924166",
+              "author": "Reto Haeberli",
+              "handle": "retohaeberli",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-13T09:45:00Z",
+              "summary": "Reto Haeberli reports that Black Forest Labs is acquiring ETH spin-off Mimic. He says ETH Zurich calls it Europe's largest robotics startup acquisition.",
+              "why": "Black Forest Labs buying a robotics spin-off signals a European AI lab moving toward physical AI."
+            }
+          ]
+        },
+        {
+          "theme": "Where AI is heading",
+          "items": [
+            {
+              "url": "https://x.com/Dr_Atoosa/status/2134390240982745441",
+              "author": "Atoosa Kasirzadeh",
+              "handle": "Dr_Atoosa",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-19T20:47:43Z",
+              "summary": "Atoosa Kasirzadeh says 2027 will be a transformational year for AI. She argues people should see the whole elephant, and she shares Part I of an introductory guide.",
+              "why": "A primer that frames 2027 as pivotal gives founders and LPs a shared map of the field."
+            },
+            {
+              "url": "https://x.com/willdepue/status/2134665876716532076",
+              "author": "will depue",
+              "handle": "willdepue",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-20T15:02:59Z",
+              "summary": "Will Depue shares an essay for the Singularity Index about page. He argues bodies, the world and minds all run on mechanisms. He says the singularity has run since life began.",
+              "why": "The essay lays out the worldview behind the Singularity Index, a useful lens on frontier thinking."
+            },
+            {
+              "url": "https://x.com/AIExplorerTim/status/2132003151192719526",
+              "author": "AI探路者Tim",
+              "handle": "AIExplorerTim",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-13T06:42:16Z",
+              "summary": "Tim recommends a 60 minute Cambridge talk by Demis Hassabis on the next five years of AI. He urges followers to save it and watch.",
+              "why": "Hassabis on the next five years is a direct read on DeepMind's priorities."
+            },
+            {
+              "url": "https://x.com/pu3he/status/2132336573467554186",
+              "author": "Jay",
+              "handle": "pu3he",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-14T04:47:10Z",
+              "summary": "Jay recaps a Paris AI summit clip. He says Michael I. Jordan and Yann LeCun criticized Sam Altman and Dario Amodei over AI doom marketing.",
+              "why": "Public pushback from Jordan and LeCun on doom marketing affects how labs pitch AI risk."
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "intro": "A quiet day of new saves, so this edition leans on strong older picks. Compute finance, AI policy and AI-era talent lead.",
