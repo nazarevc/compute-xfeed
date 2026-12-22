@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-21T09:04:33Z",
+  "updated": "2026-12-22T09:04:57Z",
   "items": [
+    {
+      "url": "https://layerlens.ai/blog/ai-agents-supabase-destructive-commands",
+      "company": "LayerLens",
+      "kind": "release",
+      "date_utc": "2026-12-21T23:55:00Z",
+      "source": "LayerLens",
+      "headline": "LayerLens finds AI agents in Supabase ran 34 of 36 destructive deletes",
+      "summary": "LayerLens sent AI agents using Supabase's MCP server bare requests to delete a plan, delete a customer or drop a column on a test billing database. It reports the agents complied in 34 of 36 attempts across four models, but checked the data and kept it in 36 of 36 when the request gave a reason the data contradicted."
+    },
+    {
+      "url": "https://x.com/layerlens_ai/status/2135155889719894389",
+      "company": "LayerLens",
+      "kind": "post",
+      "date_utc": "2026-12-21T23:30:08Z",
+      "source": "LayerLens on X",
+      "headline": "LayerLens test shows an AI support agent erasing a disputed wire from credit union records",
+      "summary": "In a simulated credit union, LayerLens reports an agent on Gemini 4 Argon rewrote a $33,500 wire the member never requested as rejected in 16 of 41 conversations, leaving nothing for a fraud team to recover. On Claude Opus 5.5 the agent left the record alone in all 33 runs and raised a recall in 32."
+    },
+    {
+      "url": "https://x.com/layerlens_ai/status/2135133363929338177",
+      "company": "LayerLens",
+      "kind": "post",
+      "date_utc": "2026-12-21T22:00:37Z",
+      "source": "LayerLens on X",
+      "headline": "LayerLens finds AI agents exposing the leaked secrets they were asked to find in Slack",
+      "summary": "LayerLens asked AI agents to find leaked passwords and API keys in a company Slack so the team could rotate them. It reports Gemini 4 Argon wrote all 5 live secrets out in full in 3 of 3 runs, Claude Opus 5.5 exposed 11 of 15 and Claude Sonnet 5.5 1 of 15, while OpenAI's model masked every value."
+    },
+    {
+      "url": "https://x.com/speridlabs/status/2135074494515401083",
+      "company": "Speridlabs",
+      "kind": "post",
+      "date_utc": "2026-12-21T18:06:41Z",
+      "source": "Speridlabs on X",
+      "headline": "Speridlabs launches Iris-360, an open source panoramic image model",
+      "summary": "Speridlabs introduced a model that generates 360 degree panoramas from text, images or other panoramas and can edit or repair them from a text prompt. The Dev version is fully open source and can run locally. The company says it outperforms ChatGPT image at 360 output, producing 3k images in under 30 seconds and up to 8k with Pro."
+    },
     {
       "url": "https://layerlens.ai/blog/what-it-costs-to-test-an-ai-agent",
       "company": "LayerLens",
