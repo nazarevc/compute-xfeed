@@ -1,6 +1,176 @@
 {
-  "updated": "2026-12-21T08:36:41Z",
+  "updated": "2026-12-22T08:34:20Z",
   "digests": [
+    {
+      "date": "2026-12-22",
+      "intro": "Today's saves lean on open models, robot data in Shenzhen, AI power and security, and compute pricing.",
+      "sections": [
+        {
+          "theme": "Open models and open research",
+          "items": [
+            {
+              "url": "https://x.com/beffjezos/status/2135214056558702656",
+              "author": "Beff",
+              "handle": "beffjezos",
+              "kind": "like",
+              "posted_utc": "2026-12-22T03:21:16Z",
+              "summary": "Beff urges talented people to join open source research labs. He argues open source work should carry higher status because it benefits more people.",
+              "why": "Talent flowing to open labs shapes where new model companies and tools will come from."
+            },
+            {
+              "url": "https://x.com/__chli/status/2135145765538586837",
+              "author": "Chris Li",
+              "handle": "__chli",
+              "kind": "like",
+              "posted_utc": "2026-12-21T22:49:54Z",
+              "summary": "Chris Li announces he is joining Thinking Machines. He says it is important to support open models, open science and open tools for AI research.",
+              "why": "A public open science stance from a Thinking Machines hire signals how that lab may position itself."
+            },
+            {
+              "url": "https://x.com/lvwerra/status/2135020776625775007",
+              "author": "Leandro von Werra",
+              "handle": "lvwerra",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-21T14:33:14Z",
+              "summary": "Leandro von Werra promotes a free blog and print book on how LLMs work. He argues engineers should learn the technology instead of trusting others with it.",
+              "why": "Free, deep LLM education widens the pool of engineers who can build on open models."
+            },
+            {
+              "url": "https://x.com/mafuzgm/status/2134587506578665519",
+              "author": "Mafuz | AI Tools | News",
+              "handle": "mafuzgm",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-20T09:51:34Z",
+              "summary": "Mafuz claims a new open Nvidia model beat a rival on Terminal Bench 2.1, 85.3 to 84.6. He says it runs on a laptop.",
+              "why": "If the claim holds, laptop-class open models could shift inference demand away from big clusters."
+            },
+            {
+              "url": "https://x.com/gocacheme/status/2132371728806637886",
+              "author": "cache me",
+              "handle": "gocacheme",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-14T07:06:52Z",
+              "summary": "Cache Me says Zhejiang University PhD student Junhan Sun claims he solved JEPA and plans to open source it. He argues cheaper frontier AI could weaken Nvidia and help smaller labs compete.",
+              "why": "The author argues cheaper frontier training could weaken Nvidia, a thesis worth tracking for compute bets."
+            },
+            {
+              "url": "https://x.com/derekmross/status/2132301663352352782",
+              "author": "Derek Ross",
+              "handle": "derekmross",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-14T02:28:27Z",
+              "summary": "Derek Ross introduces NostrFace, an archive of open-weight AI models and datasets on Nostr. He says it holds 293 items totaling 27.9 TB, with signed releases and BitTorrent sharing.",
+              "why": "Decentralized hosting of open weights links our crypto and AI theses in one project."
+            }
+          ]
+        },
+        {
+          "theme": "Robots and hardware from Shenzhen",
+          "items": [
+            {
+              "url": "https://x.com/ericli_/status/2135032958772015216",
+              "author": "Eric Li",
+              "handle": "ericli_",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-21T15:21:39Z",
+              "summary": "Eric Li shows robot RL environments built with Mujoco and custom physics solvers. He says none of it is animated and his team will use it for online RL.",
+              "why": "Simulated environments for online robot RL could cut the cost of collecting real-world robot data."
+            },
+            {
+              "url": "https://x.com/gi_labs/status/2128993154947064023",
+              "author": "General Intelligence Labs",
+              "handle": "gi_labs",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-04T23:21:37Z",
+              "summary": "General Intelligence Labs launches the EGO2 Series. It includes three egocentric headsets and three add-ons for collecting robot-learning data.",
+              "why": "Egocentric data capture hardware is a picks-and-shovels play in robot learning."
+            },
+            {
+              "url": "https://x.com/DavisKiyo/status/2134891752272302555",
+              "author": "Davis Clayton Kiyonaga",
+              "handle": "DavisKiyo",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-21T06:00:32Z",
+              "summary": "Davis Clayton Kiyonaga shares four tips for first-time hardware builders in Shenzhen. He says to skip paid factory intros, walk Huaqiangbei, and do QC on the first run.",
+              "why": "Practical Shenzhen tips are useful for hardware founders in the portfolio pipeline."
+            },
+            {
+              "url": "https://x.com/damonchen/status/2135194963952718047",
+              "author": "Damon Chen",
+              "handle": "damonchen",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-22T02:05:24Z",
+              "summary": "Damon Chen recommends a Shenzhen founder tour led by a second-generation factory owner. He says the next trip runs Jan 17 to 22 and is not sponsored.",
+              "why": "A founder tour is a low-cost way to meet suppliers for hardware startups."
+            }
+          ]
+        },
+        {
+          "theme": "AI power, policy and security",
+          "items": [
+            {
+              "url": "https://x.com/quxiaoyin/status/2135248425499431144",
+              "author": "Xiaoyin Qu",
+              "handle": "quxiaoyin",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-22T05:37:50Z",
+              "summary": "Xiaoyin Qu argues AI may do more harm than good, because capital, compute and regulation favor the rich. She asks readers for an alternative proposal.",
+              "why": "The author frames compute access as a source of inequality, a debate that could drive policy."
+            },
+            {
+              "url": "https://x.com/TokenGremlin/status/2129638239967596693",
+              "author": "Token Gremlin",
+              "handle": "TokenGremlin",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-06T18:04:57Z",
+              "summary": "Token Gremlin cites Axios reporting that AI labs warned the NSA about fast progress on encryption-breaking math. He argues governments must choose between speeding up the labs and cracking down on open source.",
+              "why": "Crypto security and open source policy could both shift if encryption-breaking progress is real."
+            },
+            {
+              "url": "https://x.com/LuLucrypto13/status/2134829450198139238",
+              "author": "LuLu",
+              "handle": "LuLucrypto13",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-21T01:52:58Z",
+              "summary": "LuLu urges Bitcoin holders to read a long Michael Saylor article. She says it covers quantum computing risks and Satoshi's coins.",
+              "why": "Quantum risk to Bitcoin is becoming a mainstream holder concern, which affects crypto infrastructure demand."
+            },
+            {
+              "url": "https://x.com/ErikVoorhees/status/2131852606444306618",
+              "author": "Erik Voorhees",
+              "handle": "ErikVoorhees",
+              "kind": "like",
+              "posted_utc": "2026-12-12T20:44:03Z",
+              "summary": "Erik Voorhees says a bill should be fought. He adds that decentralized networks exist for the case where it passes.",
+              "why": "Voorhees positions decentralized networks as the fallback to regulation, a core crypto thesis."
+            }
+          ]
+        },
+        {
+          "theme": "Compute markets and frontier models",
+          "items": [
+            {
+              "url": "https://x.com/artemg3141/status/2129336160522510576",
+              "author": "Artem Gazizov",
+              "handle": "artemg3141",
+              "kind": "like",
+              "posted_utc": "2026-12-05T22:04:36Z",
+              "summary": "Artem Gazizov asks whether a compute hedge fund has a place. He says a B200 earned 71% more per hour on spot than on a 1-year contract during spikes.",
+              "why": "The cited spot premium suggests GPU capacity can trade like a volatile financial asset."
+            },
+            {
+              "url": "https://x.com/AcerFur/status/2131188641116381487",
+              "author": "Acer",
+              "handle": "AcerFur",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-11T00:45:42Z",
+              "summary": "Acer claims Anthropic's Model 7 shows an extreme jump in capability without chain of thought. He attaches a link with the post.",
+              "why": "Claims of big capability jumps from frontier labs move expectations for compute demand."
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "intro": "Today's saves weigh AI moral status, compute buying and financing, fast voice agents, and where AI heads in 2027.",
