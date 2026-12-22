@@ -1,6 +1,70 @@
 {
-  "updated": "2026-12-21T08:10:18Z",
+  "updated": "2026-12-22T08:11:03Z",
   "items": [
+    {
+      "url": "https://x.com/quxiaoyin/status/2135248425499431144",
+      "author": "Xiaoyin Qu",
+      "handle": "quxiaoyin",
+      "posted_utc": "2026-12-22T05:37:50Z",
+      "kind": "bookmark",
+      "summary": "Xiaoyin Qu argues AI may do more harm than good, because capital, compute and regulation favor the rich. She asks readers for an alternative proposal."
+    },
+    {
+      "url": "https://x.com/beffjezos/status/2135214056558702656",
+      "author": "Beff",
+      "handle": "beffjezos",
+      "posted_utc": "2026-12-22T03:21:16Z",
+      "kind": "like",
+      "summary": "Beff urges talented people to join open source research labs. He argues open source work should carry higher status because it benefits more people."
+    },
+    {
+      "url": "https://x.com/damonchen/status/2135194963952718047",
+      "author": "Damon Chen",
+      "handle": "damonchen",
+      "posted_utc": "2026-12-22T02:05:24Z",
+      "kind": "bookmark",
+      "summary": "Damon Chen recommends a Shenzhen founder tour led by a second-generation factory owner. He says the next trip runs Jan 17 to 22 and is not sponsored."
+    },
+    {
+      "url": "https://x.com/__chli/status/2135145765538586837",
+      "author": "Chris Li",
+      "handle": "__chli",
+      "posted_utc": "2026-12-21T22:49:54Z",
+      "kind": "like",
+      "summary": "Chris Li announces he is joining Thinking Machines. He says it is important to support open models, open science and open tools for AI research."
+    },
+    {
+      "url": "https://x.com/ericli_/status/2135032958772015216",
+      "author": "Eric Li",
+      "handle": "ericli_",
+      "posted_utc": "2026-12-21T15:21:39Z",
+      "kind": "bookmark",
+      "summary": "Eric Li shows robot RL environments built with Mujoco and custom physics solvers. He says none of it is animated and his team will use it for online RL."
+    },
+    {
+      "url": "https://x.com/lvwerra/status/2135020776625775007",
+      "author": "Leandro von Werra",
+      "handle": "lvwerra",
+      "posted_utc": "2026-12-21T14:33:14Z",
+      "kind": "bookmark",
+      "summary": "Leandro von Werra promotes a free blog and print book on how LLMs work. He argues engineers should learn the technology instead of trusting others with it."
+    },
+    {
+      "url": "https://x.com/DavisKiyo/status/2134891752272302555",
+      "author": "Davis Clayton Kiyonaga",
+      "handle": "DavisKiyo",
+      "posted_utc": "2026-12-21T06:00:32Z",
+      "kind": "bookmark",
+      "summary": "Davis Clayton Kiyonaga shares four tips for first-time hardware builders in Shenzhen. He says to skip paid factory intros, walk Huaqiangbei, and do QC on the first run."
+    },
+    {
+      "url": "https://x.com/LuLucrypto13/status/2134829450198139238",
+      "author": "LuLu",
+      "handle": "LuLucrypto13",
+      "posted_utc": "2026-12-21T01:52:58Z",
+      "kind": "bookmark",
+      "summary": "LuLu urges Bitcoin holders to read a long Michael Saylor article. She says it covers quantum computing risks and Satoshi's coins."
+    },
     {
       "url": "https://x.com/allTheYud/status/2134821501543350363",
       "author": "Eliezer Yudkowsky",
@@ -56,6 +120,14 @@
       "posted_utc": "2026-12-20T10:29:34Z",
       "kind": "bookmark",
       "summary": "Robert Scoble says a woman he shows is a Carnegie Mellon professor who works at Google DeepMind. He says she knows much more about AI than he does."
+    },
+    {
+      "url": "https://x.com/mafuzgm/status/2134587506578665519",
+      "author": "Mafuz | AI Tools | News",
+      "handle": "mafuzgm",
+      "posted_utc": "2026-12-20T09:51:34Z",
+      "kind": "bookmark",
+      "summary": "Mafuz claims a new open Nvidia model beat a rival on Terminal Bench 2.1, 85.3 to 84.6. He says it runs on a laptop."
     },
     {
       "url": "https://x.com/Dr_Atoosa/status/2134390240982745441",
@@ -728,78 +800,6 @@
       "posted_utc": "2026-12-04T20:25:02Z",
       "kind": "bookmark",
       "summary": "Jasper promotes a piece by engineer Bikram Nehra. It explains what renters still share on a single H100 across four setups."
-    },
-    {
-      "url": "https://x.com/traviscannell/status/2128897932627689493",
-      "author": "Travis Cannell",
-      "handle": "traviscannell",
-      "posted_utc": "2026-12-04T17:03:14Z",
-      "kind": "like",
-      "summary": "Travis Cannell says his company ranked #80 on the Ramp Rate Top 100 list of fastest-growing software companies. He says its buyer share grew 138% in a year."
-    },
-    {
-      "url": "https://x.com/MRRydon/status/2128768774878679222",
-      "author": "Mark",
-      "handle": "MRRydon",
-      "posted_utc": "2026-12-04T08:30:01Z",
-      "kind": "bookmark",
-      "summary": "Mark reports Hyperbolic bought a one-year put option on B200 rental prices, covering about $5M of revenue. He argues hedging tools show the compute market is maturing."
-    },
-    {
-      "url": "https://x.com/cnnportugal/status/2128570696070520857",
-      "author": "CNN Portugal",
-      "handle": "cnnportugal",
-      "posted_utc": "2026-12-03T19:22:55Z",
-      "kind": "like",
-      "summary": "CNN Portugal links to a panel moderated by Tiago Braga, CEO of ITGest Group."
-    },
-    {
-      "url": "https://x.com/francescoswiss/status/2128535882013786535",
-      "author": "Francesco Andreoli ᵍᵐ",
-      "handle": "francescoswiss",
-      "posted_utc": "2026-12-03T17:04:35Z",
-      "kind": "like",
-      "summary": "Francesco Andreoli argues quantum fears are overblown because cryptography can upgrade in time. He says Ethereum is already working on post-quantum security."
-    },
-    {
-      "url": "https://x.com/0xtna/status/2128532652307488816",
-      "author": "Xtina",
-      "handle": "0xtna",
-      "posted_utc": "2026-12-03T16:51:45Z",
-      "kind": "like",
-      "summary": "Xtina posts a joke about being on CNN."
-    },
-    {
-      "url": "https://x.com/log4j/status/2128493943587250283",
-      "author": "log4j",
-      "handle": "log4j",
-      "posted_utc": "2026-12-03T14:17:56Z",
-      "kind": "bookmark",
-      "summary": "log4j predicts a novel index calculus attack explains the anonymous lab's RSA and ECC discovery. He points to past exTNFS progress on pairings."
-    },
-    {
-      "url": "https://x.com/franzbruckhoff/status/2128452499006751053",
-      "author": "Franz Bruckhoff",
-      "handle": "franzbruckhoff",
-      "posted_utc": "2026-12-03T11:33:15Z",
-      "kind": "bookmark",
-      "summary": "Franz Bruckhoff claims new information makes the rumors of broken 2048-bit RSA more likely true. He says classical cryptography needs replacing as soon as possible."
-    },
-    {
-      "url": "https://x.com/armenberjikly/status/2128261577275306035",
-      "author": "Armen Berjikly",
-      "handle": "armenberjikly",
-      "posted_utc": "2026-12-02T22:54:35Z",
-      "kind": "bookmark",
-      "summary": "Armen Berjikly argues Instinct has deep substance, despite critics who want it to fail. He reports that its cost to serve is falling 10x every 3 months."
-    },
-    {
-      "url": "https://x.com/samhogan/status/2128179673616330858",
-      "author": "Sam Hogan",
-      "handle": "samhogan",
-      "posted_utc": "2026-12-02T17:29:08Z",
-      "kind": "bookmark",
-      "summary": "Sam Hogan says this is one of his best posts ever. He quotes an earlier post of his."
     }
   ]
 }
