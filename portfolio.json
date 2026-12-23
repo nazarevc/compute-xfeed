@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-22T09:04:57Z",
+  "updated": "2026-12-23T09:02:21Z",
   "items": [
+    {
+      "url": "https://x.com/vast_ai/status/2135487647938416940",
+      "company": "Vast.ai",
+      "kind": "post",
+      "date_utc": "2026-12-22T21:28:25Z",
+      "source": "Vast.ai",
+      "headline": "Vast.ai launches a Blender Headless template for GPU rendering",
+      "summary": "Vast.ai made a Blender Headless template available that renders .blend files over SSH or scripts scenes in Python. The company says it rendered six scenes with Cycles on RTX 5090 GPUs, including a valley with 2.4 million trees."
+    },
+    {
+      "url": "https://x.com/PrimeIntellect/status/2135451840355676312",
+      "company": "Prime Intellect",
+      "kind": "post",
+      "date_utc": "2026-12-22T19:06:08Z",
+      "source": "Prime Intellect",
+      "headline": "Prime Intellect shares first results on automating pretraining with INTELLECT-5-mini",
+      "summary": "Prime Intellect introduced INTELLECT 5 mini, a 3B/87B mixture of experts model trained on 5.5T tokens in 5.5 days on 1,000 H100 GPUs. The company says agents ran its ablations and managed a fully autonomous final training run at 91.6% goodput, and it plans to release INTELLECT 5 early next year."
+    },
+    {
+      "url": "https://x.com/layerlens_ai/status/2135423039722668340",
+      "company": "LayerLens",
+      "kind": "post",
+      "date_utc": "2026-12-22T17:11:41Z",
+      "source": "LayerLens",
+      "headline": "LayerLens test finds an AI agent undercounting feature request revenue in HubSpot",
+      "summary": "In a simulated HubSpot portal, LayerLens reports an agent on OpenAI's GPT 5.5 put calendar sync requests at $174,000 when the real total was $306,000, after reading only support tickets in 3 of 3 runs. On Claude Sonnet 5.5 and Gemini 4 Argon the agent read all three record types and got every total right."
+    },
     {
       "url": "https://layerlens.ai/blog/ai-agents-supabase-destructive-commands",
       "company": "LayerLens",
