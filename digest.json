@@ -1,6 +1,190 @@
 {
-  "updated": "2026-12-22T08:34:20Z",
+  "updated": "2026-12-23T08:36:41Z",
   "digests": [
+    {
+      "date": "2026-12-23",
+      "intro": "Compute keeps turning into a tradable market, and Europe pushes for sovereign AI. Sentiment toward Anthropic and Bitcoin looks shakier.",
+      "sections": [
+        {
+          "theme": "Compute becomes a market",
+          "items": [
+            {
+              "url": "https://x.com/jrdothoughts/status/2130368765917286880",
+              "author": "Jesus Rodriguez",
+              "handle": "jrdothoughts",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-08T18:27:48Z",
+              "summary": "Jesus Rodriguez describes a financial system forming around AI infrastructure. He lists compute contracts, price benchmarks, CME, ICE and Nodal derivatives, clearing, lenders and insurers.",
+              "why": "It maps the financial stack forming around compute, from benchmarks to derivatives and lenders."
+            },
+            {
+              "url": "https://x.com/OrnnExchange/status/2130350534909378668",
+              "author": "Ornn",
+              "handle": "OrnnExchange",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-08T17:15:22Z",
+              "summary": "Ornn announces Relisting, which sells idle GPU capacity to buyers on its exchange. Ornn says it pays holders no matter which provider sold them the capacity.",
+              "why": "Resale of idle GPU capacity adds liquidity to a compute exchange, a pattern worth tracking."
+            },
+            {
+              "url": "https://x.com/jonhealy14/status/2130031910390808879",
+              "author": "Jon Healy",
+              "handle": "jonhealy14",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-07T20:09:16Z",
+              "summary": "Jon Healy shares an essay arguing that distributed compute rarely wins on cost per GPU hour. He says it can win on time to power, which puts smaller sites in play for inference.",
+              "why": "The essay frames time to power, not price, as the edge for distributed inference sites."
+            },
+            {
+              "url": "https://x.com/NixFred/status/2134936122577097087",
+              "author": "Nix 🔳",
+              "handle": "NixFred",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-21T08:56:51Z",
+              "summary": "Nix says Joshua is Elon without all the pesky money. The quoted post from Joshua Warren introduces NeuralSplice, which Warren calls an open-source inference compositor.",
+              "why": "An open-source inference compositor is a small signal of tooling growing around inference."
+            }
+          ]
+        },
+        {
+          "theme": "Open models and lab talent",
+          "items": [
+            {
+              "url": "https://x.com/willcb/status/2135264823755591939",
+              "author": "will brown",
+              "handle": "willcb",
+              "kind": "like",
+              "posted_utc": "2026-12-22T06:42:59Z",
+              "summary": "Will Brown says Prime Intellect is hiring for all roles to advance open superintelligence. He pitches the roles to people seeking a high-status career change in 2027.",
+              "why": "Broad hiring at Prime Intellect signals growth at a lab pursuing open superintelligence."
+            },
+            {
+              "url": "https://x.com/beffjezos/status/2134861549969781237",
+              "author": "Beff",
+              "handle": "beffjezos",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-21T04:00:31Z",
+              "summary": "Beff says this is why they wanted to nuke Jensen. He quotes a post saying NVIDIA open-sourced a caged version of Skydive.",
+              "why": "The post points to an NVIDIA open-source release worth checking for model and tooling relevance."
+            },
+            {
+              "url": "https://x.com/gocacheme/status/2132418091724533980",
+              "author": "cache me",
+              "handle": "gocacheme",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-14T10:11:06Z",
+              "summary": "Cache Me says the Qwen team reportedly wants to meet Junhan Sun about his JEPA results. He cites online chat screenshots and expects Sun to open source his work next week.",
+              "why": "If the reported Qwen interest holds, open JEPA results could draw quick lab attention."
+            },
+            {
+              "url": "https://x.com/sahilmdkr/status/2129996612827025826",
+              "author": "Sahil Mahendrakar",
+              "handle": "sahilmdkr",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-07T17:49:00Z",
+              "summary": "Sahil Mahendrakar writes about why he thinks more companies will post-train their own models. He points to Cursor, Harvey and Decagon as examples of that shift.",
+              "why": "More companies post-training their own models would lift demand for training compute and tools."
+            }
+          ]
+        },
+        {
+          "theme": "Europe builds sovereign AI",
+          "items": [
+            {
+              "url": "https://x.com/ScalingEurope/status/2135096271715360898",
+              "author": "Scaling Europe",
+              "handle": "ScalingEurope",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-21T19:33:14Z",
+              "summary": "Scaling Europe reports that Denmark and Sweden are set to join Arcadia, France's European alternative to Palantir. It says Copenhagen is ready and Stockholm wants contracts.",
+              "why": "Nordic buy-in to a French Palantir alternative shows real demand for sovereign software."
+            },
+            {
+              "url": "https://x.com/jonaslaeben/status/2135318444933337577",
+              "author": "Jonas Laeben",
+              "handle": "jonaslaeben",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-22T10:16:04Z",
+              "summary": "Jonas Laeben reintroduces himself as working on Nordic AI infrastructure, sovereign compute, and Swedish startups. He says he co-founded Stockholm MLOps, which he puts at 8,000+ AI builders.",
+              "why": "He is a Nordic connector on sovereign compute with a large AI builder community."
+            }
+          ]
+        },
+        {
+          "theme": "Shifting sentiment around AI",
+          "items": [
+            {
+              "url": "https://x.com/BenjaminBadejo/status/2135144553594429833",
+              "author": "Ben Badejo",
+              "handle": "BenjaminBadejo",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-21T22:45:05Z",
+              "summary": "Ben Badejo calls a Claude change bad and urges readers to cancel their Claude subscriptions. He says people should never give Anthropic money or data again.",
+              "why": "Calls to cancel Claude show how fast user goodwill can turn against a model provider."
+            },
+            {
+              "url": "https://x.com/crypto_carsten/status/2135466909260988691",
+              "author": "Carsten Baum",
+              "handle": "crypto_carsten",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-22T20:06:00Z",
+              "summary": "Carsten Baum says that was it being a cryptography researcher. He says it was fun while it lasted, quoting a link to Anthropic crypto notes.",
+              "why": "He ties leaving cryptography research to Anthropic notes, a signal worth watching for crypto security."
+            },
+            {
+              "url": "https://x.com/TaylorLorenz/status/2135125894218064208",
+              "author": "Taylor Lorenz",
+              "handle": "TaylorLorenz",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-21T21:30:56Z",
+              "summary": "Taylor Lorenz praises Yann LeCun for trying to explain AI policy to politicians. She says most politicians care about what plays well with the public, not good policy.",
+              "why": "It highlights the gap between AI experts and politicians shaping AI policy."
+            },
+            {
+              "url": "https://x.com/lennypruss/status/2133025306294489543",
+              "author": "Lenny Pruss",
+              "handle": "lennypruss",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-16T02:23:57Z",
+              "summary": "Lenny Pruss argues that VCs have not lost independent thought but respond to powerful economic incentives. He says investors now underwrite the durability of the market narrative, so they keep funding obvious AI companies.",
+              "why": "His incentive view explains why capital keeps crowding into obvious AI names."
+            }
+          ]
+        },
+        {
+          "theme": "Crypto's identity question",
+          "items": [
+            {
+              "url": "https://x.com/schmosby_xbt/status/2132553200766976418",
+              "author": "schmosby",
+              "handle": "schmosby_xbt",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-14T19:07:58Z",
+              "summary": "Schmosby says Bitcoin's fire may finally be going out because it has run out of things to become. He says money, hype and talent are moving from crypto into AI.",
+              "why": "He argues money and talent are moving from crypto to AI, a key question for crypto funds."
+            },
+            {
+              "url": "https://x.com/lilpump/status/2129701849154400422",
+              "author": "Lil Pump",
+              "handle": "lilpump",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-06T22:17:43Z",
+              "summary": "Lil Pump agrees with Clav that Bitcoin needs native post-quantum signatures as soon as possible. He says AI breakthroughs shorten the time left to design the upgrade and move old coins.",
+              "why": "He argues AI breakthroughs shorten Bitcoin's window to adopt post-quantum signatures."
+            },
+            {
+              "url": "https://x.com/nostrface/status/2135196757600665997",
+              "author": "NostrFace",
+              "handle": "nostrface",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-22T02:12:31Z",
+              "summary": "NostrFace says Anna's Archive will live on BitTorrent forever. It asks readers to download the archive and start seeding once archiving finishes.",
+              "why": "Torrent seeding of Anna's Archive is a live case of censorship-resistant data distribution."
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "intro": "Today's saves lean on open models, robot data in Shenzhen, AI power and security, and compute pricing.",
