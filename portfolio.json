@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-23T09:02:21Z",
+  "updated": "2026-12-23T16:10:08Z",
   "items": [
+    {
+      "url": "https://x.com/PrimeIntellect/status/2135767386313920833",
+      "company": "Prime Intellect",
+      "kind": "post",
+      "date_utc": "2026-12-23T16:00:00Z",
+      "source": "Prime Intellect",
+      "headline": "Prime Intellect publishes the full INTELLECT-4 technical report",
+      "summary": "Prime Intellect released the full technical report for INTELLECT 4, its open weights recursive language model launched earlier in December, on alphaXiv."
+    },
     {
       "url": "https://x.com/vast_ai/status/2135487647938416940",
       "company": "Vast.ai",
