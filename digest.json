@@ -1,6 +1,181 @@
 {
-  "updated": "2026-12-23T08:36:41Z",
+  "updated": "2026-12-24T08:40:35Z",
   "digests": [
+    {
+      "date": "2026-12-24",
+      "intro": "Today covers compute as a tradable asset, the fight over open models, and the global AI race. Emerging managers and robotics round it out.",
+      "sections": [
+        {
+          "theme": "Compute as an asset",
+          "items": [
+            {
+              "url": "https://x.com/arga3141/status/2135879180545827017",
+              "author": "Artem Gazizov",
+              "handle": "arga3141",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-23T23:24:14Z",
+              "summary": "Artem Gazizov outlines strategies for operating a compute hedge fund. He describes capturing price spreads, reselling short-term rentals, and exploiting GPU debt mispricing.",
+              "why": "It sketches how a compute hedge fund could trade GPU spreads and debt, a new asset class to watch."
+            },
+            {
+              "url": "https://x.com/kermankohli/status/2135318299810701667",
+              "author": "kerman kohli",
+              "handle": "kermankohli",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-22T10:15:29Z",
+              "summary": "Kerman kohli calls a linked article amazing and quotes its claim that AI deflates outputs while compute inflates. He says compute is the most important asset to own in that world.",
+              "why": "It frames compute as the scarce asset when AI makes outputs cheaper, a direct thesis for compute investors."
+            },
+            {
+              "url": "https://x.com/njess/status/2135734333662961672",
+              "author": "Noah Jessop",
+              "handle": "njess",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-23T13:48:39Z",
+              "summary": "Noah Jessop says his team tested token generation on about seven-year-old Xeon servers without GPUs. He says they raised throughput from 2 tokens per second to more than 50.",
+              "why": "His claim of fast inference on old CPUs suggests idle server fleets could add cheap capacity."
+            }
+          ]
+        },
+        {
+          "theme": "Open models and access",
+          "items": [
+            {
+              "url": "https://x.com/abliteration_ai/status/2135751029199143364",
+              "author": "Abliteration",
+              "handle": "abliteration_ai",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-23T14:55:00Z",
+              "summary": "Abliteration says it is releasing Arlen, based on Kimi K3.1 Pro and trained for long-horizon agentic security work. It reports an ExploitGym score of 27 percent, above the stock model.",
+              "why": "It shows open models being tuned for agentic security work, with a reported benchmark gain over the stock model."
+            },
+            {
+              "url": "https://x.com/derekmross/status/2135741105383571816",
+              "author": "Derek Ross",
+              "handle": "derekmross",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-23T14:15:34Z",
+              "summary": "Derek Ross says NostrFace, an archive of open AI models, grew from 293 models and datasets to 3,068. He asks people with spare disk space to seed models so the files stay available.",
+              "why": "A peer seeded archive of open models is a censorship resistant hedge, close to crypto infrastructure."
+            },
+            {
+              "url": "https://x.com/ErikVoorhees/status/2135451219715919947",
+              "author": "Erik Voorhees",
+              "handle": "ErikVoorhees",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-22T19:03:40Z",
+              "summary": "Erik Voorhees quotes Yann LeCun warning senators about AI assistants controlling people's information diet. The quoted letter says citizens need access to a wide diversity of AI assistants.",
+              "why": "LeCun's warning to senators backs the case for many competing AI assistants over a few gatekeepers."
+            },
+            {
+              "url": "https://x.com/aaryan_kakad/status/2135654031725068293",
+              "author": "Aaryan Kakad",
+              "handle": "aaryan_kakad",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-23T08:29:34Z",
+              "summary": "Aaryan Kakad argues that Anthropic took away people's ability to do pretraining research. He says the company trained on humanity's data and now blocks others from that work.",
+              "why": "It captures growing frustration with closed labs, which feeds demand for open research and decentralized training."
+            }
+          ]
+        },
+        {
+          "theme": "The global AI race",
+          "items": [
+            {
+              "url": "https://x.com/teortaxesTex/status/2135542842525462801",
+              "author": "Teortaxes▶️ (DeepSeek 推特🐋铁粉 2023 - ∞)",
+              "handle": "teortaxesTex",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-23T01:07:44Z",
+              "summary": "Teortaxes argues that Europe does not want to win in AI, or even try not to lose. He says building competitive AI is not that hard and points to small Chinese teams.",
+              "why": "He argues small teams can build competitive AI, a challenge to Europe's slow approach."
+            },
+            {
+              "url": "https://x.com/va1ag/status/2135453155278406084",
+              "author": "Valag",
+              "handle": "va1ag",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-22T19:11:21Z",
+              "summary": "Valag shares an article titled \"The Chinese already won.\" The article describes a return to China after seven years and says the country feels far ahead.",
+              "why": "It offers a firsthand view of China's progress, useful context for any bet on the AI race."
+            },
+            {
+              "url": "https://x.com/bitsky/status/2135432968223023367",
+              "author": "will bitsky",
+              "handle": "bitsky",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-22T17:51:08Z",
+              "summary": "Will bitsky calls Abhay Venkatesh's piece probably the best and most clear-eyed bull case for Cog. He shares the quoted claim that AI may bring software back to America.",
+              "why": "He points to a bull case that AI may bring software work back to America."
+            }
+          ]
+        },
+        {
+          "theme": "Robotics and AI adoption",
+          "items": [
+            {
+              "url": "https://x.com/MichaelLee009/status/2135736687560904745",
+              "author": "Michael Lee",
+              "handle": "MichaelLee009",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-23T13:58:01Z",
+              "summary": "Michael Lee says a Zhejiang University PhD released real robot demos of the INTACT-Zero project. He says the model has 18 million parameters and moved from simulation to a real robot.",
+              "why": "A tiny model moving from simulation to a real robot hints at cheap paths into robotics."
+            },
+            {
+              "url": "https://x.com/_Liso_/status/2135752802484031965",
+              "author": "Mike Lisovetsky",
+              "handle": "_Liso_",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-23T15:02:03Z",
+              "summary": "Mike Lisovetsky asks which people are best to follow for ego data and robotics.",
+              "why": "The replies may surface who to follow on ego data and robotics, a growing data market."
+            },
+            {
+              "url": "https://x.com/john__allard/status/2135563021015793941",
+              "author": "john allard",
+              "handle": "john__allard",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-23T02:27:55Z",
+              "summary": "John allard shares an essay predicting a preference cascade in frontier AI adoption. He expects intense parasocial relationships and personality cults around particular AI models.",
+              "why": "He predicts users will form deep loyalty to specific models, which would shape AI moats."
+            }
+          ]
+        },
+        {
+          "theme": "Emerging managers and founders",
+          "items": [
+            {
+              "url": "https://x.com/DinchThe/status/2135816199627829642",
+              "author": "TheDinch",
+              "handle": "DinchThe",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-23T19:13:58Z",
+              "summary": "TheDinch lists emerging managers he says he has had good conversations with as a prospective LP. He calls the list non-exhaustive and says it is not investment advice.",
+              "why": "An LP's list of emerging managers shows who is getting attention in the fundraising market."
+            },
+            {
+              "url": "https://x.com/rickyhorwitz/status/2135787763446476883",
+              "author": "Ricky Horwitz",
+              "handle": "rickyhorwitz",
+              "kind": "like",
+              "posted_utc": "2026-12-23T17:20:58Z",
+              "summary": "Ricky Horwitz says he backed 3 emerging managers as an LP this year. He asks who people think is building the next generational venture firm.",
+              "why": "An active LP backing emerging managers signals appetite for new venture firms."
+            },
+            {
+              "url": "https://x.com/PeterDiamandis/status/2135421111584035103",
+              "author": "Peter H. Diamandis, MD",
+              "handle": "PeterDiamandis",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-22T17:04:01Z",
+              "summary": "Peter H. Diamandis says a 50-year-old founder has a statistical advantage over a 30-year-old at building a high-growth company. He finds that advantage especially exciting when AI agents help with technical execution.",
+              "why": "He argues AI agents help experienced founders, which widens the pool of founders worth backing."
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "intro": "Compute keeps turning into a tradable market, and Europe pushes for sovereign AI. Sentiment toward Anthropic and Bitcoin looks shakier.",
