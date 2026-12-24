@@ -1,1 +1,365 @@
-PLACEHOLDER
+{
+  "updated": "2026-12-24T07:16:00Z",
+  "posts": [
+    {
+      "url": "https://x.com/flopx_xyz/status/2135968244976742782",
+      "author": "Flopx",
+      "handle": "flopx_xyz",
+      "posted_utc": "2026-12-24T05:18:08Z",
+      "section": "prices",
+      "summary": "Flopx reports one GPU for a full day costs H100 64 dollars, H200 116, B200 216 and B300 345 from today's open index of marketplace prices.",
+      "views": 81
+    },
+    {
+      "url": "https://x.com/AnhDaDen811/status/2135965145130320170",
+      "author": "invoker🎮",
+      "handle": "AnhDaDen811",
+      "posted_utc": "2026-12-24T05:05:49Z",
+      "section": "markets",
+      "summary": "invoker states Polymarket now lets users trade the hourly rental prices of H100, B200 and B300 GPUs with markets tracking Ornn rental price indices, 0.01 percent taker fee and up to 3x leverage.",
+      "views": 537
+    },
+    {
+      "url": "https://x.com/OptionKing666/status/2135950136396169635",
+      "author": "456X",
+      "handle": "OptionKing666",
+      "posted_utc": "2026-12-24T04:06:11Z",
+      "section": "prices",
+      "summary": "456X reports NVIDIA B300 rental prices rose 5.5 percent week over week to 8.24 dollars per hour in Citi index while ORNNB200 dropped 3.4 percent to 8.62 and BofA using Silicon Data put B200 at 7.65 as of Dec 6.",
+      "views": 560
+    },
+    {
+      "url": "https://x.com/ReadTheOdds/status/2135924887126433860",
+      "author": "ReadTheOdds | Prediction Market Signals",
+      "handle": "ReadTheOdds",
+      "posted_utc": "2026-12-24T02:25:51Z",
+      "section": "markets",
+      "summary": "ReadTheOdds reports Ornn B300 rental index rose to 10.57 dollars per GPU hour on Dec 22 while Polymarket monthly average contract fell from 58 percent to 22.5 percent.",
+      "views": 9
+    },
+    {
+      "url": "https://x.com/stockmindsweb/status/2135903296787238958",
+      "author": "Stockmindsweb",
+      "handle": "stockmindsweb",
+      "posted_utc": "2026-12-24T01:00:03Z",
+      "section": "prices",
+      "summary": "Stockmindsweb reports B300 rental rates are up 66 percent year over year while H100 rates are up 51 percent year over year.",
+      "views": 634
+    },
+    {
+      "url": "https://x.com/stevehou/status/2135881994676687306",
+      "author": "Steve Hou",
+      "handle": "stevehou",
+      "posted_utc": "2026-12-23T23:35:24Z",
+      "section": "prices",
+      "summary": "Steve Hou states GPU rental current and market implied forwards are not sliding across the board based on the data Silicon Data tracks.",
+      "views": 9952
+    },
+    {
+      "url": "https://x.com/carmenli/status/2135874002832986316",
+      "author": "Carmen Li",
+      "handle": "carmenli",
+      "posted_utc": "2026-12-23T23:03:39Z",
+      "section": "markets",
+      "summary": "Carmen Li states Compute Exchange is hosting live sessions for buyers and providers ahead of its January GPU auctions on January 5 and January 7.",
+      "views": 1020
+    },
+    {
+      "url": "https://x.com/jon_langlois4/status/2135790542139408610",
+      "author": "i Got Options",
+      "handle": "jon_langlois4",
+      "posted_utc": "2026-12-23T17:32:00Z",
+      "section": "prices",
+      "summary": "i Got Options reports Ornn index 12/22 settle shows H100 at 2.79 dollars per hour down 4.1 percent, H200 at 5.01 down 13.5 percent and B200 at 7.86 down 13.4 percent versus one month ago.",
+      "views": 19
+    },
+    {
+      "url": "https://x.com/Dr_Crossroads/status/2135753953128149265",
+      "author": "Crossroads",
+      "handle": "Dr_Crossroads",
+      "posted_utc": "2026-12-23T15:06:37Z",
+      "section": "prices",
+      "summary": "Crossroads states prediction market odds do not best showcase GPU rental prices sliding and points to Silicon Data for a better composite impacting neoclouds.",
+      "views": 4482
+    },
+    {
+      "url": "https://x.com/_B3trance/status/2135715014216421694",
+      "author": "B3T",
+      "handle": "_B3trance",
+      "posted_utc": "2026-12-23T12:31:53Z",
+      "section": "markets",
+      "summary": "B3T states Polymarket offers perpetual contracts on the hourly rental price of NVIDIA H100, B200 and B300 GPUs settled against Ornn index of completed rentals with 0.01 percent taker fee and up to 3x leverage.",
+      "views": 3904
+    },
+    {
+      "url": "https://x.com/Polymarket/status/2135546529461232106",
+      "author": "Polymarket",
+      "handle": "Polymarket",
+      "posted_utc": "2026-12-23T01:22:23Z",
+      "section": "markets",
+      "summary": "Polymarket announces a new prediction market on whether the US will nationalize AI compute by a specified date.",
+      "views": 38186
+    },
+    {
+      "url": "https://x.com/Temperatur2com/status/2135623956778356828",
+      "author": "Temperature2.com",
+      "handle": "Temperatur2com",
+      "posted_utc": "2026-12-23T06:30:03Z",
+      "section": "prices",
+      "summary": "Temperature2.com reports Ornn Compute Price Index settled December 22 shows B200 at 7.86 dollars per hour down 13.4 percent in 30 days, H200 at 5.01 down 13.5 percent and H100 SXM at 2.79 down 4.1 percent.",
+      "views": 4
+    },
+    {
+      "url": "https://x.com/flopx_xyz/status/2135609463100875198",
+      "author": "Flopx",
+      "handle": "flopx_xyz",
+      "posted_utc": "2026-12-23T05:32:28Z",
+      "section": "prices",
+      "summary": "Flopx reports available this morning H100 64, B200 133 and B300 106. Over 7 days B300 at 14.44 dollars up 16 percent, B200 at 9.00 down 4.3 percent and H100 at 2.70 down 3.6 percent.",
+      "views": 82
+    },
+    {
+      "url": "https://x.com/alerts_app_/status/2135576090840084562",
+      "author": "Probable \u00b7 Polymarket Alerts",
+      "handle": "alerts_app_",
+      "posted_utc": "2026-12-23T03:19:51Z",
+      "section": "markets",
+      "summary": "Probable Polymarket Alerts reports odds for average Ornn H100 rental price in December 2026 above 2.80 dollars dropped from 62 percent to 51 percent on 4.9 million volume.",
+      "views": 16
+    },
+    {
+      "url": "https://x.com/ReadTheOdds/status/2135567043692802070",
+      "author": "ReadTheOdds | Prediction Market Signals",
+      "handle": "ReadTheOdds",
+      "posted_utc": "2026-12-23T02:43:54Z",
+      "section": "markets",
+      "summary": "ReadTheOdds reports Polymarket odds that December average B300 rental prices top 10.50 dollars per GPU hour jumped from 26.5 percent to 58 percent.",
+      "views": 13
+    },
+    {
+      "url": "https://x.com/carmenli/status/2135529116321603822",
+      "author": "Carmen Li",
+      "handle": "carmenli",
+      "posted_utc": "2026-12-23T00:13:12Z",
+      "section": "markets",
+      "summary": "Carmen Li states the first Compute Exchange auction cleared B300 at 6.50 dollars per GPU hour and the next auction on January 13 is for 3 year bare metal Nvidia B300 clusters across three regions.",
+      "views": 1992
+    },
+    {
+      "url": "https://x.com/zerohedge/status/2135500661340971229",
+      "author": "zerohedge",
+      "handle": "zerohedge",
+      "posted_utc": "2026-12-22T22:20:08Z",
+      "section": "prices",
+      "summary": "zerohedge reports GPU rental forward curves are sliding across the board even for B300s using Polymarket data.",
+      "views": 94957
+    },
+    {
+      "url": "https://x.com/unusual_whales/status/2135490226546151480",
+      "author": "unusual_whales",
+      "handle": "unusual_whales",
+      "posted_utc": "2026-12-22T21:38:40Z",
+      "section": "markets",
+      "summary": "unusual_whales states Polymarket traders give a 46 percent chance that Nvidia B300 GPUs will average over 10.50 dollars an hour to rent in January down from about 55 percent a week ago. B300s rented for 10.71 on December 13 per Ornn index.",
+      "views": 101183
+    },
+    {
+      "url": "https://x.com/costa__io/status/2135474000633454956",
+      "author": "Costa",
+      "handle": "costa__io",
+      "posted_utc": "2026-12-22T20:34:11Z",
+      "section": "prices",
+      "summary": "Costa reports H100 on Akash rose from 1.22 to 2.73 dollars an hour and A100 from 0.83 to 1.67 over the past year.",
+      "views": 1226
+    },
+    {
+      "url": "https://x.com/AIDailyNews_2x/status/2135451420044243282",
+      "author": "AI daily news",
+      "handle": "AIDailyNews_2x",
+      "posted_utc": "2026-12-22T19:04:27Z",
+      "section": "prices",
+      "summary": "AI daily news reports H100 at 2.79 dollars per hour up 3.0 percent in 7 days and B200 at 7.84 down 7.8 percent in 7 days.",
+      "views": 495
+    },
+    {
+      "url": "https://x.com/alerts_app_/status/2135398146633036133",
+      "author": "Probable \u00b7 Polymarket Alerts",
+      "handle": "alerts_app_",
+      "posted_utc": "2026-12-22T15:32:46Z",
+      "section": "markets",
+      "summary": "Probable Polymarket Alerts reports odds for average Ornn H200 rental price in December 2026 above 5.50 dollars jumped from 35 percent to 47 percent on 3.5 million volume.",
+      "views": 5
+    },
+    {
+      "url": "https://x.com/Temperatur2com/status/2135261568698904907",
+      "author": "Temperature2.com",
+      "handle": "Temperatur2com",
+      "posted_utc": "2026-12-22T06:30:03Z",
+      "section": "prices",
+      "summary": "Temperature2.com reports Ornn Compute Price Index settled December 21 shows B200 at 7.84 dollars per hour down 13.8 percent in 30 days, H200 at 4.63 down 22.8 percent and H100 SXM at 2.82 down 2.4 percent.",
+      "views": 4
+    },
+    {
+      "url": "https://x.com/z3sPtzQ6ABfKQJv/status/2135258305983402185",
+      "author": "Jason Morgan",
+      "handle": "z3sPtzQ6ABfKQJv",
+      "posted_utc": "2026-12-22T06:17:05Z",
+      "section": "prices",
+      "summary": "Jason Morgan states B300 rental rates are up 66 percent and the nearly four year old H100 is up 51 percent, citing SemiAnalysis data on GB300 performance versus Vera Rubin.",
+      "views": 115
+    },
+    {
+      "url": "https://x.com/_GARGAMELS/status/2135248647793348906",
+      "author": "GARGAMEL",
+      "handle": "_GARGAMELS",
+      "posted_utc": "2026-12-22T05:38:43Z",
+      "section": "prices",
+      "summary": "GARGAMEL reports Stifel says GPU rental prices are rising across generations with Hopper contracts renewing at up to 2x initial price and B300 rental rates climbed more than 60 percent since launch.",
+      "views": 181
+    },
+    {
+      "url": "https://x.com/oraclefunded/status/2135231363343085891",
+      "author": "Oracle Funded | Prop Firm",
+      "handle": "oraclefunded",
+      "posted_utc": "2026-12-22T04:30:02Z",
+      "section": "markets",
+      "summary": "Oracle Funded reports Polymarket odds for average Ornn B300 rental price in December 2026 above 10.50 dollars jumped from 12 cents to 27.5 cents in 50 minutes.",
+      "views": 10
+    },
+    {
+      "url": "https://x.com/lyAtomic/status/2135202633254363562",
+      "author": "Eden",
+      "handle": "lyAtomic",
+      "posted_utc": "2026-12-22T02:35:52Z",
+      "section": "financing",
+      "summary": "Eden reports data center financing accounted for about one fifth of the increase in Australian business debt this year according to Reserve Bank of Australia minutes, with some banks reaching exposure limits.",
+      "views": 17
+    },
+    {
+      "url": "https://x.com/carmenli/status/2135192418500706548",
+      "author": "Carmen Li",
+      "handle": "carmenli",
+      "posted_utc": "2026-12-22T01:55:17Z",
+      "section": "financing",
+      "summary": "Carmen Li states SiliconMark provides a signed timestamped record of hardware identity and measured performance for physical delivery, financing, lease returns and resale.",
+      "views": 682
+    },
+    {
+      "url": "https://x.com/alerts_app_/status/2135171897797054715",
+      "author": "Probable \u00b7 Polymarket Alerts",
+      "handle": "alerts_app_",
+      "posted_utc": "2026-12-22T00:33:44Z",
+      "section": "markets",
+      "summary": "Probable Polymarket Alerts reports odds for average Ornn H200 rental price in January 2027 above 4.50 dollars dropped from 76 percent to 65 percent on 2.6 million volume.",
+      "views": 4
+    },
+    {
+      "url": "https://x.com/alerts_app_/status/2135149144415089041",
+      "author": "Probable \u00b7 Polymarket Alerts",
+      "handle": "alerts_app_",
+      "posted_utc": "2026-12-21T23:03:19Z",
+      "section": "markets",
+      "summary": "Probable Polymarket Alerts reports odds for average Ornn B300 rental price in January 2027 above 10.00 dollars dropped from 62 percent to 51 percent on 3.8 million volume.",
+      "views": 11
+    },
+    {
+      "url": "https://x.com/MrktMovingStats/status/2135106163737788882",
+      "author": "Market Moving Stats",
+      "handle": "MrktMovingStats",
+      "posted_utc": "2026-12-21T20:12:32Z",
+      "section": "markets",
+      "summary": "Market Moving Stats states Polymarket assigns a 12 percent chance that the average Ornn H200 rental price will stay at or below 6.50 dollars in January 2027, down from 30 percent over six days.",
+      "views": 6
+    },
+    {
+      "url": "https://x.com/Bearlovesbull/status/2135083215673024889",
+      "author": "BearLovesBull",
+      "handle": "Bearlovesbull",
+      "posted_utc": "2026-12-21T18:41:21Z",
+      "section": "prices",
+      "summary": "BearLovesBull reports Citadel Securities notes NVIDIA B200 GPU rental rates have reached 7.50 dollars per hour up approximately 75 percent year to date and one year forward starting rates have risen 84 percent year to date.",
+      "views": 1559
+    },
+    {
+      "url": "https://x.com/OrnnExchange/status/2135033551472988251",
+      "author": "Ornn",
+      "handle": "OrnnExchange",
+      "posted_utc": "2026-12-21T15:24:00Z",
+      "section": "markets",
+      "summary": "Ornn states users can match compute to workload by buying reserved, on demand or spot GPUs on Ornn.",
+      "views": 1426
+    },
+    {
+      "url": "https://x.com/MrktMovingStats/status/2134902493242888251",
+      "author": "Market Moving Stats",
+      "handle": "MrktMovingStats",
+      "posted_utc": "2026-12-21T06:43:13Z",
+      "section": "markets",
+      "summary": "Market Moving Stats states Polymarket assigns a 26 percent chance that the average B200 rental index will top 8.50 dollars in January 2027, with 7.00 at 84 percent, 7.50 at 66 percent and 8.00 at 46 percent.",
+      "views": 4
+    },
+    {
+      "url": "https://x.com/LusshusLezlife/status/2134900031023177872",
+      "author": "Carter",
+      "handle": "LusshusLezlife",
+      "posted_utc": "2026-12-21T06:33:26Z",
+      "section": "prices",
+      "summary": "Carter reports Nebius lists B300 at 9.50 dollars per hour versus 18.80 on CoreWeave and B200 at 8.50 versus 14.38, noting Nebius average hourly GPU rates rose over 20 percent quarter over quarter.",
+      "views": 678
+    },
+    {
+      "url": "https://x.com/Temperatur2com/status/2134899183022748129",
+      "author": "Temperature2.com",
+      "handle": "Temperatur2com",
+      "posted_utc": "2026-12-21T06:30:04Z",
+      "section": "prices",
+      "summary": "Temperature2.com reports Ornn Compute Price Index settled December 20 shows B200 at 7.87 dollars per hour down 13.5 percent in 30 days, H200 at 5.21 down 15.1 percent and H100 SXM at 2.63 down 9.3 percent.",
+      "views": 5
+    },
+    {
+      "url": "https://x.com/ShortStopMedia/status/2134852927080567183",
+      "author": "Short Stop Media",
+      "handle": "ShortStopMedia",
+      "posted_utc": "2026-12-21T03:26:16Z",
+      "section": "financing",
+      "summary": "Short Stop Media reports OpenAI lenders are shortening chip backed loans from five years to as short as three and Sharon AI closed a 400 million dollar GPU backed loan from Brookfield at 12.67 percent.",
+      "views": 78
+    },
+    {
+      "url": "https://x.com/outliercapx/status/2134778097014542779",
+      "author": "Outlier Capital",
+      "handle": "outliercapx",
+      "posted_utc": "2026-12-20T22:28:55Z",
+      "section": "prices",
+      "summary": "Outlier Capital states Citadel notes B200 spot rental rates hit 7.50 dollars per hour up 75 percent year to date and one year forward contracts jumped 84 percent.",
+      "views": 7460
+    },
+    {
+      "url": "https://x.com/pequityresearch/status/2134710423182033033",
+      "author": "P Equity Research",
+      "handle": "pequityresearch",
+      "posted_utc": "2026-12-20T18:00:00Z",
+      "section": "prices",
+      "summary": "P Equity Research states Citadel notes B200 rental rates now at 7.50 dollars per hour a 75 percent year to date increase and one year forward contracts have risen 84 percent.",
+      "views": 15283
+    },
+    {
+      "url": "https://x.com/ComputeDesk/status/2134684532192473089",
+      "author": "ComputeDesk",
+      "handle": "ComputeDesk",
+      "posted_utc": "2026-12-20T16:17:07Z",
+      "section": "prices",
+      "summary": "ComputeDesk states the average price per token on OpenRouter fell 85 percent while B300 rental prices climbed 67 percent according to DESKB300.",
+      "views": 1031
+    },
+    {
+      "url": "https://x.com/OrnnExchange/status/2134683073211986051",
+      "author": "Ornn",
+      "handle": "OrnnExchange",
+      "posted_utc": "2026-12-20T16:11:19Z",
+      "section": "prices",
+      "summary": "Ornn states its index shows H100, B300 and B200 rental prices all fell this week led by H100 down 10 percent, while CoreWeave closed a 4.3 billion dollar loan at 7.4 percent implied yield.",
+      "views": 1966
+    }
+  ]
+}
