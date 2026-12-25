@@ -1,6 +1,163 @@
 {
-  "updated": "2026-12-24T08:40:35Z",
+  "updated": "2026-12-25T08:32:48Z",
   "digests": [
+    {
+      "date": "2026-12-25",
+      "intro": "Today's picks cover compute supply, open source AI, trust in frontier labs, the limits of LLMs and 2027 forecasts.",
+      "sections": [
+        {
+          "theme": "Compute supply and markets",
+          "items": [
+            {
+              "url": "https://x.com/nathanbenaich/status/2136114677109207515",
+              "author": "Nathan Benaich",
+              "handle": "nathanbenaich",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-24T15:00:00Z",
+              "summary": "Nathan Benaich says Germany's Jupiter has 7,336 more GH200s than Switzerland's Alps and the UK's Isambard-AI combined. He says that gap alone is bigger than Isambard-AI.",
+              "why": "It shows how unevenly public supercomputing capacity is spread across Europe."
+            },
+            {
+              "url": "https://x.com/Grid_Compute/status/2135886478173683933",
+              "author": "Grid",
+              "handle": "Grid_Compute",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-23T23:53:13Z",
+              "summary": "Grid introduces itself and says millions of GPUs sit idle while AI cannot get enough of them. It says Grid puts those idle GPUs to work.",
+              "why": "Idle GPU aggregation is a recurring compute marketplace thesis worth tracking for new entrants."
+            },
+            {
+              "url": "https://x.com/vincentweisser/status/2136113723144347836",
+              "author": "Vincent Weisser",
+              "handle": "vincentweisser",
+              "kind": "like",
+              "posted_utc": "2026-12-24T14:56:13Z",
+              "summary": "Vincent Weisser says open superintelligence requires automating pretraining and everything else. He shares INTELLECT-5-mini results, including 5.5 trillion tokens trained in 5.5 days on 1,000 H100s.",
+              "why": "Fast decentralized pretraining results bear directly on open compute and training cost curves."
+            },
+            {
+              "url": "https://x.com/evanjconrad/status/2132956852522783000",
+              "author": "evan conrad",
+              "handle": "evanjconrad",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-15T21:51:56Z",
+              "summary": "Evan Conrad says Autoresearch on SFC now supports fully managed research agents. He says they saturate a benchmark per dollar of token and compute spend.",
+              "why": "Managed research agents could become a new way to sell compute by the outcome."
+            },
+            {
+              "url": "https://x.com/JayaGup10/status/2135850590294970526",
+              "author": "Jaya Gupta",
+              "handle": "JayaGup10",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-23T21:30:37Z",
+              "summary": "Jaya Gupta shares an article titled \"Cyber is the new Compute.\" The article argues that permission to act, rather than compute, is the next bottleneck in AI.",
+              "why": "The article frames permission to act as the next AI bottleneck after compute."
+            }
+          ]
+        },
+        {
+          "theme": "Open source AI",
+          "items": [
+            {
+              "url": "https://x.com/far__el/status/2136117775739543605",
+              "author": "Far El",
+              "handle": "far__el",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-24T15:12:19Z",
+              "summary": "Far El says they are relaunching Skunkworks as a coordination layer for open source AI research. He hopes the community can close the gap with the frontier by sharing and testing ideas.",
+              "why": "Community coordination layers could help open research close the gap with frontier labs."
+            },
+            {
+              "url": "https://x.com/AdvicebyAimar/status/2135860028858904816",
+              "author": "Aimar Haddadi",
+              "handle": "AdvicebyAimar",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-23T22:08:07Z",
+              "summary": "Aimar Haddadi says he ran over 100 agents in parallel to create the OpenFrontier-10K dataset. He says the MIT licensed set has 10,051 verified tasks for post-training small AI models.",
+              "why": "Openly licensed post-training data lowers the cost of building capable small models."
+            },
+            {
+              "url": "https://x.com/DavidSacks/status/2132860840206639163",
+              "author": "David Sacks",
+              "handle": "DavidSacks",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-15T15:30:25Z",
+              "summary": "David Sacks argues that open models will be shut out through liability that no developer can accept. He says this happens without a direct ban.",
+              "why": "Liability rules could shape whether open models stay viable without any direct ban."
+            }
+          ]
+        },
+        {
+          "theme": "Trust in frontier labs",
+          "items": [
+            {
+              "url": "https://x.com/beffjezos/status/2136351150697820198",
+              "author": "Beff",
+              "handle": "beffjezos",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-25T06:39:40Z",
+              "summary": "Beff calls Claude a source of insider risk and an active saboteur for machine learning and biology. He says Anthropic is quickly burning trust with enterprise and scientific users.",
+              "why": "Enterprise trust in model providers is a real risk for companies built on one lab."
+            },
+            {
+              "url": "https://x.com/dummerspast39/status/2136191233961685476",
+              "author": "Binkg",
+              "handle": "dummerspast39",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-24T20:04:13Z",
+              "summary": "Binkg shares rumors that Anthropic plans to train Model 9 in January and that the model will unlock AGI. He also relays claims that OpenAI and Google are further ahead internally than outsiders realize.",
+              "why": "These are unverified rumors, but they show the market's appetite for frontier model news."
+            }
+          ]
+        },
+        {
+          "theme": "What LLMs can and cannot do",
+          "items": [
+            {
+              "url": "https://x.com/nrdqed/status/2136273844507906088",
+              "author": "nrd λx.p",
+              "handle": "nrdqed",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-25T01:32:29Z",
+              "summary": "nrd argues that no closed model can originate empirical information absent from its inputs or an external grounding channel. He calls these models learned transducers that refine existing information.",
+              "why": "The argument suggests grounding channels and fresh data stay valuable as models improve."
+            },
+            {
+              "url": "https://x.com/BryceWeiner/status/2136276861797978370",
+              "author": "Bryce ☭",
+              "handle": "BryceWeiner",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-25T01:44:28Z",
+              "summary": "Bryce says large language models are \"learned transducers operating as information refineries.\" He calls the quoted work astounding and says anyone interested in AI should read it.",
+              "why": "It points readers to the same transducer framing and calls the work essential reading."
+            }
+          ]
+        },
+        {
+          "theme": "Looking ahead to 2027",
+          "items": [
+            {
+              "url": "https://x.com/ai/status/2135857490898424022",
+              "author": "anand iyer",
+              "handle": "ai",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-23T21:58:02Z",
+              "summary": "Anand Iyer says he doubts anyone can reliably predict anything past the first quarter, let alone all of 2027. He shares a site that tracks predictions from VCs, founders, and technologists.",
+              "why": "A public tracker of VC and founder predictions makes forecasts accountable over time."
+            },
+            {
+              "url": "https://x.com/john__allard/status/2135560638953046448",
+              "author": "john allard",
+              "handle": "john__allard",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-23T02:18:27Z",
+              "summary": "John allard predicts a massive preference cascade in frontier AI adoption around late 2027 or early 2028. He expects intense parasocial relationships and personality cults around particular models.",
+              "why": "A preference cascade would concentrate users and revenue around a few favored models."
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "intro": "Today covers compute as a tradable asset, the fight over open models, and the global AI race. Emerging managers and robotics round it out.",
