@@ -1,1 +1,59 @@
-PLACEHOLDER
+{
+  "updated": "2026-12-25T07:19:00Z",
+  "posts": [
+    {
+      "url": "https://x.com/Adamtalks11/status/2136334411172110666",
+      "author": "Adam Talks",
+      "handle": "Adamtalks11",
+      "posted_utc": "2026-12-25T05:33:09Z",
+      "section": "financing",
+      "summary": "Adam Talks states SoftBank paused SB Energy IPO, putting its 500 billion dollar Ohio AI data center financing and Nvidia 105 billion credit backstop under pressure.",
+      "views": 42
+    },
+    {
+      "url": "https://x.com/FY30Turbo/status/2136333093514674279",
+      "author": "FY30Turbo",
+      "handle": "FY30Turbo",
+      "posted_utc": "2026-12-25T05:27:55Z",
+      "section": "prices",
+      "summary": "FY30Turbo reports Ornn data as of December 23 shows H100 at 2.6, H200 at 5.0, B200 at 7.9 and B300 at 10.1 dollars per hour, with week over week changes of -2.3 percent, -1.0, -7.0 and -0.8 percent.",
+      "views": 610
+    },
+    {
+      "url": "https://x.com/ReadTheOdds/status/2136285491838189626",
+      "author": "ReadTheOdds | Prediction Market Signals",
+      "handle": "ReadTheOdds",
+      "posted_utc": "2026-12-25T02:18:46Z",
+      "section": "markets",
+      "summary": "ReadTheOdds reports Ornn B300 daily rental index fell from 10.57 to 10.10 dollars per GPU hour from December 22 to 23, with Polymarket December average above 10.50 at 25 percent.",
+      "views": 5
+    },
+    {
+      "url": "https://x.com/sreekanti/status/2136254428760207569",
+      "author": "Kumar Sreekanti",
+      "handle": "sreekanti",
+      "posted_utc": "2026-12-25T00:15:20Z",
+      "section": "financing",
+      "summary": "Kumar Sreekanti states small neoclouds are borrowing at up to 15 percent to buy Nvidia chips based on multiyear contracts often with startup customers, citing The Information.",
+      "views": 235
+    },
+    {
+      "url": "https://x.com/PredictionsScan/status/2136239486358970509",
+      "author": "Predictions Scan",
+      "handle": "PredictionsScan",
+      "posted_utc": "2026-12-24T23:15:57Z",
+      "section": "markets",
+      "summary": "Predictions Scan reports Polymarket odds for average Ornn H200 rental price in January 2027 above 4.50 dollars rose from 64.3 percent to 69.5 percent.",
+      "views": 277
+    },
+    {
+      "url": "https://x.com/blitzlab_app/status/2136233053202899329",
+      "author": "BlitzLab | Numbers First",
+      "handle": "blitzlab_app",
+      "posted_utc": "2026-12-24T22:50:23Z",
+      "section": "financing",
+      "summary": "BlitzLab reports CoreWeave has 132.5 billion dollars in backlog, 46.87 billion in debt and 5.08 billion in insider sales, with S&P cutting NVIDIA over customer credit risk.",
+      "views": 470
+    }
+  ]
+}
