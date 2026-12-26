@@ -1,6 +1,181 @@
 {
-  "updated": "2026-12-25T08:32:48Z",
+  "updated": "2026-12-26T08:34:02Z",
   "digests": [
+    {
+      "date": "2026-12-26",
+      "intro": "Today's picks cover compute markets, open models, how AI reshapes software, the AGI race and crypto and macro signals.",
+      "sections": [
+        {
+          "theme": "Compute markets",
+          "items": [
+            {
+              "url": "https://x.com/friedmandave/status/2136457861584818323",
+              "author": "Dave Friedman",
+              "handle": "friedmandave",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-25T13:43:42Z",
+              "summary": "Dave Friedman says this is one of the better explorations of the compute markets that he has seen.",
+              "why": "It points to an analysis of compute markets that Dave Friedman rates highly."
+            },
+            {
+              "url": "https://x.com/wayne_nelmz/status/2131557117559791723",
+              "author": "wayne nelms",
+              "handle": "wayne_nelmz",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-12T01:09:53Z",
+              "summary": "Wayne Nelms quotes an Ornn post about relisting idle GPU capacity. He says many people assume this already existed and calls it a sign of a successful product.",
+              "why": "Relisting idle GPU capacity adds supply liquidity, a key building block for compute marketplaces."
+            }
+          ]
+        },
+        {
+          "theme": "Open models and decentralized AI",
+          "items": [
+            {
+              "url": "https://x.com/0xBurdete/status/2131476810462355523",
+              "author": "Burdete",
+              "handle": "0xBurdete",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-11T19:50:47Z",
+              "summary": "Burdete says Igor Babuschkin showed a fine-tuned open model beating Claude on one workflow, far cheaper. He claims it took one prompt and $46.",
+              "why": "If the claim holds, cheap fine-tuning of open models could undercut frontier APIs on narrow workflows."
+            },
+            {
+              "url": "https://x.com/themethodshow/status/2131441084274475192",
+              "author": "The Method",
+              "handle": "themethodshow",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-11T17:28:49Z",
+              "summary": "The Method shares episode 4, an interview with Prime Intellect CEO Vincent Weisser. It covers open superintelligence, autonomous AI agents in science, and decentralizing intelligence.",
+              "why": "Prime Intellect's views on decentralized intelligence matter for open compute networks."
+            },
+            {
+              "url": "https://x.com/general_compute/status/2131437732064825700",
+              "author": "General Compute",
+              "handle": "general_compute",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-11T17:15:30Z",
+              "summary": "General Compute announces a cyber defense tool for red and blue teams. It pairs abliterated open-weights models with ultrafast inference and runs its harness locally in the terminal.",
+              "why": "It shows a fast inference provider moving into security tools built on open-weights models."
+            }
+          ]
+        },
+        {
+          "theme": "How AI reshapes software and firms",
+          "items": [
+            {
+              "url": "https://x.com/naval/status/2136293319206633670",
+              "author": "Naval",
+              "handle": "naval",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-25T02:49:52Z",
+              "summary": "Naval says tools, aggregators, and utilities will be wiped out, while multiplayer experiences survive. He says e-commerce and systems of record become APIs with compressed margins, and the OS goes invisible.",
+              "why": "Naval's map of what AI destroys and spares is a useful screen for software investments."
+            },
+            {
+              "url": "https://x.com/jonaslaeben/status/2136377242133385602",
+              "author": "Jonas Laeben",
+              "handle": "jonaslaeben",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-25T08:23:21Z",
+              "summary": "Jonas Laeben says year-end lists rank the same names. He bets the 2027 breakout will quietly put AI into real production work while others still run pilots.",
+              "why": "The bet favors startups that ship AI into production over those still selling pilots."
+            },
+            {
+              "url": "https://x.com/loganallc/status/2135900043097870826",
+              "author": "Logan",
+              "handle": "loganallc",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-24T00:47:08Z",
+              "summary": "Logan introduces The Hyperfirm and says the singularity is here. He says people must build an ark to survive the flood.",
+              "why": "It is one more founder framing the singularity as an urgent call to build."
+            },
+            {
+              "url": "https://x.com/mishavitels/status/2133215896898351349",
+              "author": "Misha Vitels",
+              "handle": "mishavitels",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-16T15:01:17Z",
+              "summary": "Misha Vitels announces the launch of Orbit, a place to keep everyone you know in one place. He says the team wanted to use AI to bring people closer together.",
+              "why": "Orbit is a fresh consumer AI launch aimed at relationships rather than productivity."
+            }
+          ]
+        },
+        {
+          "theme": "The AGI race and forecasts",
+          "items": [
+            {
+              "url": "https://x.com/naval/status/2136508941429600554",
+              "author": "Naval",
+              "handle": "naval",
+              "kind": "like",
+              "posted_utc": "2026-12-25T17:06:40Z",
+              "summary": "Naval asks whether whoever hits ASI first would actively stop everyone else. He asks whether other labs would catch up quickly, and says the race has first strike vibes.",
+              "why": "The first strike framing raises the stakes of the frontier lab race for investors."
+            },
+            {
+              "url": "https://x.com/tyay2015/status/2136019058491568444",
+              "author": "Julian",
+              "handle": "tyay2015",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-24T08:40:03Z",
+              "summary": "Julian recounts David Scott Patterson's claim that technological progress stops in 2030. He says Patterson expects superintelligence to solve every solvable problem within a few years.",
+              "why": "A 2030 endpoint for progress is an extreme forecast worth weighing against fund horizons."
+            },
+            {
+              "url": "https://x.com/Scobleizer/status/2133672239577055674",
+              "author": "Robert Scoble",
+              "handle": "Scobleizer",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-17T21:14:38Z",
+              "summary": "Robert Scoble says one of the best AI investors shared a long list of predictions. He wrote that he saw none that are \"probably wrong.\"",
+              "why": "It points to a long list of AI predictions from an investor Scoble rates highly."
+            },
+            {
+              "url": "https://x.com/ylecun/status/2132167442856300956",
+              "author": "Yann LeCun",
+              "handle": "ylecun",
+              "kind": "like",
+              "posted_utc": "2026-12-13T17:35:06Z",
+              "summary": "Yann LeCun argues that dropping out of a PhD is usually a regret. He says AI progress will raise demand for people with advanced degrees.",
+              "why": "LeCun's view suggests deep technical talent grows more valuable as AI advances."
+            }
+          ]
+        },
+        {
+          "theme": "Crypto and macro signals",
+          "items": [
+            {
+              "url": "https://x.com/apagut/status/2132827004265181299",
+              "author": "Alex Agut",
+              "handle": "apagut",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-15T13:15:58Z",
+              "summary": "Alex Agut, who says he is a former Bitcoin company CEO, agrees with a post claiming Bitcoin is over. He says greed and egos corrupted Bitcoin and special interests hijacked the project.",
+              "why": "A self-described former Bitcoin CEO turning bearish is a sentiment signal worth noting."
+            },
+            {
+              "url": "https://x.com/TheEconomist/status/2135933569604227478",
+              "author": "The Economist",
+              "handle": "TheEconomist",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-24T03:00:21Z",
+              "summary": "The Economist says America's advantages over Europe include the world's reserve currency and a growing economy. It says Europe's disadvantage can be summed up in one word: France.",
+              "why": "Europe's growth gap with America shapes where AI and compute companies choose to scale."
+            },
+            {
+              "url": "https://x.com/thewhiteboxAI/status/2136062810589147318",
+              "author": "Ignacio de Gregorio",
+              "handle": "thewhiteboxAI",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-24T11:33:54Z",
+              "summary": "Ignacio de Gregorio says it is so obvious that even The Economist sees it. He says Europe has no future, at least not while the euro rescues France and thereby kills the euro.",
+              "why": "It shows the Economist's critique of Europe spreading among AI commentators."
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "intro": "Today's picks cover compute supply, open source AI, trust in frontier labs, the limits of LLMs and 2027 forecasts.",
