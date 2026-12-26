@@ -1,6 +1,60 @@
 {
-  "updated": "2026-12-25T07:19:00Z",
+  "updated": "2026-12-26T07:17:27Z",
   "posts": [
+    {
+      "url": "https://x.com/Kalshi/status/2136720494179352932",
+      "author": "Kalshi",
+      "handle": "Kalshi",
+      "posted_utc": "2026-12-26T07:07:18Z",
+      "section": "financing",
+      "summary": "Kalshi reports New York extends its freeze on new large data centers through 2027.",
+      "views": 6684
+    },
+    {
+      "url": "https://x.com/FuturesWire/status/2136718489062629568",
+      "author": "Futures Wire",
+      "handle": "FuturesWire",
+      "posted_utc": "2026-12-26T06:59:20Z",
+      "section": "markets",
+      "summary": "Futures Wire reports Polymarket odds for the average Ornn H200 rental price in January 2027 above 4.50 dollars fell from 61.2 percent to 55.86 percent in one hour.",
+      "views": 109
+    },
+    {
+      "url": "https://x.com/YipKane/status/2136705716736139267",
+      "author": "KaneYip.eth",
+      "handle": "YipKane",
+      "posted_utc": "2026-12-26T06:08:35Z",
+      "section": "financing",
+      "summary": "KaneYip.eth states median GPU backed loan spreads are SOFR plus 350 basis points across 16 deals in a December 25 registry update with 51 financings totaling 38.9 billion dollars for 20 borrowers.",
+      "views": 16
+    },
+    {
+      "url": "https://x.com/techfund1/status/2136698592504995887",
+      "author": "Tech Fund",
+      "handle": "techfund1",
+      "posted_utc": "2026-12-26T05:40:17Z",
+      "section": "financing",
+      "summary": "Tech Fund reports Evercore ISI lowered its 2028 neocloud revenue estimate for Nvidia by 65 percent to 64 billion dollars citing financing challenges at Firmus Lambda and Nscale and cut the 2028 deployment assumption to 2.1 GW from 5.3 GW.",
+      "views": 1337
+    },
+    {
+      "url": "https://x.com/ReadTheOdds/status/2136653803512598815",
+      "author": "ReadTheOdds | Prediction Market Signals",
+      "handle": "ReadTheOdds",
+      "posted_utc": "2026-12-26T02:42:18Z",
+      "section": "prices",
+      "summary": "ReadTheOdds reports Ornn December 24 B300 rental index dipped to 9.99 dollars per GPU hour from 10.10 and Polymarket odds for December average above 10.50 fell to 12.5 percent from 25 percent.",
+      "views": 6
+    },
+    {
+      "url": "https://x.com/AIpredictionss/status/2136653697404809701",
+      "author": "AI prediction Radar",
+      "handle": "AIpredictionss",
+      "posted_utc": "2026-12-26T02:41:53Z",
+      "section": "markets",
+      "summary": "AI prediction Radar lists Polymarket odds for average Ornn B200 rental price in February 2027 above 7.50 dollars at 57 percent above 8.00 at 42 percent above 8.50 at 29 percent and above 9.00 at 20 percent.",
+      "views": 8
+    },
     {
       "url": "https://x.com/Adamtalks11/status/2136334411172110666",
       "author": "Adam Talks",
