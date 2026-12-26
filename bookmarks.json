@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-25T08:16:10Z",
+  "updated": "2026-12-26T08:18:43Z",
   "items": [
+    {
+      "url": "https://x.com/naval/status/2136508941429600554",
+      "author": "Naval",
+      "handle": "naval",
+      "posted_utc": "2026-12-25T17:06:40Z",
+      "kind": "like",
+      "summary": "Naval asks whether whoever hits ASI first would actively stop everyone else. He asks whether other labs would catch up quickly, and says the race has first strike vibes."
+    },
+    {
+      "url": "https://x.com/friedmandave/status/2136457861584818323",
+      "author": "Dave Friedman",
+      "handle": "friedmandave",
+      "posted_utc": "2026-12-25T13:43:42Z",
+      "kind": "bookmark",
+      "summary": "Dave Friedman says this is one of the better explorations of the compute markets that he has seen."
+    },
+    {
+      "url": "https://x.com/jonaslaeben/status/2136377242133385602",
+      "author": "Jonas Laeben",
+      "handle": "jonaslaeben",
+      "posted_utc": "2026-12-25T08:23:21Z",
+      "kind": "bookmark",
+      "summary": "Jonas Laeben says year-end lists rank the same names. He bets the 2027 breakout will quietly put AI into real production work while others still run pilots."
+    },
     {
       "url": "https://x.com/beffjezos/status/2136351150697820198",
       "author": "Beff",
@@ -16,6 +40,14 @@
       "posted_utc": "2026-12-25T04:37:00Z",
       "kind": "like",
       "summary": "General Intelligence Labs posts three eyes emojis and quotes a post about working through Christmas. The quoted post says its author is excited for next year and will see people at CES."
+    },
+    {
+      "url": "https://x.com/naval/status/2136293319206633670",
+      "author": "Naval",
+      "handle": "naval",
+      "posted_utc": "2026-12-25T02:49:52Z",
+      "kind": "bookmark",
+      "summary": "Naval says tools, aggregators, and utilities will be wiped out, while multiplayer experiences survive. He says e-commerce and systems of record become APIs with compressed margins, and the OS goes invisible."
     },
     {
       "url": "https://x.com/BryceWeiner/status/2136276861797978370",
@@ -66,12 +98,28 @@
       "summary": "Vincent Weisser says open superintelligence requires automating pretraining and everything else. He shares INTELLECT-5-mini results, including 5.5 trillion tokens trained in 5.5 days on 1,000 H100s."
     },
     {
+      "url": "https://x.com/thewhiteboxAI/status/2136062810589147318",
+      "author": "Ignacio de Gregorio",
+      "handle": "thewhiteboxAI",
+      "posted_utc": "2026-12-24T11:33:54Z",
+      "kind": "bookmark",
+      "summary": "Ignacio de Gregorio says it is so obvious that even The Economist sees it. He says Europe has no future, at least not while the euro rescues France and thereby kills the euro."
+    },
+    {
       "url": "https://x.com/tyay2015/status/2136019058491568444",
       "author": "Julian",
       "handle": "tyay2015",
       "posted_utc": "2026-12-24T08:40:03Z",
       "kind": "bookmark",
       "summary": "Julian recounts David Scott Patterson's claim that technological progress stops in 2030. He says Patterson expects superintelligence to solve every solvable problem within a few years."
+    },
+    {
+      "url": "https://x.com/TheEconomist/status/2135933569604227478",
+      "author": "The Economist",
+      "handle": "TheEconomist",
+      "posted_utc": "2026-12-24T03:00:21Z",
+      "kind": "bookmark",
+      "summary": "The Economist says America's advantages over Europe include the world's reserve currency and a growing economy. It says Europe's disadvantage can be summed up in one word: France."
     },
     {
       "url": "https://x.com/loganallc/status/2135900043097870826",
@@ -752,54 +800,6 @@
       "posted_utc": "2026-12-11T17:15:30Z",
       "kind": "bookmark",
       "summary": "General Compute announces a cyber defense tool for red and blue teams. It pairs abliterated open-weights models with ultrafast inference and runs its harness locally in the terminal."
-    },
-    {
-      "url": "https://x.com/USDai_Official/status/2131426253513089523",
-      "author": "USD.AI",
-      "handle": "USDai_Official",
-      "posted_utc": "2026-12-11T16:29:53Z",
-      "kind": "bookmark",
-      "summary": "USD.AI shares an article titled \"Introducing Compute IQ: Consistent Underwriting for GPU Financing\"."
-    },
-    {
-      "url": "https://x.com/GavinSBaker/status/2131411653769974205",
-      "author": "Gavin Baker",
-      "handle": "GavinSBaker",
-      "posted_utc": "2026-12-11T15:31:52Z",
-      "kind": "like",
-      "summary": "Gavin Baker argues open-source AI is profoundly American. He says he does not want two or three companies choosing which values AI models embed."
-    },
-    {
-      "url": "https://x.com/AlpacaAurelius/status/2131411325037277599",
-      "author": "Carnivore Aurelius ©🥩 ☀️🦙",
-      "handle": "AlpacaAurelius",
-      "posted_utc": "2026-12-11T15:30:34Z",
-      "kind": "like",
-      "summary": "Carnivore Aurelius argues that cold plunging right after lifting can blunt muscle gains. He says a sauna can raise growth hormone several times above normal."
-    },
-    {
-      "url": "https://x.com/daveg/status/2131374534586495108",
-      "author": "David Galbraith",
-      "handle": "daveg",
-      "posted_utc": "2026-12-11T13:04:22Z",
-      "kind": "bookmark",
-      "summary": "David Galbraith argues China is now the best place for venture capital. He quotes a post saying Hong Kong's new bill removes taxes on capital gains and carried interest."
-    },
-    {
-      "url": "https://x.com/Sim_Pop/status/2131343618476511463",
-      "author": "SP 🔥",
-      "handle": "Sim_Pop",
-      "posted_utc": "2026-12-11T11:01:31Z",
-      "kind": "bookmark",
-      "summary": "SP argues open AI is essential infrastructure for a free society. The thread draws on a report by cryptographer Nadim Kobeissi on frontier science concentrating in a few AI labs."
-    },
-    {
-      "url": "https://x.com/SarahSenobari/status/2131334121045553188",
-      "author": "sarah",
-      "handle": "SarahSenobari",
-      "posted_utc": "2026-12-11T10:23:47Z",
-      "kind": "bookmark",
-      "summary": "Sarah says Black Forest Labs ended location-based pay. She says every salary in every office now follows San Francisco rates to keep talent density."
     }
   ]
 }
