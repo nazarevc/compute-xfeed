@@ -1,30 +1,30 @@
 {
-  "updated": "2026-12-25T08:30:00Z",
-  "as_of": "2026-12-25",
+  "updated": "2026-12-26T08:30:00Z",
+  "as_of": "2026-12-26",
   "title": "H100 SXM Pricing Index",
   "subtitle": "Public marketplace & list quotes \u2022 multiple sources",
   "sources": ["gpucompare.com", "Price of Compute", "Azure Retail Prices API (via secondary)", "AI Compute Tracker", "Vast.ai", "RunPod", "ComputeTick", "Compute Census", "SemiAnalysis (composite notes)", "gpuidle.com", "Aliteq", "GPU Ledger"],
   "spread": {
-    "low": 1.79,
+    "low": 1.99,
     "high": 12.29,
-    "multiple": 6.9,
+    "multiple": 6.2,
     "unit": "USD per GPU-hour"
   },
   "categories": [
     {
       "name": "Lowest public quote",
-      "price": 1.79,
-      "notes": "Vast.ai marketplace floors observed $1.79 on-demand (gpuidle, Aliteq, GPU Ledger as of Dec 25 morning UTC); other low on-demand listings include gpucompare $1.93 at Vast.ai, Voltage Park $1.99, RunPod Community ~$2.69"
+      "price": 1.99,
+      "notes": "Voltage Park on-demand ~$1.99 (Price of Compute); Vast.ai marketplace floors observed $1.60–2.16 across trackers (gpucompare, Aliteq, gpuidle); RunPod Community ~$2.69; other low listings $2.00–2.70"
     },
     {
       "name": "Marketplaces & neoclouds median",
-      "price": 4.40,
-      "notes": "gpuidle median of each provider’s cheapest $4.40 across 18 providers; gpucompare market median $4.47 across 24; Price of Compute overall median $3.99 across 26; AI Compute Tracker specialist median $3.99; ComputeTick $4.50; typical cluster near $4.00–4.50"
+      "price": 4.20,
+      "notes": "Price of Compute overall median $3.99 across 25–26 providers (neo-cloud $3.99, marketplace ~$2.58–2.65); gpucompare market median $4.47–4.48 across 24; AI Compute Tracker specialist ~$3.99; ComputeTick $4.50; Gloom $4.25; typical cluster near $4.00–4.50"
     },
     {
       "name": "Azure on-demand list (ND96isr H100 v5)",
       "price": 12.29,
-      "notes": "$98.32/hr instance / 8 GPUs (eastus and other US regions, Azure Retail Prices API observed Dec 25); non-IB variants listed ~$11.06; regional outliers higher"
+      "notes": "$98.32/hr instance / 8 GPUs (eastus and other US regions, Azure Retail Prices API); non-IB variants ~$11.06; regional outliers higher in some trackers"
     },
     {
       "name": "Highest public quote",
@@ -35,12 +35,12 @@
   "comparisons": [
     {
       "label": "Hyperscaler premium",
-      "detail": "Azure ~$12.29 and Google ~$11.06 vs marketplace floors ~$1.79 and specialist/neocloud medians ~$3.99–4.47"
+      "detail": "Azure ~$12.29 and Google ~$11.06 vs marketplace floors ~$1.99 and specialist/neocloud medians ~$3.99–4.50"
     },
     {
       "label": "Marketplace vs list",
-      "detail": "Vast.ai floors $1.79 (live Dec 25); RunPod Community $2.69 / Secure ~$4.39; neocloud lists $3.2–4.6 (Jarvislabs $3.49, Lambda ~$4.59); hyperscalers $6.88 (AWS) to $12.29 (Azure)"
+      "detail": "Vast.ai floors $1.60–2.16; RunPod Community $2.69 / Secure ~$4.39; neocloud lists $3.2–4.9 (Jarvislabs $3.49, Lambda ~$4.59–4.89); hyperscalers $6.88 (AWS) to $12.29 (Azure)"
     }
   ],
-  "narrative": "Public H100 SXM quotes on 25 December 2026 ranged from $1.79 per GPU-hour on Vast.ai marketplace floors to $12.29 on Azure’s ND96isr H100 v5 (on-demand, per-GPU equivalent). That is a 6.9\u00d7 spread. Marketplace and specialist-cloud medians clustered near $4.00–4.50 across indices that track dozens of providers (gpuidle $4.40, gpucompare $4.47, Price of Compute $3.99). Hyperscaler list prices remain several times higher than the typical neocloud or marketplace rate for the same silicon."
+  "narrative": "Public H100 SXM quotes on 26 December 2026 ranged from $1.99 per GPU-hour on Voltage Park and marketplace floors near $1.60–2.16 to $12.29 on Azure’s ND96isr H100 v5 (on-demand, per-GPU equivalent). That is a roughly 6.2× spread. Marketplace and specialist-cloud medians clustered near $3.99–4.50 across indices that track dozens of providers (Price of Compute $3.99, gpucompare $4.47, others $4.20–4.50). Hyperscaler list prices remain several times higher than the typical neocloud or marketplace rate for the same silicon."
 }
