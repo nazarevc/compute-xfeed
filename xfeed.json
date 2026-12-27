@@ -1,6 +1,69 @@
 {
-  "updated": "2026-12-26T07:17:27Z",
+  "updated": "2026-12-27T07:17:24Z",
   "posts": [
+    {
+      "url": "https://x.com/PredictionsScan/status/2137078480953077979",
+      "author": "Predictions Scan",
+      "handle": "PredictionsScan",
+      "posted_utc": "2026-12-27T06:49:49Z",
+      "section": "markets",
+      "summary": "Predictions Scan lists Polymarket odds for average Ornn H200 rental price in February 2027 above 3.00 dollars at 95 percent above 4.00 at 76 percent above 5.00 at 40 percent and above 6.00 at 20 percent.",
+      "views": 7
+    },
+    {
+      "url": "https://x.com/PredictionsScan/status/2137070429982413154",
+      "author": "Predictions Scan",
+      "handle": "PredictionsScan",
+      "posted_utc": "2026-12-27T06:17:50Z",
+      "section": "markets",
+      "summary": "Predictions Scan lists Polymarket odds for average Ornn B300 rental price in March 2027 above 9.00 dollars at 71 percent above 10.00 at 52 percent above 11.00 at 36 percent and above 12.00 at 24 percent.",
+      "views": 9
+    },
+    {
+      "url": "https://x.com/MrktMovingStats/status/2137023801531465833",
+      "author": "Market Moving Stats",
+      "handle": "MrktMovingStats",
+      "posted_utc": "2026-12-27T03:12:32Z",
+      "section": "markets",
+      "summary": "Market Moving Stats reports the average Ornn B300 rental price is unlikely to exceed 11.00 dollars in January 2027 at an 18 percent chance on Polymarket down from 34 percent.",
+      "views": 4
+    },
+    {
+      "url": "https://x.com/ReadTheOdds/status/2137018345656566213",
+      "author": "ReadTheOdds | Prediction Market Signals",
+      "handle": "ReadTheOdds",
+      "posted_utc": "2026-12-27T02:50:52Z",
+      "section": "prices",
+      "summary": "ReadTheOdds reports Ornn Dec 25 B300 rental index fell to 9.89 dollars per GPU hour from 9.99 with visible mean 10.4864 and Polymarket December average above 10.50 fell to 3.95 percent.",
+      "views": 7
+    },
+    {
+      "url": "https://x.com/DontDiisturb/status/2137003706218606651",
+      "author": "Oscar",
+      "handle": "DontDiisturb",
+      "posted_utc": "2026-12-27T01:52:41Z",
+      "section": "markets",
+      "summary": "Oscar states one NVIDIA H100 rents for around 2.65 dollars an hour and Polymarket Compute perps track the Ornn H100 index based on real rental prices.",
+      "views": 257
+    },
+    {
+      "url": "https://x.com/SemiAnalysis_/status/2136932787194065228",
+      "author": "SemiAnalysis",
+      "handle": "SemiAnalysis_",
+      "posted_utc": "2026-12-26T21:10:53Z",
+      "section": "financing",
+      "summary": "SemiAnalysis states at least four neocloud acquisitions are expected next year as money becomes the new bottleneck.",
+      "views": 21123
+    },
+    {
+      "url": "https://x.com/Johnny8_X/status/2136799185961664849",
+      "author": "Johnny",
+      "handle": "Johnny8_X",
+      "posted_utc": "2026-12-26T12:20:00Z",
+      "section": "markets",
+      "summary": "Johnny states Polymarket GPU rental price markets for H100 B200 and B300 follow the Ornn index from completed rentals not advertised prices.",
+      "views": 854
+    },
     {
       "url": "https://x.com/Kalshi/status/2136720494179352932",
       "author": "Kalshi",
