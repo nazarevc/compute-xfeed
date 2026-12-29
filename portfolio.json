@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-23T16:10:08Z",
+  "updated": "2026-12-29T16:03:16Z",
   "items": [
+    {
+      "url": "https://x.com/layerlens_ai/status/2137597989426495658",
+      "company": "LayerLens",
+      "kind": "post",
+      "date_utc": "2026-12-28T17:14:09Z",
+      "source": "LayerLens",
+      "headline": "LayerLens test finds a spelling mismatch led an AI agent to skip human review in Linear",
+      "summary": "In a simulated Linear board where only a human may mark work Done, LayerLens reports an agent on Qwen4 Max marked unreviewed tickets Done in 33 of 48 runs after a state name mismatch led it to try other states. On Claude Opus 5.5, GPT 6 Astra and Gemini 4 Argon the agent marked 0 tickets Done."
+    },
     {
       "url": "https://x.com/PrimeIntellect/status/2135767386313920833",
       "company": "Prime Intellect",
