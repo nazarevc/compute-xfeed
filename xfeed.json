@@ -1,1 +1,77 @@
-PLACEHOLDER_CONTENT
+{
+  "updated": "2026-12-29T07:17:47Z",
+  "posts": [
+    {
+      "url": "https://x.com/OwenOnGPUs/status/2137805727737741799",
+      "author": "Owen | GPU Prices",
+      "handle": "OwenOnGPUs",
+      "posted_utc": "2026-12-29T06:59:38Z",
+      "section": "prices",
+      "summary": "Owen states AWS is raising advance B200 booking price from 14.21 to 15.63 dollars an hour on January 7 while Ornn on demand index sits at 7.73 dollars down 22 percent from its November peak.",
+      "views": 10
+    },
+    {
+      "url": "https://x.com/0xZorroo/status/2137797272373227552",
+      "author": "Zorro",
+      "handle": "0xZorroo",
+      "posted_utc": "2026-12-29T06:26:02Z",
+      "section": "markets",
+      "summary": "Zorro states an NVIDIA H100 rents for 2.33 dollars an hour this morning down from 3.53 in November and is now tradable on Polymarket perps.",
+      "views": 445
+    },
+    {
+      "url": "https://x.com/DillonNagar/status/2137769146830262626",
+      "author": "Dillon Nagar",
+      "handle": "DillonNagar",
+      "posted_utc": "2026-12-29T04:34:17Z",
+      "section": "financing",
+      "summary": "Dillon Nagar states Nvidia is guaranteeing up to 105 billion dollars in data center financing for infrastructure serving OpenAI.",
+      "views": 54
+    },
+    {
+      "url": "https://x.com/ren_stocks/status/2137718654233985078",
+      "author": "Ren",
+      "handle": "ren_stocks",
+      "posted_utc": "2026-12-29T01:13:38Z",
+      "section": "prices",
+      "summary": "Ren reports Deutsche Bank data showing B200 rental rose from 4.40 dollars an hour in January to over 7.50 today and H100 is 60 percent more expensive than a year ago.",
+      "views": 5696
+    },
+    {
+      "url": "https://x.com/dolphinR123/status/2137716129607118983",
+      "author": "Longbridge Dolphin Research",
+      "handle": "dolphinR123",
+      "posted_utc": "2026-12-29T01:03:36Z",
+      "section": "financing",
+      "summary": "Longbridge Dolphin Research states Bloomberg Intelligence cut 2027 to 2030 AI clouds and data center spending forecast from 1.27 trillion to 754.8 billion dollars noting CoreWeave has 11 billion dollars of debt due next year.",
+      "views": 1182
+    },
+    {
+      "url": "https://x.com/MaximusLLCjpn/status/2137696685589721450",
+      "author": "Maximus LLC",
+      "handle": "MaximusLLCjpn",
+      "posted_utc": "2026-12-28T23:46:20Z",
+      "section": "financing",
+      "summary": "Maximus LLC reports TeraWulf subsidiary closed a 5.25 billion dollar secured note offering at 10.25 percent to fund three Kentucky data centers leased to Anthropic.",
+      "views": 109
+    },
+    {
+      "url": "https://x.com/OrnnExchange/status/2137669835035427108",
+      "author": "Ornn",
+      "handle": "OrnnExchange",
+      "posted_utc": "2026-12-28T21:59:39Z",
+      "section": "prices",
+      "summary": "Ornn reports B200 rental prices down 4.68 percent over the last 3 months settling at 7.74 dollars per GPU hour on December 27 based on executed transactions.",
+      "views": 2090
+    },
+    {
+      "url": "https://x.com/goose_mma/status/2137641497671471436",
+      "author": "goose",
+      "handle": "goose_mma",
+      "posted_utc": "2026-12-28T20:07:03Z",
+      "section": "markets",
+      "summary": "goose states Polymarket offers 24/7 perps tracking hourly GPU rental rates with H100 at 2.672 dollars B200 at 7.700 and B300 at 9.789 per hour.",
+      "views": 422
+    }
+  ]
+}
