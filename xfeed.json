@@ -1,1 +1,95 @@
-FULL_CONTENT_HERE
+{
+  "updated": "2026-12-30T07:19:52Z",
+  "posts": [
+    {
+      "url": "https://x.com/RosieeDrafts/status/2138169315509539225",
+      "author": "Rosie",
+      "handle": "RosieeDrafts",
+      "posted_utc": "2026-12-30T07:04:24Z",
+      "section": "markets",
+      "summary": "Polymarket Compute markets track H100, B200 and B300 rental prices month by month to December 2028. December H100 is around three dollars an hour and December 2028 closer to two. H100 trades as a perpetual tracking the Ornn index.",
+      "views": 82
+    },
+    {
+      "url": "https://x.com/Kalshi/status/2138168208628531459",
+      "author": "Kalshi",
+      "handle": "Kalshi",
+      "posted_utc": "2026-12-30T07:00:00Z",
+      "section": "financing",
+      "summary": "Oracle borrows over 15 billion dollars to buy OpenAI's custom AI chips.",
+      "views": 7695
+    },
+    {
+      "url": "https://x.com/kermankohli/status/2138097295635964362",
+      "author": "kerman kohli",
+      "handle": "kermankohli",
+      "posted_utc": "2026-12-30T02:18:13Z",
+      "section": "prices",
+      "summary": "An index shows B300 rental at 8 dollars per hour while AWS rents B200s at 15 dollars per hour.",
+      "views": 3833
+    },
+    {
+      "url": "https://x.com/JekeInvest/status/2138087141024706625",
+      "author": "Jeke Invest",
+      "handle": "JekeInvest",
+      "posted_utc": "2026-12-30T01:37:52Z",
+      "section": "prices",
+      "summary": "AWS raised B200 reserved rates 10 percent to 15.63 dollars per hour starting January 7 2027. Ornn data shows B300 at 9.75, B200 at 7.73, H100 at 2.62 and A100 at 0.91 with recent declines.",
+      "views": 458
+    },
+    {
+      "url": "https://x.com/carmenli/status/2138043936358674659",
+      "author": "Carmen Li",
+      "handle": "carmenli",
+      "posted_utc": "2026-12-29T22:46:12Z",
+      "section": "markets",
+      "summary": "Carmen Li describes a mature compute market with OTC transactions, auctions, standardized contracts, spot and forward markets, secondary markets and derivatives, noting fungibility for B200, B300 and H100.",
+      "views": 1912
+    },
+    {
+      "url": "https://x.com/KalshiAI/status/2138042436337160558",
+      "author": "Kalshi AI",
+      "handle": "KalshiAI",
+      "posted_utc": "2026-12-29T22:40:14Z",
+      "section": "prices",
+      "summary": "AWS is raising the price of short term Nvidia B200 reservations by 10 percent to 15.63 dollars per GPU per hour in most regions starting January 7.",
+      "views": 1752
+    },
+    {
+      "url": "https://x.com/wallstengine/status/2137986263693263028",
+      "author": "Wall St Engine",
+      "handle": "wallstengine",
+      "posted_utc": "2026-12-29T18:57:01Z",
+      "section": "prices",
+      "summary": "Amazon is raising the price to rent Nvidia B200 AI chip for the fifth straight time, up 10 percent to 15.63 dollars an hour starting January 7, nearly double the May 2025 rate.",
+      "views": 113967
+    },
+    {
+      "url": "https://x.com/PHC_Advisory/status/2137978759336567009",
+      "author": "Palmyra Heights Capital",
+      "handle": "PHC_Advisory",
+      "posted_utc": "2026-12-29T18:27:12Z",
+      "section": "financing",
+      "summary": "Nscale Monarch campus construction is ramping down as financing is not secured. Borrower rates range from Oracle at 5.5 percent to Corvex at 15.0 percent. Nvidia guarantee exposure is already 118 billion dollars.",
+      "views": 20
+    },
+    {
+      "url": "https://x.com/OrnnExchange/status/2137949265519575305",
+      "author": "Ornn",
+      "handle": "OrnnExchange",
+      "posted_utc": "2026-12-29T16:30:00Z",
+      "section": "prices",
+      "summary": "Ornn Data Price Surfaces show price per GPU hour across contract length, start date and cluster size for chips including B300 to benchmark live quotes.",
+      "views": 1376
+    },
+    {
+      "url": "https://x.com/OrnnExchange/status/2137669835035427108",
+      "author": "Ornn",
+      "handle": "OrnnExchange",
+      "posted_utc": "2026-12-28T21:59:39Z",
+      "section": "prices",
+      "summary": "B200 rental prices are down 4.68 percent over the last 3 months, settling at 7.74 dollars per GPU hour on December 27 according to the Ornn Compute Price Index from executed transactions.",
+      "views": 8515
+    }
+  ]
+}
