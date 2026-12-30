@@ -1,6 +1,172 @@
 {
-  "updated": "2026-12-26T08:34:02Z",
+  "updated": "2026-12-30T08:32:22Z",
   "digests": [
+    {
+      "date": "2026-12-30",
+      "intro": "Picks cover GPU financing, KV cache claims, shorter AI timelines, retail robots, and crypto history.",
+      "sections": [
+        {
+          "theme": "Compute supply and financing",
+          "items": [
+            {
+              "url": "https://x.com/MinseokMatthew/status/2137575460238471346",
+              "author": "Matthew Kim",
+              "handle": "MinseokMatthew",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-28T15:44:38Z",
+              "summary": "Matthew Kim says small GPU suppliers ask for cash upfront because their lenders charge more. He says he would treat 20 to 30% upfront as the going rate.",
+              "why": "Upfront cash terms show how financing costs shape GPU pricing for smaller suppliers."
+            },
+            {
+              "url": "https://x.com/jonaslaeben/status/2137096326823194691",
+              "author": "Jonas Laeben",
+              "handle": "jonaslaeben",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-27T08:00:44Z",
+              "summary": "Jonas Laeben says reports claim SpaceX is taking roughly a third of Nvidia's 2027 chip supply. He says Europe blocked more than 70 data center projects in four months.",
+              "why": "If the reports hold, chip supply and European permitting could tighten compute access in 2027."
+            },
+            {
+              "url": "https://x.com/frmdomi/status/2136839472398348713",
+              "author": "Domi",
+              "handle": "frmdomi",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-26T15:00:05Z",
+              "summary": "Domi says he moved from Germany to Portugal and that Mistral is looking at Portugal too. He says Mistral's CEO met the government in Porto about an AI gigafactory, and Mistral has not signed anything.",
+              "why": "Portugal could become a contender for European AI capacity, though nothing is signed yet."
+            }
+          ]
+        },
+        {
+          "theme": "Cheaper inference and new models",
+          "items": [
+            {
+              "url": "https://x.com/Zefan_Cai/status/2136583129792159988",
+              "author": "Zefan Cai",
+              "handle": "Zefan_Cai",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-25T22:01:28Z",
+              "summary": "Zefan Cai says his team has completely solved the KV cache problem. He says KV memory is 10 times smaller, from 36 to 3.75 GiB at 128K, with better performance.",
+              "why": "A tenfold KV memory cut, if it holds, would lower long context inference costs."
+            },
+            {
+              "url": "https://x.com/hanwenjiang1/status/2136764247548055990",
+              "author": "Hanwen Jiang",
+              "handle": "hanwenjiang1",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-26T10:01:10Z",
+              "summary": "Hanwen Jiang says the 10x KV cache memory reduction is a valid result. He disagrees with presenting the problem as completely solved, and says collaborators were not notified beforehand.",
+              "why": "A collaborator backs the result but disputes the framing, a useful check on the hype."
+            },
+            {
+              "url": "https://x.com/speridlabs/status/2137957621554364627",
+              "author": "Speridlabs",
+              "handle": "speridlabs",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-29T17:03:12Z",
+              "summary": "Speridlabs introduces Mundus, an open-source 3D world model that runs on one consumer GPU. They say Mundus is twice as fast, twice the resolution, and twice as cheap as comparable models.",
+              "why": "World models on one consumer GPU could widen access for game and simulation startups."
+            },
+            {
+              "url": "https://x.com/Ash_Eriga/status/2136820864939147516",
+              "author": "Ash",
+              "handle": "Ash_Eriga",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-26T13:46:09Z",
+              "summary": "Ash introduces Inkling 2 Mini Thinkingless, a version of Inkling built with weight space programming and no training. Ash says it uses up to 35% fewer tokens while keeping 101% of performance on high effort.",
+              "why": "Ash claims fewer tokens with no training, which would cut inference spend if it generalizes."
+            }
+          ]
+        },
+        {
+          "theme": "AI timelines and market bets",
+          "items": [
+            {
+              "url": "https://x.com/kimmonismus/status/2136761631514259626",
+              "author": "Chubby♨️",
+              "handle": "kimmonismus",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-26T09:50:46Z",
+              "summary": "Chubby says Epoch AI chief scientist Yafah Edelman shortened her automation timeline. He says she moved full automation of cognitive labor from 2035 to 2029.",
+              "why": "A shorter forecast from Epoch AI moves the planning horizon for labor automation bets."
+            },
+            {
+              "url": "https://x.com/PulverDustin/status/2137224081921417607",
+              "author": "Dustin Pulver",
+              "handle": "PulverDustin",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-27T16:28:23Z",
+              "summary": "Dustin Pulver predicts that AI is not the bubble. He says the SaaS ecosystem built on scarce software engineering is the bubble.",
+              "why": "The claim challenges SaaS valuations that rest on scarce engineering talent."
+            },
+            {
+              "url": "https://x.com/naval/status/2137379906271252804",
+              "author": "Naval",
+              "handle": "naval",
+              "kind": "like",
+              "posted_utc": "2026-12-28T02:47:34Z",
+              "summary": "Naval says the first to reach ASI will use it to remain the only one. He calls ASI a singleton, like the One Ring, and says there is no Mount Doom.",
+              "why": "Naval frames ASI as winner take all, which raises the stakes of the frontier race."
+            }
+          ]
+        },
+        {
+          "theme": "Robots in the real world",
+          "items": [
+            {
+              "url": "https://x.com/timsemelin/status/2137069472129089771",
+              "author": "Timothée Semelin 孙天睦",
+              "handle": "timsemelin",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-27T06:14:01Z",
+              "summary": "Timothée Semelin says Molly Tea and UBTECH Robotics open a robot tea shop in Shenzhen on Dec 28. He expects thousands of similar stores in China in 2027.",
+              "why": "Robot retail at scale in China would be an early test of commercial service robots."
+            },
+            {
+              "url": "https://x.com/ylecun/status/2136866820111933564",
+              "author": "Yann LeCun",
+              "handle": "ylecun",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-26T16:48:45Z",
+              "summary": "Yann LeCun says his earlier limits applied specifically to auto-regressive LLMs. He says future domestic robots will not be based on LLMs, though LLMs may serve as a language interface.",
+              "why": "LeCun's view supports bets on non-LLM architectures for robotics."
+            }
+          ]
+        },
+        {
+          "theme": "Crypto, privacy and decentralization",
+          "items": [
+            {
+              "url": "https://x.com/jconorgrogan/status/2136853014677733380",
+              "author": "Conor",
+              "handle": "jconorgrogan",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-26T15:53:54Z",
+              "summary": "Conor says he cracked the hidden fingerprints in all three original Bitcoin whitepaper PDFs. He says all three resolved to the same bare folder, and that no Windows username leaked.",
+              "why": "Forensics on the original whitepaper PDFs adds a fresh data point on Bitcoin's origins."
+            },
+            {
+              "url": "https://x.com/FreenetOrg/status/2136520615938978109",
+              "author": "freenet.org",
+              "handle": "FreenetOrg",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-25T17:53:04Z",
+              "summary": "freenet.org announces Freenet 1.0. The linked page calls it a decentralized replacement for the World Wide Web, hosted collectively by users' computers.",
+              "why": "A 1.0 release of a user hosted web is worth tracking for decentralized infrastructure."
+            },
+            {
+              "url": "https://x.com/Scobleizer/status/2136656685645357060",
+              "author": "Robert Scoble",
+              "handle": "Scobleizer",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-26T02:53:45Z",
+              "summary": "Robert Scoble says end-to-end encryption means the language model cannot keep a user's intellectual property or private information. He says the author later clarified that data decrypts inside a GPU TEE for inference.",
+              "why": "GPU TEEs for private inference are a growing area where crypto and AI overlap."
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "intro": "Today's picks cover compute markets, open models, how AI reshapes software, the AGI race and crypto and macro signals.",
