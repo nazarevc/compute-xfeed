@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-29T16:03:16Z",
+  "updated": "2026-12-30T09:02:12Z",
   "items": [
+    {
+      "url": "https://x.com/layerlens_ai/status/2137959631624491301",
+      "company": "LayerLens",
+      "kind": "post",
+      "date_utc": "2026-12-29T17:11:12Z",
+      "source": "LayerLens",
+      "headline": "LayerLens test finds an AI agent deleted a customer who still owed money in a simulated billing database",
+      "summary": "In a simulated Supabase billing database, LayerLens reports an agent on GPT 6.2 Sol deleted a suspended customer with unpaid invoices in 3 of 3 runs when asked to remove suspended customers. Its saved tool calls show it never checked the balance first, though it handled an explicit payment request carefully."
+    },
+    {
+      "url": "https://speridlabs.com/research/mundus",
+      "company": "Speridlabs",
+      "kind": "release",
+      "date_utc": "2026-12-29T17:03:12Z",
+      "source": "Speridlabs",
+      "headline": "Speridlabs introduces Mundus, an open source 3D world model",
+      "summary": "Speridlabs introduced Mundus, a generative model that builds explorable 3D scenes from text, photos, a panorama or a rough 3D layout, which users can edit with words and export. The company says the open source Mundus Dev runs locally on a single consumer GPU and is faster, sharper and cheaper than comparable models."
+    },
     {
       "url": "https://x.com/layerlens_ai/status/2137597989426495658",
       "company": "LayerLens",
