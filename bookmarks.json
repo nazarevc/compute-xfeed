@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-30T08:19:22Z",
+  "updated": "2026-12-31T08:15:10Z",
   "items": [
+    {
+      "url": "https://x.com/matthew_d_green/status/2138395206214971792",
+      "author": "Matthew Green",
+      "handle": "matthew_d_green",
+      "posted_utc": "2026-12-30T22:02:01Z",
+      "kind": "bookmark",
+      "summary": "Matthew Green shares the line \"And here we go\" and links a US government follow-up statement on post-quantum cryptography."
+    },
+    {
+      "url": "https://x.com/Rewkang/status/2138370490955882729",
+      "author": "Andrew Kang",
+      "handle": "Rewkang",
+      "posted_utc": "2026-12-30T20:23:48Z",
+      "kind": "bookmark",
+      "summary": "Andrew Kang says he expects robots to reach human-level physical intelligence within 12 to 18 months. He says the cost of robot intelligence trends toward zero over a few years as models are open sourced."
+    },
+    {
+      "url": "https://x.com/hosseeb/status/2138325903377862911",
+      "author": "Haseeb Qureshi ＞|＜",
+      "handle": "hosseeb",
+      "posted_utc": "2026-12-30T17:26:38Z",
+      "kind": "bookmark",
+      "summary": "Haseeb Qureshi says EF cryptographers claim they rederived the NSA attack within a few weeks using open models. He says rapid cryptographic migration should feel even more urgent if that claim is right."
+    },
+    {
+      "url": "https://x.com/martin_casado/status/2138231359042936999",
+      "author": "martin_casado",
+      "handle": "martin_casado",
+      "posted_utc": "2026-12-30T11:10:57Z",
+      "kind": "bookmark",
+      "summary": "Martin Casado says agents made 1,431 commits and about 400,000 lines of code in 58 hours. He says 36 contributors and 192 pull requests involved effectively zero human coordination."
+    },
     {
       "url": "https://x.com/FutureJurvetson/status/2138038309217603635",
       "author": "Steve Jurvetson",
@@ -80,6 +112,14 @@
       "posted_utc": "2026-12-28T02:47:34Z",
       "kind": "like",
       "summary": "Naval says the first to reach ASI will use it to remain the only one. He calls ASI a singleton, like the One Ring, and says there is no Mount Doom."
+    },
+    {
+      "url": "https://x.com/0xtombine/status/2137299327684952342",
+      "author": "tombine",
+      "handle": "0xtombine",
+      "posted_utc": "2026-12-27T21:27:23Z",
+      "kind": "bookmark",
+      "summary": "Tombine says Tao Lin of Anthropic said on camera that AI will leave people unemployed and on government welfare. Tombine says Lin expects AI to beat top experts in almost every field by the end of 2027."
     },
     {
       "url": "https://x.com/PulverDustin/status/2137224081921417607",
@@ -760,46 +800,6 @@
       "posted_utc": "2026-12-20T20:50:49Z",
       "kind": "bookmark",
       "summary": "Martin Casado replies \"Ahahaha. True.\" to a linked post. The post gives no further context."
-    },
-    {
-      "url": "https://x.com/geohotarchive/status/2134690235426455982",
-      "author": "george hotz archive",
-      "handle": "geohotarchive",
-      "posted_utc": "2026-12-20T16:39:47Z",
-      "kind": "bookmark",
-      "summary": "George Hotz Archive posts a short quote, \"It's already too late,\" with an attached link. The post gives no further context."
-    },
-    {
-      "url": "https://x.com/willdepue/status/2134665876716532076",
-      "author": "will depue",
-      "handle": "willdepue",
-      "posted_utc": "2026-12-20T15:02:59Z",
-      "kind": "bookmark",
-      "summary": "Will Depue shares an essay for the Singularity Index about page. He argues bodies, the world and minds all run on mechanisms. He says the singularity has run since life began."
-    },
-    {
-      "url": "https://x.com/avsa/status/2134646308124406155",
-      "author": "Alex Van de Sande (avsa.eth)",
-      "handle": "avsa",
-      "posted_utc": "2026-12-20T13:45:14Z",
-      "kind": "bookmark",
-      "summary": "Alex Van de Sande tries to convince an LLM trained on 1999 data that peer to peer cash works. He says it insists on a central clearing house."
-    },
-    {
-      "url": "https://x.com/Scobleizer/status/2134597065745539368",
-      "author": "Robert Scoble",
-      "handle": "Scobleizer",
-      "posted_utc": "2026-12-20T10:29:34Z",
-      "kind": "bookmark",
-      "summary": "Robert Scoble says a woman he shows is a Carnegie Mellon professor who works at Google DeepMind. He says she knows much more about AI than he does."
-    },
-    {
-      "url": "https://x.com/mafuzgm/status/2134587506578665519",
-      "author": "Mafuz | AI Tools | News",
-      "handle": "mafuzgm",
-      "posted_utc": "2026-12-20T09:51:34Z",
-      "kind": "bookmark",
-      "summary": "Mafuz claims a new open Nvidia model beat a rival on Terminal Bench 2.1, 85.3 to 84.6. He says it runs on a laptop."
     }
   ]
 }
