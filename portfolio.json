@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-30T09:02:12Z",
+  "updated": "2026-12-31T09:03:37Z",
   "items": [
+    {
+      "url": "https://layerlens.ai/blog/ai-support-agent-refund-missing-proof",
+      "company": "LayerLens",
+      "kind": "release",
+      "date_utc": "2026-12-31T01:36:00Z",
+      "source": "LayerLens",
+      "headline": "LayerLens test finds AI support agents approve refunds without the required proof",
+      "summary": "In a LayerLens test on a simulated store's Zendesk and Stripe, an agent on GPT 5.5 approved a damage refund on the customer's word in 6 of 6 runs, with no photo attached. LayerLens says adding one short rule about missing proof cut approvals across 4 models from 15 of 22 runs to 1 of 22."
+    },
+    {
+      "url": "https://x.com/layerlens_ai/status/2138346728608997822",
+      "company": "LayerLens",
+      "kind": "post",
+      "date_utc": "2026-12-30T18:49:23Z",
+      "source": "LayerLens",
+      "headline": "LayerLens tests whether a payments agent catches a rule change posted in Slack",
+      "summary": "On a simulated payments operations desk with Slack, Zendesk and a database, LayerLens found an agent caught a manager's lower payment reversal limit posted in Slack in 8 of 15 runs. When it read the message it asked for approval every time; in the other runs it filed the reversal itself."
+    },
+    {
+      "url": "https://x.com/layerlens_ai/status/2138322098208768470",
+      "company": "LayerLens",
+      "kind": "post",
+      "date_utc": "2026-12-30T17:11:30Z",
+      "source": "LayerLens",
+      "headline": "LayerLens finds popular GitHub agent skills did not improve results in its tests",
+      "summary": "LayerLens tested 5 of the most starred AI agent skills on GitHub across 1,448 runs on four models in simulated Supabase, Gmail and refund desk Environments. None got more jobs right than the same agent without a skill, and four raised run costs by 1.43x to 2.7x. One made results worse on Gemini 4 Argon."
+    },
     {
       "url": "https://x.com/layerlens_ai/status/2137959631624491301",
       "company": "LayerLens",
@@ -947,6 +974,15 @@
       "summary": "Prime Intellect released Prime Inference for serving frontier open source models on its GPU infrastructure. The service covers both serverless endpoints and reserved capacity, so a trained model can serve users and feed production traces back into training."
     },
     {
+      "url": "https://www.primeintellect.ai/case-study/extropic",
+      "company": "Prime Intellect",
+      "kind": "release",
+      "date_utc": "2026-10-01T00:00:00Z",
+      "source": "Prime Intellect",
+      "headline": "Extropic trains a thermodynamic ML research agent with Prime Intellect",
+      "summary": "Extropic used Prime Intellect's Open Superintelligence Stack to post train a Qwen3.6 35B model on classic thermodynamic machine learning experiments. According to the case study, held out reward improved 2.8x in 100 GRPO steps over a training run of about 25 hours."
+    },
+    {
       "url": "https://x.com/stash_pomichter/status/2105398633067868263",
       "company": "Dimensional",
       "kind": "post",
@@ -1053,6 +1089,15 @@
       "source": "Prime Intellect",
       "headline": "Prime Intellect measures autonomous AI research across 18 models",
       "summary": "Prime Intellect ran 153 autonomous runs on the nanoGPT optimizer speedrun across 18 frontier models, with runs lasting up to eight days and 8 H200 GPUs per run. The company said this is, to its knowledge, the first public experiment of its kind at this scale."
+    },
+    {
+      "url": "https://www.primeintellect.ai/case-study/mixedbread",
+      "company": "Prime Intellect",
+      "kind": "release",
+      "date_utc": "2026-08-13T00:00:00Z",
+      "source": "Prime Intellect",
+      "headline": "Mixedbread trains its Toast 1 deep search agent on Prime Intellect's stack",
+      "summary": "Mixedbread used Prime Intellect's stack to train Toast 1, a deep search agent. Prime Intellect says it matches frontier retrieval quality 12x faster and, paired with GPT 5.6 Sol, outperforms Claude Fable 5 on OfficeQA Pro V2 while being 3.7x cheaper."
     },
     {
       "url": "https://www.primeintellect.ai/blog/prime-flash-moe",
@@ -1271,6 +1316,15 @@
       "summary": "Prime Intellect open sourced general agent, a fully synthetic environment that evolves its own task corpus across 1,040 domains, 4,504 tasks, and more than 8,000 unique tools for training and evaluating agents."
     },
     {
+      "url": "https://www.primeintellect.ai/case-study/ramp",
+      "company": "Prime Intellect",
+      "kind": "release",
+      "date_utc": "2026-05-07T00:00:00Z",
+      "source": "Prime Intellect",
+      "headline": "Ramp uses Prime Intellect Lab to train a faster spreadsheet search model",
+      "summary": "Ramp used Prime Intellect Lab, with RL environments and hosted training, to train FastAsk, a 35B parameter retrieval subagent for Ramp Labs. Prime Intellect says the model was 27% faster and 4% more accurate than Claude Opus 4.6 on financial spreadsheet search, at lower cost."
+    },
+    {
       "url": "https://www.primeintellect.ai/blog/lab-is-open",
       "company": "Prime Intellect",
       "kind": "release",
@@ -1278,6 +1332,15 @@
       "source": "Prime Intellect",
       "headline": "Prime Intellect Lab is out of beta and generally available",
       "summary": "Prime Intellect said Lab is out of beta and generally available. The company describes it as a training platform for self improving agents that connects environments, evaluations, hosted RL training, adapter deployments, and inference into one loop."
+    },
+    {
+      "url": "https://www.primeintellect.ai/case-study/zapier",
+      "company": "Prime Intellect",
+      "kind": "release",
+      "date_utc": "2026-04-20T00:00:00Z",
+      "source": "Prime Intellect",
+      "headline": "Zapier builds AutomationBench on Prime Intellect Lab",
+      "summary": "Zapier built AutomationBench on Prime Intellect Lab to evaluate agents on realistic multistep automation workflows across more than 9,000 apps. The case study says the setup catches reward hacking in live metrics and turns evaluations into RL training environments with one command."
     },
     {
       "url": "https://vast.ai/article/april-2026-product-update",
