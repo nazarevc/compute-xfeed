@@ -1,6 +1,154 @@
 {
-  "updated": "2026-12-30T08:32:22Z",
+  "updated": "2026-12-31T08:36:49Z",
   "digests": [
+    {
+      "date": "2026-12-31",
+      "intro": "Picks cover post-quantum security, agent coding at scale, robotics timelines, Portugal compute, and hiring.",
+      "sections": [
+        {
+          "theme": "Crypto and post-quantum security",
+          "items": [
+            {
+              "url": "https://x.com/matthew_d_green/status/2138395206214971792",
+              "author": "Matthew Green",
+              "handle": "matthew_d_green",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-30T22:02:01Z",
+              "summary": "Matthew Green shares the line \"And here we go\" and links a US government follow-up statement on post-quantum cryptography.",
+              "why": "Government movement on post-quantum cryptography raises migration pressure on wallets and chains."
+            },
+            {
+              "url": "https://x.com/hosseeb/status/2138325903377862911",
+              "author": "Haseeb Qureshi ＞|＜",
+              "handle": "hosseeb",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-30T17:26:38Z",
+              "summary": "Haseeb Qureshi says EF cryptographers claim they rederived the NSA attack within a few weeks using open models. He says rapid cryptographic migration should feel even more urgent if that claim is right.",
+              "why": "If the claim holds, open models speed up cryptanalysis and shorten migration timelines."
+            }
+          ]
+        },
+        {
+          "theme": "Agents and AI timelines",
+          "items": [
+            {
+              "url": "https://x.com/martin_casado/status/2138231359042936999",
+              "author": "martin_casado",
+              "handle": "martin_casado",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-30T11:10:57Z",
+              "summary": "Martin Casado says agents made 1,431 commits and about 400,000 lines of code in 58 hours. He says 36 contributors and 192 pull requests involved effectively zero human coordination.",
+              "why": "Casado's numbers suggest agent swarms can ship large codebases with little human coordination."
+            },
+            {
+              "url": "https://x.com/noahstot/status/2136712785228660948",
+              "author": "Noah Stotland",
+              "handle": "noahstot",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-26T06:36:40Z",
+              "summary": "Noah Stotland predicts that 2027 will be the most consequential year in human history for scientific and technological progress. He expects large white-collar layoffs and AI agents treated as colleagues at most companies.",
+              "why": "Expectations of 2027 layoffs and agent colleagues frame demand for enterprise agent tools."
+            },
+            {
+              "url": "https://x.com/liquidity4yew/status/2137092762478534818",
+              "author": "grib",
+              "handle": "liquidity4yew",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-27T07:46:34Z",
+              "summary": "grib ranks frontier lab economists with Alex Imas first and everyone else second. The quoted post says comparative advantage does not apply to AI the way it does to human labor.",
+              "why": "The debate on AI and comparative advantage shapes how investors model labor displacement."
+            }
+          ]
+        },
+        {
+          "theme": "Robotics",
+          "items": [
+            {
+              "url": "https://x.com/Rewkang/status/2138370490955882729",
+              "author": "Andrew Kang",
+              "handle": "Rewkang",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-30T20:23:48Z",
+              "summary": "Andrew Kang says he expects robots to reach human-level physical intelligence within 12 to 18 months. He says the cost of robot intelligence trends toward zero over a few years as models are open sourced.",
+              "why": "Kang's 12 to 18 month timeline, if right, would pull robotics outcomes forward sharply."
+            },
+            {
+              "url": "https://x.com/Eyal__Weiss/status/2136718770437488888",
+              "author": "Eyal Weiss",
+              "handle": "Eyal__Weiss",
+              "kind": "like",
+              "posted_utc": "2026-12-26T07:00:27Z",
+              "summary": "Eyal Weiss calls a quoted post a deep and important piece on robotics and recommends reading it. The quoted post says agentic robotics uses an LLM to write classical robotics code on the fly.",
+              "why": "Agentic robotics is a different bet from end to end models, worth tracking for deals."
+            },
+            {
+              "url": "https://x.com/lukas_m_ziegler/status/2137182013572489244",
+              "author": "Lukas Ziegler",
+              "handle": "lukas_m_ziegler",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-27T13:41:13Z",
+              "summary": "Lukas Ziegler says Zurich is a great place to start a robotics company. He says talent, industry, and funding sit close together, and short distances matter as much as funding.",
+              "why": "Zurich's mix of talent, industry and funding makes it a hub to watch for European robotics."
+            }
+          ]
+        },
+        {
+          "theme": "Compute and inference",
+          "items": [
+            {
+              "url": "https://x.com/joaocastrocds/status/2137197991161155757",
+              "author": "João Castro",
+              "handle": "joaocastrocds",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-27T14:44:42Z",
+              "summary": "João Castro says everyone is talking about data centres in Sines. He asks whether people know that Zara's parent company has its own.",
+              "why": "Interest in Sines data centres adds to the case for Portugal as a European compute hub."
+            },
+            {
+              "url": "https://x.com/ashxhart/status/2136636508807340236",
+              "author": "Ash Hart",
+              "handle": "ashxhart",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-26T01:33:35Z",
+              "summary": "Ash Hart says he thinks he just solved KV cache with HorizonKV. He reports 56.6 MiB of flat GPU KV memory at 128K, which he says is 290 times smaller.",
+              "why": "Ash's claim is unverified, but KV memory cuts this large would lower long context serving costs."
+            }
+          ]
+        },
+        {
+          "theme": "Venture and talent",
+          "items": [
+            {
+              "url": "https://x.com/FutureJurvetson/status/2138038309217603635",
+              "author": "Steve Jurvetson",
+              "handle": "FutureJurvetson",
+              "kind": "like",
+              "posted_utc": "2026-12-29T22:23:50Z",
+              "summary": "Steve Jurvetson wishes readers a happy future year. He says Future Ventures raised Fund V to help build a better future.",
+              "why": "A new Future Ventures fund shows deep tech managers can still raise capital."
+            },
+            {
+              "url": "https://x.com/alexinexxx/status/2137550574518481200",
+              "author": "alexine 🏴‍☠️",
+              "handle": "alexinexxx",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-28T14:05:45Z",
+              "summary": "alexine invites people to join the sub-frontier movement and apply today. The quoted post lists open source labs that are currently hiring.",
+              "why": "Open source labs hiring broadly signals competition for talent below the frontier."
+            },
+            {
+              "url": "https://x.com/0xtna/status/2137957068103647661",
+              "author": "Xtina",
+              "handle": "0xtna",
+              "kind": "like",
+              "posted_utc": "2026-12-29T17:01:01Z",
+              "summary": "Xtina lists recruiting habits, including taking time, valuing culture over experience, and involving all founders. She also recommends a probation period and ending it early if things are not going well.",
+              "why": "Practical hiring habits are useful advice to share with early stage founders."
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "intro": "Picks cover GPU financing, KV cache claims, shorter AI timelines, retail robots, and crypto history.",
