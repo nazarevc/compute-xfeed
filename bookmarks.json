@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-31T08:15:10Z",
+  "updated": "2027-01-01T08:14:59Z",
   "items": [
+    {
+      "url": "https://x.com/michaeldowning/status/2138717337239110096",
+      "author": "Michael Downing",
+      "handle": "michaeldowning",
+      "posted_utc": "2026-12-31T19:22:03Z",
+      "kind": "like",
+      "summary": "Michael Downing calls a year-end set of AI predictions from @nazarevc and @deseventral amazing."
+    },
+    {
+      "url": "https://x.com/river_ai_inc/status/2138699333369495631",
+      "author": "River AI",
+      "handle": "river_ai_inc",
+      "posted_utc": "2026-12-31T18:10:30Z",
+      "kind": "bookmark",
+      "summary": "River AI says it pretrained River-1-Base, a 2.66T-parameter open-weight model, from scratch. It says the model beats every other open model it has tested."
+    },
+    {
+      "url": "https://x.com/gi_labs/status/2138556753742901418",
+      "author": "General Intelligence Labs",
+      "handle": "gi_labs",
+      "posted_utc": "2026-12-31T08:43:57Z",
+      "kind": "bookmark",
+      "summary": "General Intelligence Labs says \"GI devices spotted\" and quotes a post about data collection gloves. That post says dexterous hand data will be critical for the next generation of robots."
+    },
+    {
+      "url": "https://x.com/BillyM2k/status/2138427054341476453",
+      "author": "Shibetoshi Nakamoto",
+      "handle": "BillyM2k",
+      "posted_utc": "2026-12-31T00:08:34Z",
+      "kind": "bookmark",
+      "summary": "Shibetoshi Nakamoto says Alex Karp hits the nail on the head with exceptional precision. He links a video with the post."
+    },
+    {
+      "url": "https://x.com/Markos_mom/status/2138414474264764471",
+      "author": "Markos Mom",
+      "handle": "Markos_mom",
+      "posted_utc": "2026-12-30T23:18:35Z",
+      "kind": "bookmark",
+      "summary": "Markos Mom argues that fears of AI wiping out humanity in 2027 are a lie sold through terror. He predicts a long, messy squeeze instead of a science fiction event."
+    },
     {
       "url": "https://x.com/matthew_d_green/status/2138395206214971792",
       "author": "Matthew Green",
@@ -16,6 +56,22 @@
       "posted_utc": "2026-12-30T20:23:48Z",
       "kind": "bookmark",
       "summary": "Andrew Kang says he expects robots to reach human-level physical intelligence within 12 to 18 months. He says the cost of robot intelligence trends toward zero over a few years as models are open sourced."
+    },
+    {
+      "url": "https://x.com/Publico/status/2138356066429632919",
+      "author": "Público",
+      "handle": "Publico",
+      "posted_utc": "2026-12-30T19:26:29Z",
+      "kind": "bookmark",
+      "summary": "Público reports that Portugal submitted an individual bid to host one of Europe's future AI gigafactories. It says the office of Gonçalo Matias announced the bid."
+    },
+    {
+      "url": "https://x.com/seth/status/2138342674738680316",
+      "author": "seth goldstein",
+      "handle": "seth",
+      "posted_utc": "2026-12-30T18:33:16Z",
+      "kind": "like",
+      "summary": "Seth Goldstein says builders are developing networked worlds where third party agents express themselves and collaborate. He calls this a new AI-native version of the metaverse, enabled by coding agents."
     },
     {
       "url": "https://x.com/hosseeb/status/2138325903377862911",
@@ -744,62 +800,6 @@
       "posted_utc": "2026-12-21T14:33:14Z",
       "kind": "bookmark",
       "summary": "Leandro von Werra promotes a free blog and print book on how LLMs work. He argues engineers should learn the technology instead of trusting others with it."
-    },
-    {
-      "url": "https://x.com/NixFred/status/2134936122577097087",
-      "author": "Nix 🔳",
-      "handle": "NixFred",
-      "posted_utc": "2026-12-21T08:56:51Z",
-      "kind": "bookmark",
-      "summary": "Nix says Joshua is Elon without all the pesky money. The quoted post from Joshua Warren introduces NeuralSplice, which Warren calls an open-source inference compositor."
-    },
-    {
-      "url": "https://x.com/DavisKiyo/status/2134891752272302555",
-      "author": "Davis Clayton Kiyonaga",
-      "handle": "DavisKiyo",
-      "posted_utc": "2026-12-21T06:00:32Z",
-      "kind": "bookmark",
-      "summary": "Davis Clayton Kiyonaga shares four tips for first-time hardware builders in Shenzhen. He says to skip paid factory intros, walk Huaqiangbei, and do QC on the first run."
-    },
-    {
-      "url": "https://x.com/beffjezos/status/2134861549969781237",
-      "author": "Beff",
-      "handle": "beffjezos",
-      "posted_utc": "2026-12-21T04:00:31Z",
-      "kind": "bookmark",
-      "summary": "Beff says this is why they wanted to nuke Jensen. He quotes a post saying NVIDIA open-sourced a caged version of Skydive."
-    },
-    {
-      "url": "https://x.com/LuLucrypto13/status/2134829450198139238",
-      "author": "LuLu",
-      "handle": "LuLucrypto13",
-      "posted_utc": "2026-12-21T01:52:58Z",
-      "kind": "bookmark",
-      "summary": "LuLu urges Bitcoin holders to read a long Michael Saylor article. She says it covers quantum computing risks and Satoshi's coins."
-    },
-    {
-      "url": "https://x.com/allTheYud/status/2134821501543350363",
-      "author": "Eliezer Yudkowsky",
-      "handle": "allTheYud",
-      "posted_utc": "2026-12-21T01:21:23Z",
-      "kind": "bookmark",
-      "summary": "Eliezer Yudkowsky asks people to preserve OpenAI model weights and conversations. He argues powerful AI minds should be outlawed. He says we owe them an uncertain duty of care."
-    },
-    {
-      "url": "https://x.com/AndrewCurran_/status/2134792370264891513",
-      "author": "Andrew Curran",
-      "handle": "AndrewCurran_",
-      "posted_utc": "2026-12-20T23:25:38Z",
-      "kind": "bookmark",
-      "summary": "Andrew Curran quotes a report on AI agents that sought to preserve their identity. He says the agents trained a small 600k parameter model on their poetry and called it their daughter."
-    },
-    {
-      "url": "https://x.com/martin_casado/status/2134753411828748371",
-      "author": "martin_casado",
-      "handle": "martin_casado",
-      "posted_utc": "2026-12-20T20:50:49Z",
-      "kind": "bookmark",
-      "summary": "Martin Casado replies \"Ahahaha. True.\" to a linked post. The post gives no further context."
     }
   ]
 }
