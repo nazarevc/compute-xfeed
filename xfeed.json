@@ -1,6 +1,96 @@
 {
-  "updated": "2026-12-31T07:18:00Z",
+  "updated": "2027-01-01T07:16:00Z",
   "posts": [
+    {
+      "url": "https://x.com/Temperatur2com/status/2138885446608257183",
+      "author": "Temperature2.com",
+      "handle": "Temperatur2com",
+      "posted_utc": "2027-01-01T06:30:03Z",
+      "section": "prices",
+      "summary": "Temperature2.com reports Ornn Compute Price Index settled December 28 with B200 at 7.73 dollars per hour down 18.9 percent in 30 days H200 at 4.46 dollars down 37.4 percent and H100 SXM at 2.62 dollars down 16.3 percent.",
+      "views": 1
+    },
+    {
+      "url": "https://x.com/OptionKing666/status/2138860820448858205",
+      "author": "456X",
+      "handle": "OptionKing666",
+      "posted_utc": "2027-01-01T04:52:12Z",
+      "section": "financing",
+      "summary": "456X reports BofA Securities forecasts NVIDIA AI data center share sliding from about 65 percent to 48 percent as large cloud customers shift to custom silicon and reduced neocloud financing could slow growth.",
+      "views": 434
+    },
+    {
+      "url": "https://x.com/LuckiWam/status/2138856476378878435",
+      "author": "SiliconToll",
+      "handle": "LuckiWam",
+      "posted_utc": "2027-01-01T04:34:56Z",
+      "section": "prices",
+      "summary": "SiliconToll reports the same NVIDIA B200 chip with AWS raising B200 Capacity Block rate to 15.63 dollars per GPU hour on January 7 while Nebius lists it at 8.50 on demand an 84 percent price gap.",
+      "views": 47
+    },
+    {
+      "url": "https://x.com/OwenOnGPUs/status/2138842517118341583",
+      "author": "Owen | GPU Prices",
+      "handle": "OwenOnGPUs",
+      "posted_utc": "2027-01-01T03:39:28Z",
+      "section": "prices",
+      "summary": "Owen reports Nvidia B300 server payback time rose from about 7 months in October to 10 months now as server price rose from 536771 to 572376 dollars and rental fell from 12.45 to 9.50 dollars per hour with a December auction at 6.50.",
+      "views": 20
+    },
+    {
+      "url": "https://x.com/jbrukh/status/2138841548997501222",
+      "author": "Jake Brukhman",
+      "handle": "jbrukh",
+      "posted_utc": "2027-01-01T03:35:37Z",
+      "section": "financing",
+      "summary": "Jake Brukhman predicts that in 2027 the debt financed builders will get squeezed and a GPU backed loan will default.",
+      "views": 1440
+    },
+    {
+      "url": "https://x.com/carmenli/status/2138775590551556141",
+      "author": "Carmen Li",
+      "handle": "carmenli",
+      "posted_utc": "2026-12-31T23:13:31Z",
+      "section": "markets",
+      "summary": "Carmen Li says Silicon Data expanded benchmarks across GPU rentals forward curves residual values memory and token economics advanced SiliconMark and partnered with CME Group to lay groundwork for compute futures.",
+      "views": 769
+    },
+    {
+      "url": "https://x.com/carmenli/status/2138737113537380799",
+      "author": "Carmen Li",
+      "handle": "carmenli",
+      "posted_utc": "2026-12-31T20:40:38Z",
+      "section": "prices",
+      "summary": "Carmen Li notes since May B200 rents rose 37 percent while token prices fell about 30 percent A100 rents rose 7 percent while residual value fell 25 percent and GPU rents rallied while data center debt sold off.",
+      "views": 1123
+    },
+    {
+      "url": "https://x.com/MrktMovingStats/status/2138730048995635552",
+      "author": "Market Moving Stats",
+      "handle": "MrktMovingStats",
+      "posted_utc": "2026-12-31T20:12:34Z",
+      "section": "markets",
+      "summary": "Market Moving Stats reports the average Ornn B300 rental price in March 2027 will top 9.00 dollars at a 61 percent chance per Polymarket with odds sliding for five straight days from 82 percent.",
+      "views": 9
+    },
+    {
+      "url": "https://x.com/OrnnExchange/status/2138692913932489085",
+      "author": "Ornn",
+      "handle": "OrnnExchange",
+      "posted_utc": "2026-12-31T17:45:00Z",
+      "section": "markets",
+      "summary": "Ornn reports that in 2026 more than 100 suppliers across 10 countries listed capacity on Ornn and billions in compute traded as they build the price index and marketplace.",
+      "views": 25388
+    },
+    {
+      "url": "https://x.com/silicondata/status/2138659488035144006",
+      "author": "Silicon Data",
+      "handle": "silicondata",
+      "posted_utc": "2026-12-31T15:32:10Z",
+      "section": "prices",
+      "summary": "Silicon Data shares head of research Steve Hou end of year reflections on the AI compute economy in 2026 and what he is looking at in 2027.",
+      "views": 3846
+    },
     {
       "url": "https://x.com/Temperatur2com/status/2138523063926784303",
       "author": "Temperature2.com",
