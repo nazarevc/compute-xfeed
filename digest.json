@@ -1,6 +1,149 @@
 {
-  "updated": "2026-12-31T08:36:49Z",
+  "updated": "2027-01-01T08:35:40Z",
   "digests": [
+    {
+      "date": "2027-01-01",
+      "intro": "Today's picks cover open models, European compute, robot data, AI worlds and the 2027 risk debate.",
+      "sections": [
+        {
+          "theme": "Open models and efficient inference",
+          "items": [
+            {
+              "url": "https://x.com/river_ai_inc/status/2138699333369495631",
+              "author": "River AI",
+              "handle": "river_ai_inc",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-31T18:10:30Z",
+              "summary": "River AI says it pretrained River-1-Base, a 2.66T-parameter open-weight model, from scratch. It says the model beats every other open model it has tested.",
+              "why": "An open-weight model at this scale could pressure closed labs on pricing, if River's claims hold up."
+            },
+            {
+              "url": "https://x.com/MaxForAI/status/2136844986117177778",
+              "author": "Max For AI",
+              "handle": "MaxForAI",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-26T15:22:00Z",
+              "summary": "Max For AI describes Zefan Cai's claim that his team solved the KV cache problem. He says LastKV shares earlier context across layers and cut KV memory nearly 10 times.",
+              "why": "Cutting KV memory would let the same GPUs serve longer contexts and more users."
+            },
+            {
+              "url": "https://x.com/amritwt/status/2137969926866420125",
+              "author": "amrit",
+              "handle": "amritwt",
+              "kind": "like",
+              "posted_utc": "2026-12-29T17:52:06Z",
+              "summary": "amrit writes \"Game developers right now\" and quotes Speridlabs introducing Mundus, an open-source 3D world model. The quoted post says Mundus runs on a single consumer GPU.",
+              "why": "World models that fit on one consumer GPU could open 3D generation to small studios."
+            },
+            {
+              "url": "https://x.com/njess/status/2135734333662961672",
+              "author": "Noah Jessop",
+              "handle": "njess",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-23T13:48:39Z",
+              "summary": "Noah Jessop says his team tested token generation on about seven-year-old Xeon servers without GPUs. He says they raised throughput from 2 tokens per second to more than 50.",
+              "why": "Usable inference on old CPUs hints at cheap capacity already sitting in existing data centers."
+            }
+          ]
+        },
+        {
+          "theme": "Compute markets and European capacity",
+          "items": [
+            {
+              "url": "https://x.com/Publico/status/2138356066429632919",
+              "author": "Público",
+              "handle": "Publico",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-30T19:26:29Z",
+              "summary": "Público reports that Portugal submitted an individual bid to host one of Europe's future AI gigafactories. It says the office of Gonçalo Matias announced the bid.",
+              "why": "The bid puts Portugal in the race to host one of Europe's planned AI gigafactories."
+            },
+            {
+              "url": "https://x.com/nathanbenaich/status/2136114677109207515",
+              "author": "Nathan Benaich",
+              "handle": "nathanbenaich",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-24T15:00:00Z",
+              "summary": "Nathan Benaich says Germany's Jupiter has 7,336 more GH200s than Switzerland's Alps and the UK's Isambard-AI combined. He says that gap alone is bigger than Isambard-AI.",
+              "why": "Benaich's figures show Germany far ahead of its neighbors in supercomputer GPU capacity."
+            },
+            {
+              "url": "https://x.com/arga3141/status/2135879180545827017",
+              "author": "Artem Gazizov",
+              "handle": "arga3141",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-23T23:24:14Z",
+              "summary": "Artem Gazizov outlines strategies for operating a compute hedge fund. He describes capturing price spreads, reselling short-term rentals, and exploiting GPU debt mispricing.",
+              "why": "It sketches how compute could trade like a financial asset, a core thesis for compute investors."
+            }
+          ]
+        },
+        {
+          "theme": "Robot data and AI worlds",
+          "items": [
+            {
+              "url": "https://x.com/gi_labs/status/2138556753742901418",
+              "author": "General Intelligence Labs",
+              "handle": "gi_labs",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-31T08:43:57Z",
+              "summary": "General Intelligence Labs says \"GI devices spotted\" and quotes a post about data collection gloves. That post says dexterous hand data will be critical for the next generation of robots.",
+              "why": "Dexterous hand data could become a scarce input for robot foundation models."
+            },
+            {
+              "url": "https://x.com/seth/status/2138342674738680316",
+              "author": "seth goldstein",
+              "handle": "seth",
+              "kind": "like",
+              "posted_utc": "2026-12-30T18:33:16Z",
+              "summary": "Seth Goldstein says builders are developing networked worlds where third party agents express themselves and collaborate. He calls this a new AI-native version of the metaverse, enabled by coding agents.",
+              "why": "Agent-populated worlds could become a new consumer category built on coding agents."
+            },
+            {
+              "url": "https://x.com/OneMoreRunHQ/status/2137400001546326427",
+              "author": "One More Run",
+              "handle": "OneMoreRunHQ",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-28T04:07:25Z",
+              "summary": "One More Run presents WorldOS, an AI simulation set in October 1962. The post says the player acts as the President's envoy, and the sim reacts to whatever they type.",
+              "why": "It shows a concrete consumer format for open-ended AI simulation games."
+            }
+          ]
+        },
+        {
+          "theme": "AI risk and the 2027 debate",
+          "items": [
+            {
+              "url": "https://x.com/Markos_mom/status/2138414474264764471",
+              "author": "Markos Mom",
+              "handle": "Markos_mom",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-30T23:18:35Z",
+              "summary": "Markos Mom argues that fears of AI wiping out humanity in 2027 are a lie sold through terror. He predicts a long, messy squeeze instead of a science fiction event.",
+              "why": "It offers a counterpoint to doom timelines that shape how investors price AI risk."
+            },
+            {
+              "url": "https://x.com/0xtombine/status/2137299327684952342",
+              "author": "tombine",
+              "handle": "0xtombine",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-27T21:27:23Z",
+              "summary": "Tombine says Tao Lin of Anthropic said on camera that AI will leave people unemployed and on government welfare. Tombine says Lin expects AI to beat top experts in almost every field by the end of 2027.",
+              "why": "Second-hand claims about lab views on jobs can move policy debate, so check the source clip."
+            },
+            {
+              "url": "https://x.com/tyay2015/status/2136346908918677684",
+              "author": "Julian",
+              "handle": "tyay2015",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-25T06:22:49Z",
+              "summary": "Julian summarizes a podcast in which Max Tegmark criticizes Anthropic and other labs over AI safety. Julian says Tegmark argues that labs talk about safety while racing ahead.",
+              "why": "Safety criticism of frontier labs keeps building and could shape regulation in 2027."
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "intro": "Picks cover post-quantum security, agent coding at scale, robotics timelines, Portugal compute, and hiring.",
