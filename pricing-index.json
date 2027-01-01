@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-31T08:30:00Z",
-  "as_of": "2026-12-31",
+  "updated": "2027-01-01T08:30:00Z",
+  "as_of": "2027-01-01",
   "title": "H100 SXM Pricing Index",
   "subtitle": "Public marketplace & list quotes \u2022 multiple sources",
-  "sources": ["gpucompare.com", "Price of Compute", "Azure Retail Prices API (via secondary)", "AI Compute Tracker", "Vast.ai", "RunPod", "ComputeTick", "Compute Census", "SemiAnalysis (composite notes)", "Aliteq", "GPU Ledger", "Standard Compute Index", "gpuidle.com"],
+  "sources": ["gpucompare.com", "Price of Compute", "Azure Retail Prices API (via secondary)", "AI Compute Tracker", "Vast.ai", "RunPod", "ComputeTick", "Compute Census", "SemiAnalysis (composite notes)", "Aliteq", "GPU Ledger", "Standard Compute Index", "gpuidle.com", "Macrostack", "GPUZone"],
   "spread": {
     "low": 1.99,
     "high": 12.29,
@@ -14,33 +14,33 @@
     {
       "name": "Lowest public quote",
       "price": 1.99,
-      "notes": "Standard Compute Index cheapest tracked listing $1.99 (Voltage Park); GPU Ledger Vast.ai $1.93; gpuidle.com Vast.ai $2.08 (in-stock); ComputeTick Vast.ai marketplace $2.40; gpucompare Seeweb/Vast ~$2.00\u20132.16; Aliteq from ~$2.16 typical ~$2.40"
+      "notes": "Voltage Park published on-demand from $1.99 (Macrostack / Price of Compute style trackers); live Vast.ai marketplace floors ~$1.73\u20132.16 (gpuidle.com $1.73, Aliteq from $2.16 / typical $2.50); Seeweb ~$2.00\u20132.05; other marketplace lows $1.74\u20132.27"
     },
     {
       "name": "Marketplaces & neoclouds median",
       "price": 4.40,
-      "notes": "gpuidle.com median of each provider\u2019s cheapest $4.40 across 18 providers; ComputeTick median $4.50; gpucompare market median ~$4.39\u20134.40 across 30\u201345 providers; Standard Compute Index overall $3.99 (neo-cloud median $3.99, marketplace ~$2.60); typical cluster near $3.99\u20134.50"
+      "notes": "gpuidle.com median of each provider\u2019s cheapest $4.40 (18 providers); gpucompare.com market median $4.39 (45 providers); ComputeTick median $4.50; GPUZone $4.36; typical neocloud cluster $3.99\u20134.50 (RunPod Secure $4.39, Nebius/Crusoe $4.50, Lambda ~$4.59, Together $3.99); marketplace typical lower (~$2.50 Vast.ai)"
     },
     {
       "name": "Azure on-demand list (ND96isr H100 v5)",
       "price": 12.29,
-      "notes": "$98.32/hr instance / 8 GPUs (eastus and other US regions, Azure Retail Prices API); Standard_ND96is_H100_v5 variants often ~$11.06; regional outliers higher (up to ~$17.82 in some trackers)"
+      "notes": "$98.32/hr instance / 8 GPUs (eastus and other US regions, Azure Retail Prices API); Standard_ND96is_H100_v5 variants often ~$11.06; regional outliers higher (up to ~$17.82+ in some trackers)"
     },
     {
       "name": "Highest public quote",
       "price": 12.29,
-      "notes": "Azure ND96isr H100 v5 on-demand; Oracle ~$10, CoreWeave $8.07, AWS ~$6.88; some trackers note higher regional Azure outliers"
+      "notes": "Azure ND96isr H100 v5 on-demand; Oracle ~$10, CoreWeave $8.07, AWS ~$6.88, Google ~$11.06; some trackers note higher regional Azure outliers"
     }
   ],
   "comparisons": [
     {
       "label": "Hyperscaler premium",
-      "detail": "Azure ~$12.29 and other hyperscalers $6.88\u201311 vs marketplace floors ~$1.93\u20132.16 and specialist/neocloud medians ~$3.99\u20134.50"
+      "detail": "Azure ~$12.29 and other hyperscalers $6.88\u201311 vs marketplace floors ~$1.73\u20132.16 and specialist/neocloud medians ~$3.99\u20134.50"
     },
     {
       "label": "Marketplace vs list",
-      "detail": "Vast.ai floors $1.93\u20132.40; RunPod Secure Cloud H100 SXM $4.39 (Community ~$2.69); neocloud lists $3.20\u20134.89 (Thunder Compute $3.20, Jarvislabs $3.49, Lambda ~$4.59); hyperscalers $6.88 (AWS) to $12.29 (Azure)"
+      "detail": "Vast.ai floors $1.73\u20132.50; RunPod Secure Cloud H100 SXM $4.39 (Community ~$2.69); neocloud lists $3.20\u20134.59 (Thunder Compute $3.20, Jarvislabs $3.49, Lambda ~$4.59); hyperscalers $6.88 (AWS) to $12.29 (Azure)"
     }
   ],
-  "narrative": "Public H100 SXM quotes on 31 December 2026 ranged from $1.99 per GPU-hour on tracked marketplace and specialist listings to $12.29 on Azure\u2019s ND96isr H100 v5 (on-demand, per-GPU equivalent). That is a roughly 6.2\u00d7 spread. Marketplace and specialist-cloud medians clustered near $3.99\u20134.50 across indices that track dozens of providers (gpuidle.com $4.40, ComputeTick $4.50, gpucompare ~$4.40, Standard Compute Index ~$3.99). Hyperscaler list prices remain several times higher than the typical neocloud or marketplace rate for the same silicon."
+  "narrative": "Public H100 SXM quotes on 1 January 2027 ranged from about $1.99 per GPU-hour on tracked published specialist listings (Voltage Park) and live marketplace floors near $1.73\u20132.16 (Vast.ai) to $12.29 on Azure\u2019s ND96isr H100 v5 (on-demand, per-GPU equivalent). That is a roughly 6.2\u00d7 spread against the common published floor. Marketplace and specialist-cloud medians clustered near $4.39\u20134.50 across indices that track dozens of providers (gpuidle.com $4.40, gpucompare $4.39, ComputeTick $4.50). Hyperscaler list prices remain several times higher than the typical neocloud or marketplace rate for the same silicon."
 }
