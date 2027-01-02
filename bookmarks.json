@@ -1,6 +1,62 @@
 {
-  "updated": "2027-01-01T08:14:59Z",
+  "updated": "2027-01-02T08:19:01Z",
   "items": [
+    {
+      "url": "https://x.com/DaveShapi/status/2139024074424844566",
+      "author": "David Shapiro (L/0)",
+      "handle": "DaveShapi",
+      "posted_utc": "2027-01-01T15:40:55Z",
+      "kind": "bookmark",
+      "summary": "David Shapiro urges readers to watch a video called beautiful and perfect. The post says it has nailed the zeitgeist."
+    },
+    {
+      "url": "https://x.com/excelsioramus/status/2138998870789009776",
+      "author": "Excelsior",
+      "handle": "excelsioramus",
+      "posted_utc": "2027-01-01T14:00:46Z",
+      "kind": "like",
+      "summary": "Excelsior writes that the rapture ain't coming. The post links an article titled Predictionmaxxing 2027."
+    },
+    {
+      "url": "https://x.com/lior_eth/status/2138991596679110769",
+      "author": "Lior Messika",
+      "handle": "lior_eth",
+      "posted_utc": "2027-01-01T13:31:51Z",
+      "kind": "like",
+      "summary": "Lior Messika predicts that open source AI will become increasingly existential to a flourishing humanity in 2027. The post says people must advance the field and put it into as many hands as possible."
+    },
+    {
+      "url": "https://x.com/singularity_bly/status/2138963362499195238",
+      "author": "Sahibzada Allahyar",
+      "handle": "singularity_bly",
+      "posted_utc": "2027-01-01T11:39:40Z",
+      "kind": "bookmark",
+      "summary": "Sahibzada Allahyar asks whether thinking machines found God in a mathematical delirium. The post says an entity with infinite compute in finite time sounds like a textbook definition of God."
+    },
+    {
+      "url": "https://x.com/josefchen/status/2138931158243258371",
+      "author": "Josef Chen",
+      "handle": "josefchen",
+      "posted_utc": "2027-01-01T09:31:42Z",
+      "kind": "bookmark",
+      "summary": "Josef Chen wishes readers a happy new year and welcomes them to the robot century. The post quotes an argument that virtually nobody is pricing in what is coming in robotics."
+    },
+    {
+      "url": "https://x.com/chema_garabito/status/2138917481955934592",
+      "author": "Chema Garabito",
+      "handle": "chema_garabito",
+      "posted_utc": "2027-01-01T08:37:21Z",
+      "kind": "like",
+      "summary": "Chema Garabito asks @deseventral how a GPU license would be needed. The reply says this is a bit depressing."
+    },
+    {
+      "url": "https://x.com/seth/status/2138733141015871696",
+      "author": "seth goldstein",
+      "handle": "seth",
+      "posted_utc": "2026-12-31T20:24:51Z",
+      "kind": "like",
+      "summary": "Seth Goldstein tells @martin_casado that the city has a newspaper now. The post quotes the first edition of the Terminus Times, which covers a city that lives in a browser."
+    },
     {
       "url": "https://x.com/michaeldowning/status/2138717337239110096",
       "author": "Michael Downing",
@@ -744,62 +800,6 @@
       "posted_utc": "2026-12-22T02:12:31Z",
       "kind": "bookmark",
       "summary": "NostrFace says Anna's Archive will live on BitTorrent forever. It asks readers to download the archive and start seeding once archiving finishes."
-    },
-    {
-      "url": "https://x.com/damonchen/status/2135194963952718047",
-      "author": "Damon Chen",
-      "handle": "damonchen",
-      "posted_utc": "2026-12-22T02:05:24Z",
-      "kind": "bookmark",
-      "summary": "Damon Chen recommends a Shenzhen founder tour led by a second-generation factory owner. He says the next trip runs Jan 17 to 22 and is not sponsored."
-    },
-    {
-      "url": "https://x.com/__chli/status/2135145765538586837",
-      "author": "Chris Li",
-      "handle": "__chli",
-      "posted_utc": "2026-12-21T22:49:54Z",
-      "kind": "like",
-      "summary": "Chris Li announces he is joining Thinking Machines. He says it is important to support open models, open science and open tools for AI research."
-    },
-    {
-      "url": "https://x.com/BenjaminBadejo/status/2135144553594429833",
-      "author": "Ben Badejo",
-      "handle": "BenjaminBadejo",
-      "posted_utc": "2026-12-21T22:45:05Z",
-      "kind": "bookmark",
-      "summary": "Ben Badejo calls a Claude change bad and urges readers to cancel their Claude subscriptions. He says people should never give Anthropic money or data again."
-    },
-    {
-      "url": "https://x.com/TaylorLorenz/status/2135125894218064208",
-      "author": "Taylor Lorenz",
-      "handle": "TaylorLorenz",
-      "posted_utc": "2026-12-21T21:30:56Z",
-      "kind": "bookmark",
-      "summary": "Taylor Lorenz praises Yann LeCun for trying to explain AI policy to politicians. She says most politicians care about what plays well with the public, not good policy."
-    },
-    {
-      "url": "https://x.com/ScalingEurope/status/2135096271715360898",
-      "author": "Scaling Europe",
-      "handle": "ScalingEurope",
-      "posted_utc": "2026-12-21T19:33:14Z",
-      "kind": "bookmark",
-      "summary": "Scaling Europe reports that Denmark and Sweden are set to join Arcadia, France's European alternative to Palantir. It says Copenhagen is ready and Stockholm wants contracts."
-    },
-    {
-      "url": "https://x.com/ericli_/status/2135032958772015216",
-      "author": "Eric Li",
-      "handle": "ericli_",
-      "posted_utc": "2026-12-21T15:21:39Z",
-      "kind": "bookmark",
-      "summary": "Eric Li shows robot RL environments built with Mujoco and custom physics solvers. He says none of it is animated and his team will use it for online RL."
-    },
-    {
-      "url": "https://x.com/lvwerra/status/2135020776625775007",
-      "author": "Leandro von Werra",
-      "handle": "lvwerra",
-      "posted_utc": "2026-12-21T14:33:14Z",
-      "kind": "bookmark",
-      "summary": "Leandro von Werra promotes a free blog and print book on how LLMs work. He argues engineers should learn the technology instead of trusting others with it."
     }
   ]
 }
