@@ -1,6 +1,163 @@
 {
-  "updated": "2027-01-01T08:35:40Z",
+  "updated": "2027-01-02T08:31:24Z",
   "digests": [
+    {
+      "date": "2027-01-02",
+      "intro": "Today's picks cover open source AI, compute as an asset, robotics, who gains from AI, and open data.",
+      "sections": [
+        {
+          "theme": "Open source AI in 2027",
+          "items": [
+            {
+              "url": "https://x.com/lior_eth/status/2138991596679110769",
+              "author": "Lior Messika",
+              "handle": "lior_eth",
+              "kind": "like",
+              "posted_utc": "2027-01-01T13:31:51Z",
+              "summary": "Lior Messika predicts that open source AI will become increasingly existential to a flourishing humanity in 2027. The post says people must advance the field and put it into as many hands as possible.",
+              "why": "Lior Messika frames open source AI as existential, a thesis that favors open model infrastructure."
+            },
+            {
+              "url": "https://x.com/willcb/status/2135264823755591939",
+              "author": "will brown",
+              "handle": "willcb",
+              "kind": "like",
+              "posted_utc": "2026-12-22T06:42:59Z",
+              "summary": "Will Brown says Prime Intellect is hiring for all roles to advance open superintelligence. He pitches the roles to people seeking a high-status career change in 2027.",
+              "why": "Prime Intellect hiring across all roles signals that open superintelligence labs are scaling up."
+            },
+            {
+              "url": "https://x.com/beffjezos/status/2135214056558702656",
+              "author": "Beff",
+              "handle": "beffjezos",
+              "kind": "like",
+              "posted_utc": "2026-12-22T03:21:16Z",
+              "summary": "Beff urges talented people to join open source research labs. He argues open source work should carry higher status because it benefits more people.",
+              "why": "Higher status for open source research would help open labs compete with closed labs for talent."
+            }
+          ]
+        },
+        {
+          "theme": "Compute as the asset to own",
+          "items": [
+            {
+              "url": "https://x.com/kermankohli/status/2135318299810701667",
+              "author": "kerman kohli",
+              "handle": "kermankohli",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-22T10:15:29Z",
+              "summary": "Kerman kohli calls a linked article amazing and quotes its claim that AI deflates outputs while compute inflates. He says compute is the most important asset to own in that world.",
+              "why": "The claim that compute holds value as outputs deflate supports compute as an investable asset."
+            },
+            {
+              "url": "https://x.com/jonaslaeben/status/2135318444933337577",
+              "author": "Jonas Laeben",
+              "handle": "jonaslaeben",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-22T10:16:04Z",
+              "summary": "Jonas Laeben reintroduces himself as working on Nordic AI infrastructure, sovereign compute, and Swedish startups. He says he co-founded Stockholm MLOps, which he puts at 8,000+ AI builders.",
+              "why": "Sovereign compute work in the Nordics points to regional demand for local AI infrastructure."
+            },
+            {
+              "url": "https://x.com/friedmandave/status/2136457861584818323",
+              "author": "Dave Friedman",
+              "handle": "friedmandave",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-25T13:43:42Z",
+              "summary": "Dave Friedman says this is one of the better explorations of the compute markets that he has seen.",
+              "why": "Dave Friedman flags a strong read on compute markets, useful context for compute investors."
+            },
+            {
+              "url": "https://x.com/Grid_Compute/status/2135886478173683933",
+              "author": "Grid",
+              "handle": "Grid_Compute",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-23T23:53:13Z",
+              "summary": "Grid introduces itself and says millions of GPUs sit idle while AI cannot get enough of them. It says Grid puts those idle GPUs to work.",
+              "why": "Grid pitches idle GPUs as new supply, a model that competes with centralized compute providers."
+            }
+          ]
+        },
+        {
+          "theme": "Robotics and research breakthroughs",
+          "items": [
+            {
+              "url": "https://x.com/josefchen/status/2138931158243258371",
+              "author": "Josef Chen",
+              "handle": "josefchen",
+              "kind": "bookmark",
+              "posted_utc": "2027-01-01T09:31:42Z",
+              "summary": "Josef Chen wishes readers a happy new year and welcomes them to the robot century. The post quotes an argument that virtually nobody is pricing in what is coming in robotics.",
+              "why": "Josef Chen amplifies the view that markets underprice robotics, a signal to watch for embodied AI deals."
+            },
+            {
+              "url": "https://x.com/singularity_bly/status/2137879075347673222",
+              "author": "Sahibzada Allahyar",
+              "handle": "singularity_bly",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-29T11:51:06Z",
+              "summary": "Sahibzada Allahyar says an anonymous upload is the biggest math result of all time. He says MIT mathematician Andrew Sutherland has verified 4 of the 8 results.",
+              "why": "A partly verified major math result from an anonymous source is a research event worth tracking."
+            },
+            {
+              "url": "https://x.com/MichaelLee009/status/2135736687560904745",
+              "author": "Michael Lee",
+              "handle": "MichaelLee009",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-23T13:58:01Z",
+              "summary": "Michael Lee says a Zhejiang University PhD released real robot demos of the INTACT-Zero project. He says the model has 18 million parameters and moved from simulation to a real robot.",
+              "why": "An 18 million parameter model moving from simulation to a real robot hints at cheaper robotics."
+            }
+          ]
+        },
+        {
+          "theme": "Who gains from AI",
+          "items": [
+            {
+              "url": "https://x.com/quxiaoyin/status/2135248425499431144",
+              "author": "Xiaoyin Qu",
+              "handle": "quxiaoyin",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-22T05:37:50Z",
+              "summary": "Xiaoyin Qu argues AI may do more harm than good, because capital, compute and regulation favor the rich. She asks readers for an alternative proposal.",
+              "why": "Her worry that capital and compute favor the rich frames a policy risk for AI investors."
+            },
+            {
+              "url": "https://x.com/PeterDiamandis/status/2135421111584035103",
+              "author": "Peter H. Diamandis, MD",
+              "handle": "PeterDiamandis",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-22T17:04:01Z",
+              "summary": "Peter H. Diamandis says a 50-year-old founder has a statistical advantage over a 30-year-old at building a high-growth company. He finds that advantage especially exciting when AI agents help with technical execution.",
+              "why": "Diamandis argues AI agents help older founders, which widens the pool of founders worth backing."
+            }
+          ]
+        },
+        {
+          "theme": "Keeping open data alive",
+          "items": [
+            {
+              "url": "https://x.com/nostrface/status/2135196757600665997",
+              "author": "NostrFace",
+              "handle": "nostrface",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-22T02:12:31Z",
+              "summary": "NostrFace says Anna's Archive will live on BitTorrent forever. It asks readers to download the archive and start seeding once archiving finishes.",
+              "why": "Seeding over BitTorrent shows decentralized networks keeping large archives available without a central host."
+            },
+            {
+              "url": "https://x.com/derekmross/status/2135741105383571816",
+              "author": "Derek Ross",
+              "handle": "derekmross",
+              "kind": "bookmark",
+              "posted_utc": "2026-12-23T14:15:34Z",
+              "summary": "Derek Ross says NostrFace, an archive of open AI models, grew from 293 models and datasets to 3,068. He asks people with spare disk space to seed models so the files stay available.",
+              "why": "Peer seeding of open models helps keep AI weights available if central hosts drop them."
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2027-01-01",
       "intro": "Today's picks cover open models, European compute, robot data, AI worlds and the 2027 risk debate.",
